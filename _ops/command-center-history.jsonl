@@ -22,3 +22,4 @@
 {"date": "2026-08-25", "docs": 112, "digestion_rate": 96.5, "links": 343, "isolated": 9, "pending": 3, "broken": 62, "typed_ratio": 99.8}
 {"date": "2026-09-17", "docs": 118, "digestion_rate": 90.6, "links": 371, "isolated": 9, "pending": 12, "broken": 67, "typed_ratio": 99.5}
 {"date": "2026-10-11", "docs": 122, "digestion_rate": 78.0, "links": 387, "isolated": 8, "pending": 33, "broken": 73, "typed_ratio": 98.7}
+{"date": "2026-10-13", "docs": 122, "digestion_rate": 76.5, "links": 387, "isolated": 8, "pending": 36, "broken": 73, "typed_ratio": 98.7}
