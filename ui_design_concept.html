@@ -1,0 +1,600 @@
+---
+title: "1st_brain — 기록/지식/아이디어 어카이브 UI"
+description: "CSP-brain Vault 의 기록 (inbox), 지식 (wiki), 프로젝트 (projects), 산출물 (outputs) 을 시각화하는 통합 대시보드"
+icon: chart
+---
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>1st_brain — 기록/지식/아이디어 어카이브 UI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap">
+
+<style>
+/* === 색상 시스템 === */
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #3b82f6;
+  --inbox: #f97316;
+  --wiki: #22c55e;
+  --projects: #8b5cf6;
+  --outputs: #06b6d4;
+  --error: #ef4444;
+  --card-bg: #fafafa;
+  --hero-text: #1f2937;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0a0a0a;
+    --fg: #e5e5e5;
+    --muted: #9ca3af;
+    --border: #2d2d2d;
+    --accent: #60a5fa;
+    --inbox: #fb923c;
+    --wiki: #4ade80;
+    --projects: #a78bfa;
+    --outputs: #22d3ee;
+    --error: #f87171;
+    --card-bg: #151515;
+    --hero-text: #e5e5e5;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0a0a0a;
+  --fg: #e5e5e5;
+  --muted: #9ca3af;
+  --border: #2d2d2d;
+  --accent: #60a5fa;
+  --inbox: #fb923c;
+  --wiki: #4ade80;
+  --projects: #a78bfa;
+  --outputs: #22d3ee;
+  --error: #f87171;
+  --card-bg: #151515;
+  --hero-text: #e5e5e5;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+  padding-top: max(16px, env(safe-area-inset-top));
+  line-height: 1.5;
+}
+
+/* === 헤더 === */
+.hero {
+  margin-bottom: calc(env(safe-area-inset-top) + 2rem);
+}
+
+.hero-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  color: var(--hero-text);
+  margin: 0 0 0.5rem 0;
+  text-wrap: balance;
+}
+
+.hero-subtitle {
+  color: var(--muted);
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* === 네비게이션 === */
+.nav-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.nav-tab {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 16px;
+  color: var(--fg);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.nav-tab:hover {
+  border-color: var(--accent);
+}
+
+.nav-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+/* === 카드 시스템 === */
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--hero-text);
+}
+
+.card-count {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  min-width: fit-content;
+}
+
+.card-count.inbox { background: rgba(249, 115, 22, 0.15); border-color: rgba(249, 115, 22, 0.3); color: var(--inbox); }
+.card-count.wiki { background: rgba(34, 197, 94, 0.15); border-color: rgba(34, 197, 94, 0.3); color: var(--wiki); }
+.card-count.projects { background: rgba(139, 92, 246, 0.15); border-color: rgba(139, 92, 246, 0.3); color: var(--projects); }
+.card-count.outputs { background: rgba(6, 182, 212, 0.15); border-color: rgba(6, 182, 212, 0.3); color: var(--outputs); }
+
+.card-content {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* === 문서 목록 === */
+.doc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.doc-item {
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doc-item:last-child {
+  border-bottom: none;
+}
+
+.doc-status {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.doc-status.pending { background: var(--inbox); }
+.doc-classified { background: var(--wiki); }
+.doc-local { background: var(--error); animation: pulse 2s infinite; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.doc-info {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.doc-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--fg);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.doc-meta {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.doc-badges {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.doc-badge {
+  font-size: 0.65rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.doc-badge.action { border-color: var(--accent); color: var(--accent); }
+.doc-badge.local { border-color: var(--error); color: var(--error); }
+
+/* === 상태 표시기 === */
+.status-bar {
+  display: flex;
+  gap: 24px;
+  padding: 16px 0;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.status-label {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.status-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Noto Serif KR', serif;
+  color: var(--hero-text);
+}
+
+/* === 파일 업로드 === */
+.upload-area {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 24px;
+}
+
+.upload-area:hover {
+  border-color: var(--accent);
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.upload-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.upload-text {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* === 탦 콘텐츠 === */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* === 반응형 === */
+@media (max-width: 600px) {
+  .section-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .status-bar {
+    gap: 16px;
+  }
+
+  .status-value {
+    font-size: 1.25rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 헤더 -->
+<header class="hero">
+  <h1 class="hero-title">1st_brain — 기록/지식/아이디어 어카이브</h1>
+  <p class="hero-subtitle">CSP-brain Vault: inbox · wiki · projects · outputs 의 통합 대시보드</p>
+</header>
+
+<!-- 상태 표시기 -->
+<div class="status-bar">
+  <div class="status-item">
+    <span class="status-label">총 문서 수</span>
+    <span class="status-value" id="total-docs">125</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">방치 문서</span>
+    <span class="status-value" id="stale-docs" style="color: var(--inbox)">81</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">건강 점수</span>
+    <span class="status-value" id="health-score" style="color: var(--wiki)">68</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">최고령</span>
+    <span class="status-value" id="oldest-doc" style="font-size: 1rem;">2026-09-28</span>
+  </div>
+</div>
+
+<!-- 탭 네비게이션 -->
+<nav class="nav-tabs">
+  <button class="nav-tab active" data-tab="inbox">📥 Inbox (기록)</button>
+  <button class="nav-tab" data-tab="wiki">📚 Wiki (지식)</button>
+  <button class="nav-tab" data-tab="projects">🔵 Projects (프로젝트)</button>
+  <button class="nav-tab" data-tab="outputs">💡 Outputs (산출물)</button>
+</nav>
+
+<!-- Inbox 탦 콘텐츠 -->
+<div id="inbox" class="tab-content active">
+  <div class="section-grid">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">📥 기록 상자</h3>
+        <span class="card-count inbox">24</span>
+      </div>
+      <p class="card-content">
+        인간의 영역. 자료를 던지는 곳
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">🤖 Triage 상태</h3>
+        <span class="card-count wiki" id="triage-status">PID 377611</span>
+      </div>
+      <p class="card-content" id="last-triage">2026-12-06 08:38 처리 완료</p>
+    </div>
+  </div>
+
+  <h3 style="font-size: 1rem; margin-bottom: 12px;">최근 기록 파일</h3>
+  <ul class="doc-list" id="inbox-docs">
+    <!-- 동적으로 채워짐 -->
+  </ul>
+
+  <div class="upload-area" onclick="triggerUpload()">
+    <div class="upload-icon">📤</div>
+    <p class="upload-text">새로운 기록을 드래그하거나 클릭하여 업로드하세요</p>
+    <input type="file" id="file-input" style="display: none;" onchange="handleFileSelect(this)">
+  </div>
+</div>
+
+<!-- Wiki 탭 콘텐츠 -->
+<div id="wiki" class="tab-content">
+  <div class="section-grid">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">📚 개념 문서</h3>
+        <span class="card-count wiki">68</span>
+      </div>
+      <p class="card-content">SDT, LMX, Vibe Coding 등 개념 정의</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">🔷 프로젝트 지식</h3>
+        <span class="card-count projects">12</span>
+      </div>
+      <p class="card-content">프로젝트별 축적된 Compiled Truth</p>
+    </div>
+  </div>
+
+  <h3 style="font-size: 1rem; margin-bottom: 12px;">최근 지식 업데이트</h3>
+  <ul class="doc-list" id="wiki-docs">
+    <!-- 동적으로 채워짐 -->
+  </ul>
+</div>
+
+<!-- Projects 탭 콘텐츠 -->
+<div id="projects" class="tab-content">
+  <div class="section-grid">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">🔵 EX Intelligence</h3>
+        <span class="card-count projects">Active</span>
+      </div>
+      <p class="card-content">HR 자동화 프로젝트</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">🔵 Pulse Check</h3>
+        <span class="card-count projects">Active</span>
+      </div>
+      <p class="card-content">조직 건강도 진단</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">🔵 ESCON</h3>
+        <span class="card-count projects">Active</span>
+      </div>
+      <p class="card-content">Employee Success 플랫폼</p>
+    </div>
+  </div>
+</div>
+
+<!-- Outputs 탭 콘텐츠 -->
+<div id="outputs" class="tab-content">
+  <div class="section-grid">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">💡 주간 다이제스트</h3>
+        <span class="card-count outputs">2026-W50</span>
+      </div>
+      <p class="card-content">가장 최근 자동 생성 요약</p>
+    </div>
+  </div>
+  <h3 style="font-size: 1rem; margin-bottom: 12px;">최근 산출물</h3>
+  <ul class="doc-list" id="output-docs">
+    <!-- 동적으로 채워짐 -->
+  </ul>
+</div>
+
+<script>
+// 탭 네비게이션
+document.querySelectorAll('.nav-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.tab).classList.add('active');
+  });
+});
+
+// Inbox 문서 데이터 (실제 API 에서 가져오기)
+const inboxDocs = [
+  { title: 'test-manual-2026-12-05.md', date: '2026-12-05 08:31', status: 'classified', action: 'delete', tags: ['HR system', 'IDP'] },
+  { title: 'idea-test.md', date: '2026-12-05 08:15', status: 'classified', action: 'ingest_to_wiki', tags: ['교육', '바이브코딩'] },
+  { title: 'pii-test.md', date: '2026-12-05 08:16', status: 'local', action: 'archive', tags: ['면담 기록'], local: true }
+];
+
+// Wiki 문서 데이터 (실제 API 에서 가져오기)
+const wikiDocs = [
+  { title: 'autonomous-factory.md', date: '2026-11-19', age_days: 47, status: 'stale' },
+  { title: 'knowledge-capitalization.md', date: '2026-11-18', age_days: 48, status: 'stale' },
+  { title: 'vibe-coding.md', date: '2026-10-29', age_days: 68, status: 'stale' }
+];
+
+// 산출물 데이터 (실제 API 에서 가져오기)
+const outputDocs = [
+  { title: 'weekly-digest_2026-W50.md', date: '2026-12-04', type: 'Digest' },
+  { title: 'eval-dashboard_2026-12-03.md', date: '2026-12-03', type: 'Dashboard' }
+];
+
+// Inbox 문서 렌더링
+function renderInboxDocs() {
+  const list = document.getElementById('inbox-docs');
+  inboxDocs.forEach(doc => {
+    const li = document.createElement('li');
+    li.className = 'doc-item';
+
+    let statusClass = doc.status === 'classified' ? 'doc-classified' :
+                      doc.status === 'local' ? 'doc-local' : 'pending';
+
+    li.innerHTML = `
+      <div class="doc-status ${statusClass}"></div>
+      <div class="doc-info">
+        <div class="doc-title">${doc.title}</div>
+        <div class="doc-meta">
+          ${new Date(doc.date).toLocaleDateString('ko-KR')} •
+          ${doc.status === 'local' ? '<span style="color: var(--error); font-weight: 600;">🔒 로컬 전용</span>' :
+            `Triage 판정: <span class="action-badge">${doc.action.replace('_', ' ')}</span>`}
+        </div>
+      </div>
+      <div class="doc-badges">
+        ${doc.tags.map(tag => `<span class="doc-badge">#${tag}</span>`).join('')}
+        ${doc.local ? '<span class="doc-badge local">local_only</span>' : ''}
+      </div>
+    `;
+    list.appendChild(li);
+  });
+}
+
+// Wiki 문서 렌더링
+function renderWikiDocs() {
+  const list = document.getElementById('wiki-docs');
+  wikiDocs.forEach(doc => {
+    const li = document.createElement('li');
+    li.className = 'doc-item';
+
+    let statusClass = doc.status === 'stale' ? 'doc-status pending' : 'doc-status doc-classified';
+
+    li.innerHTML = `
+      <div class="doc-status ${statusClass}"></div>
+      <div class="doc-info">
+        <div class="doc-title">${doc.title}</div>
+        <div class="doc-meta">
+          ${new Date(doc.date).toLocaleDateString('ko-KR')} •
+          방치일수: <span style="color: ${doc.age_days > 42 ? 'var(--inbox)' : 'var(--wiki)'}">${doc.age_days}일</span>
+        </div>
+      </div>
+    `;
+    list.appendChild(li);
+  });
+}
+
+// 산출물 렌더링
+function renderOutputDocs() {
+  const list = document.getElementById('output-docs');
+  outputDocs.forEach(doc => {
+    const li = document.createElement('li');
+    li.className = 'doc-item';
+
+    li.innerHTML = `
+      <div class="doc-status doc-classified"></div>
+      <div class="doc-info">
+        <div class="doc-title">${doc.title}</div>
+        <div class="doc-meta">
+          ${new Date(doc.date).toLocaleDateString('ko-KR')} • ${doc.type}
+        </div>
+      </div>
+    `;
+    list.appendChild(li);
+  });
+}
+
+// 파일 업로드 핸들러
+function triggerUpload() {
+  document.getElementById('file-input').click();
+}
+
+function handleFileSelect(input) {
+  const files = input.files;
+  if (files.length > 0) {
+    alert(`업로드됨: ${files[0].name}\nTriage 서비스가 자동으로 분류합니다.`);
+    // 실제 구현에서는 API 를 호출하여 파일 업로드 처리
+  }
+}
+
+// 초기 렌더링
+renderInboxDocs();
+renderWikiDocs();
+renderOutputDocs();
+</script>
+
+</body>
+</html>
