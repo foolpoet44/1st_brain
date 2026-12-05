@@ -235,20 +235,27 @@ def watch_inbox():
     """inbox 폴더를 실시간으로 감시"""
     print("🔍 inbox 감시 시작 (Ctrl+C 로 종료)...")
     state = load_state()
-    last_scan = None
 
     while True:
         time.sleep(5)  # 5 초마다 스캔
 
         try:
             files = list(INBOX_DIR.iterdir())
-            new_files = [f for f in files if f.is_file() and f not in (last_scan or [])]
+
+            # md5 해시 기반 중복 방지
+            new_files = []
+            for f in files:
+                if not f.is_file():
+                    continue
+                file_hash = hashlib.md5(f.read_bytes()).hexdigest()
+                if not state.get("processed", {}).get(file_hash):
+                    new_files.append((f, file_hash))
 
             if new_files:
-                last_scan = files
                 print(f"\n📥 새로운 파일 발견: {len(new_files)}개")
-                for f in new_files:
-                    result = process_file(f, state)
+                for f, file_hash in new_files:
+                    # 해시 기반 중복 방지
+                    result = process_file_with_hash(f, state, file_hash)
         except Exception as e:
             print(f"감시 오류: {e}")
 
