@@ -4,8 +4,8 @@ name: Weekly Knowledge Digest
 # 자동 생성·커밋한다. 로컬 Mac 이 꺼져 있어도 지식 대사의 주간 리듬이 유지된다.
 
 on:
-  schedule:
-    - cron: "0 0 * * 5" # 금요일 09:00 KST
+  # schedule(cron "0 0 * * 5", 금요일 09:00 KST) 은 daily-brain.yml 로 이관됨
+  # (weekly-digest 잡, 일요일 23:00 KST). 이중 실행을 막으려고 여기서는 제거했다.
   workflow_dispatch:
 
 permissions:
