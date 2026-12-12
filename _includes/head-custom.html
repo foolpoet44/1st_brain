@@ -1,47 +1,68 @@
-<!-- Mermaid diagram renderer for the knowledge wiki -->
-<script defer src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<!-- Mermaid diagram renderer for the knowledge wiki (loaded only when needed) -->
 <script>
   (function () {
-    function initMermaid() {
-      if (typeof mermaid === 'undefined') {
-        console.warn('[wiki] Mermaid failed to load; diagrams remain as source code.');
+    function hasMermaidBlocks() {
+      return document.querySelector('pre[class*="language-mermaid"], code[class*="language-mermaid"]') !== null;
+    }
+
+    function loadMermaid(callback) {
+      if (window.mermaid) {
+        callback();
         return;
       }
-      mermaid.initialize({
-        startOnLoad: false,
-        theme: 'default',
-        securityLevel: 'loose',
-        flowchart: { useMaxWidth: true, htmlLabels: true }
-      });
+      var script = document.createElement('script');
+      script.src = 'https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js';
+      script.onload = callback;
+      script.onerror = function () {
+        console.warn('[wiki] Mermaid failed to load; diagrams remain as source code.');
+      };
+      document.head.appendChild(script);
+    }
 
-      // Kramdown/Pygments renders fenced code as pre > code.language-mermaid.
-      // Mermaid expects elements with class "mermaid"; normalize those blocks.
-      var blocks = document.querySelectorAll('pre[class*="language-mermaid"], code[class*="language-mermaid"]');
-      blocks.forEach(function (el) {
-        var src = (el.textContent || '').trim();
-        if (!src) return;
-        var pre = document.createElement('pre');
-        pre.className = 'mermaid';
-        pre.textContent = src;
-        if (el.tagName === 'PRE') {
-          el.replaceWith(pre);
-        } else {
-          var host = el.closest('pre');
-          if (host) host.replaceWith(pre);
-          else el.replaceWith(pre);
+    function initMermaid() {
+      if (!hasMermaidBlocks()) return;
+
+      loadMermaid(function () {
+        if (typeof mermaid === 'undefined') {
+          console.warn('[wiki] Mermaid failed to load; diagrams remain as source code.');
+          return;
+        }
+
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'default',
+          securityLevel: 'loose',
+          flowchart: { useMaxWidth: true, htmlLabels: true }
+        });
+
+        // Kramdown/Pygments renders fenced code as pre > code.language-mermaid.
+        // Mermaid expects elements with class "mermaid"; normalize those blocks.
+        var blocks = document.querySelectorAll('pre[class*="language-mermaid"], code[class*="language-mermaid"]');
+        blocks.forEach(function (el) {
+          var src = (el.textContent || '').trim();
+          if (!src) return;
+          var pre = document.createElement('pre');
+          pre.className = 'mermaid';
+          pre.textContent = src;
+          if (el.tagName === 'PRE') {
+            el.replaceWith(pre);
+          } else {
+            var host = el.closest('pre');
+            if (host) host.replaceWith(pre);
+            else el.replaceWith(pre);
+          }
+        });
+
+        try {
+          mermaid.run({ querySelector: '.mermaid' }).catch(function (err) {
+            console.error('[wiki] Mermaid render error', err);
+          });
+        } catch (err) {
+          console.error('[wiki] Mermaid run error', err);
         }
       });
-
-      var nodes = document.querySelectorAll('pre.mermaid');
-      if (!nodes.length) return;
-      try {
-        mermaid.run({ querySelector: '.mermaid' }).catch(function (err) {
-          console.error('[wiki] Mermaid render error', err);
-        });
-      } catch (err) {
-        console.error('[wiki] Mermaid run error', err);
-      }
     }
+
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', initMermaid);
     } else {
