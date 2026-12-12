@@ -37,10 +37,13 @@ NOPUBLISH_DIRS = {
     "Toss", "ragapp", "harness",
     # 템플릿(플레이스홀더 {{ }}) · 사고 로그
     "templates", "thinklog",
+    # csp-brain 원문 헌법 보관(docs/archive/) — _config.yml 의 docs/archive/ 와 짝
+    "docs",
 }
 
 EXCLUDE_GLOBS = [
     "concepts/extracted-*.md",
+    "Atoms/concepts/extracted-*.md",  # csp-brain 이관분 — _config.yml 의 같은 패턴과 짝 (Liquid {{ }} 충돌)
     "outputs/temp-*.md",
     "vault/attachments/*",
     "raw/*",          # 미처리 raw 자료 제외

@@ -39,4 +39,11 @@ exclude:
   - thinklog/
   # Liquid 빌드를 깨뜨리는 자동추출 덤프 / 미치환 템플릿 파일
   - "concepts/extracted-*.md"
+  # csp-brain 이관분: Atoms/concepts/ 아래 extracted-*.md 228건 중 18건에 {{ / {% 가 있다.
+  # 위의 루트 concepts/ 패턴은 이 경로를 못 막으므로 별도로 막는다.
+  # gen_knowledge_index.py 의 EXCLUDE_GLOBS 와 짝
+  - "Atoms/concepts/extracted-*.md"
+  # csp-brain 원문 헌법 보관소(docs/archive/csp-brain/) — 미치환 {{ }} 가능성, 지식 문서 아님.
+  # gen_knowledge_index.py 의 NOPUBLISH_DIRS("docs") 와 짝
+  - docs/archive/
   - outputs/weekly/2026-W18.md
