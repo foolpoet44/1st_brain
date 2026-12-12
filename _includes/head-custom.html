@@ -1,0 +1,55 @@
+<!-- Mermaid diagram renderer for the knowledge wiki -->
+<script defer src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<script>
+  (function () {
+    function initMermaid() {
+      if (typeof mermaid === 'undefined') {
+        console.warn('[wiki] Mermaid failed to load; diagrams remain as source code.');
+        return;
+      }
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'default',
+        securityLevel: 'loose',
+        flowchart: { useMaxWidth: true, htmlLabels: true }
+      });
+
+      // Kramdown/Pygments renders fenced code as pre > code.language-mermaid.
+      // Mermaid expects elements with class "mermaid"; normalize those blocks.
+      var blocks = document.querySelectorAll('pre[class*="language-mermaid"], code[class*="language-mermaid"]');
+      blocks.forEach(function (el) {
+        var src = (el.textContent || '').trim();
+        if (!src) return;
+        var pre = document.createElement('pre');
+        pre.className = 'mermaid';
+        pre.textContent = src;
+        if (el.tagName === 'PRE') {
+          el.replaceWith(pre);
+        } else {
+          var host = el.closest('pre');
+          if (host) host.replaceWith(pre);
+          else el.replaceWith(pre);
+        }
+      });
+
+      var nodes = document.querySelectorAll('pre.mermaid');
+      if (!nodes.length) return;
+      try {
+        mermaid.run({ querySelector: '.mermaid' }).catch(function (err) {
+          console.error('[wiki] Mermaid render error', err);
+        });
+      } catch (err) {
+        console.error('[wiki] Mermaid run error', err);
+      }
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initMermaid);
+    } else {
+      initMermaid();
+    }
+  })();
+</script>
+<style>
+  pre.mermaid { background: #fff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; overflow-x: auto; text-align: center; }
+  pre.mermaid svg { max-width: 100%; height: auto; }
+</style>
