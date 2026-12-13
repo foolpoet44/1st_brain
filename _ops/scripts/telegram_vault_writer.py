@@ -163,6 +163,33 @@ class ParsedThought:
 # 정제 / 검증 (my_team validators 규칙 이식)
 # ---------------------------------------------------------------------------
 
+# 비밀값 형식 가림.
+# 이유: 단상에 API 키가 섞이면 노트에 그대로 저장되고, GitHub 푸시 보호가 그 커밋을 거부한다.
+# 푸시가 막히면 offset 파일도 못 올라가 다음 실행이 같은 메시지를 다시 가져오므로,
+# 이후 모든 수집이 멈춘다. 그래서 저장 전에 형식만 보고 가린다(GitHub 탐지 대상과 같은 종류).
+# 가린 자리는 어떤 종류였는지만 남긴다. 원문은 텔레그램 쪽에만 남는다.
+_SECRET_PATTERNS = [
+    ("GOOGLE_API_KEY", re.compile(r"AIza[0-9A-Za-z_-]{30,}")),
+    # 순서 주의: sk-ant- 는 아래 일반 sk- 패턴에도 걸리므로 구체적인 것을 먼저 둔다
+    ("ANTHROPIC_KEY", re.compile(r"sk-ant-[A-Za-z0-9_-]{20,}")),
+    ("OPENAI_KEY", re.compile(r"sk-(?:proj-)?[A-Za-z0-9_-]{20,}")),
+    ("GITHUB_TOKEN", re.compile(r"gh[pousr]_[A-Za-z0-9]{30,}")),
+    ("GITHUB_PAT", re.compile(r"github_pat_[A-Za-z0-9_]{40,}")),
+    ("SLACK_TOKEN", re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}")),
+    ("TELEGRAM_BOT_TOKEN", re.compile(r"(?<![0-9])[0-9]{8,10}:[A-Za-z0-9_-]{35}(?![A-Za-z0-9_-])")),
+    ("AWS_ACCESS_KEY", re.compile(r"(?:AKIA|ASIA)[0-9A-Z]{16}")),
+    ("JWT", re.compile(r"eyJ[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{10,}")),
+    ("PRIVATE_KEY", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
+]
+
+
+def redact_secrets(content: str) -> str:
+    """알려진 비밀값 형식을 [REDACTED:종류] 로 바꾼다. 해당 없으면 입력 그대로."""
+    for name, rx in _SECRET_PATTERNS:
+        content = rx.sub("[REDACTED:%s]" % name, content)
+    return content
+
+
 def sanitize_content(content: str) -> str:
     """콘텐츠 정제.
 
@@ -172,7 +199,7 @@ def sanitize_content(content: str) -> str:
     """
     if not content:
         return ""
-    content = content.replace("\r\n", "\n").replace("\r", "\n").strip()
+    content = redact_secrets(content.replace("\r\n", "\n").replace("\r", "\n").strip())
     lines = [re.sub(r"[^\S\n]+", " ", line).strip() for line in content.split("\n")]
     content = "\n".join(lines)
     return re.sub(r"\n{3,}", "\n\n", content)
