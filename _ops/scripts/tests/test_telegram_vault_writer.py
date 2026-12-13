@@ -597,6 +597,7 @@ def test_bad_args(vault):
 # 값은 모두 테스트용 가짜다. 형식만 실제와 같다.
 @pytest.mark.parametrize("secret,label", [
     ("AIza" + "A" * 35, "GOOGLE_API_KEY"),
+    ("AQ." + "k" * 50, "GOOGLE_API_KEY_SA"),
     ("sk-" + "a" * 40, "OPENAI_KEY"),
     ("sk-ant-" + "b" * 40, "ANTHROPIC_KEY"),
     ("ghp_" + "c" * 36, "GITHUB_TOKEN"),
@@ -656,3 +657,8 @@ def test_blocked_prompt_logs_block_reason(caplog):
     with caplog.at_level(logging.WARNING):
         an.analyze("원문 내용입니다", "2026-12-11", 8)
     assert "SAFETY" in caplog.text
+
+
+def test_aq_pattern_does_not_hit_ordinary_text():
+    text = "AQ.1 항목, FAQ.md 참고, QAQ.test 이모티콘"
+    assert tvw.sanitize_content(text) == text

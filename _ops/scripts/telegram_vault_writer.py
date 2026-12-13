@@ -170,6 +170,8 @@ class ParsedThought:
 # 가린 자리는 어떤 종류였는지만 남긴다. 원문은 텔레그램 쪽에만 남는다.
 _SECRET_PATTERNS = [
     ("GOOGLE_API_KEY", re.compile(r"AIza[0-9A-Za-z_-]{30,}")),
+    # 서비스 계정에 묶인 새 형식의 구글 API 키(AQ. 로 시작). GitHub 푸시 보호가 별도 종류로 차단한다
+    ("GOOGLE_API_KEY_SA", re.compile(r"(?<![A-Za-z0-9_-])AQ\.[A-Za-z0-9_-]{20,}")),
     # 순서 주의: sk-ant- 는 아래 일반 sk- 패턴에도 걸리므로 구체적인 것을 먼저 둔다
     ("ANTHROPIC_KEY", re.compile(r"sk-ant-[A-Za-z0-9_-]{20,}")),
     ("OPENAI_KEY", re.compile(r"sk-(?:proj-)?[A-Za-z0-9_-]{20,}")),
