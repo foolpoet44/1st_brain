@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import telegram_vault_writer as tvw  # noqa: E402
 from telegram_vault_writer import (  # noqa: E402
-    GeminiAnalyzer, GeminiError, Insight, TelegramError, TelegramPuller,
+    GeminiAnalyzer, GeminiError, Insight, TelegramError, TelegramPuller, TransportError,
     Thought, VaultWriter, ValidationError,
 )
 
@@ -398,9 +398,43 @@ def test_analyzer_parses_plain_json():
     assert ins.category == "아이디어" and ins.needs_action and ins.action_type == "implement"
     assert not ins.analysis_failed and ins.title == "수집기 만들기"
     url, payload, headers = fake.calls[0]
-    assert "gemini-2.0-flash:generateContent" in url
+    assert (tvw.DEFAULT_GEMINI_MODEL + ":generateContent") in url
     assert GEMINI_KEY not in url and headers["x-goog-api-key"] == GEMINI_KEY  # 키는 헤더로만
     assert "원문 내용입니다" in payload["contents"][0]["parts"][0]["text"]
+    assert ins.model == tvw.DEFAULT_GEMINI_MODEL
+
+
+def test_default_model_is_not_a_retired_one():
+    # gemini-2.0-flash 는 2026-06-01 종료되어 호출 시 404 가 난다. 기본값으로 되돌아가지 않게 막는다.
+    assert not tvw.DEFAULT_GEMINI_MODEL.startswith("gemini-2.0")
+
+
+def test_model_priority_arg_over_env_over_default(monkeypatch):
+    monkeypatch.setenv("GEMINI_MODEL", "env-model")
+    assert GeminiAnalyzer(GEMINI_KEY, model="arg-model")._model == "arg-model"
+    assert GeminiAnalyzer(GEMINI_KEY)._model == "env-model"
+    monkeypatch.delenv("GEMINI_MODEL")
+    assert GeminiAnalyzer(GEMINI_KEY)._model == tvw.DEFAULT_GEMINI_MODEL
+
+
+def test_empty_model_env_falls_back_to_default(monkeypatch):
+    # Actions 에서 vars.GEMINI_MODEL 이 미설정이면 빈 문자열이 넘어온다 -> 기본값이어야 한다
+    monkeypatch.setenv("GEMINI_MODEL", "   ")
+    assert GeminiAnalyzer(GEMINI_KEY)._model == tvw.DEFAULT_GEMINI_MODEL
+
+
+def test_404_error_hints_model_retirement():
+    an, _, _ = make_analyzer(error=TransportError("HTTP 404"))
+    with pytest.raises(GeminiError) as ei:
+        an.analyze("원문 내용입니다", "2026-12-11", 1)
+    assert "GEMINI_MODEL" in str(ei.value) and GEMINI_KEY not in str(ei.value)
+
+
+def test_non_404_error_has_no_model_hint():
+    an, _, _ = make_analyzer(error=TransportError("HTTP 403"))
+    with pytest.raises(GeminiError) as ei:
+        an.analyze("원문 내용입니다", "2026-12-11", 1)
+    assert "모델이 종료" not in str(ei.value)
 
 
 def test_analyzer_parses_json_fence():

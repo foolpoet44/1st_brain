@@ -57,7 +57,11 @@ VALID_ACTION_TYPES = ["research", "implement", "review", "schedule", "none"]
 MIN_LEN = 10
 MAX_LEN = 4000
 
-GEMINI_MODEL = "gemini-2.0-flash"
+# 기본 모델. 구글은 모델을 반년 안팎으로 종료한다(gemini-2.0-flash 는 2026-06-01 종료,
+# 이후 호출은 HTTP 404). 코드를 고치지 않고 바꿀 수 있게 환경변수 GEMINI_MODEL 을 우선한다.
+# 현재 권장 모델: https://ai.google.dev/gemini-api/docs/deprecations
+DEFAULT_GEMINI_MODEL = "gemini-3.6-flash"
+GEMINI_MODEL = DEFAULT_GEMINI_MODEL  # 하위 호환(기존 import 보호)
 GEMINI_WAIT_SECONDS = 4.0  # 무료 한도 15 req/min -> 요청 사이 4초 (my_team 과 동일)
 
 DIGEST_HEADING = "## 소화"
@@ -144,6 +148,7 @@ class Insight:
     tags: List[str] = field(default_factory=list)
     energy_level: str = "medium"
     analysis_failed: bool = False  # 파싱/검증 실패로 기본값을 쓴 경우 True
+    model: str = ""  # 실제 호출한 모델명 (노트에 출처로 표기)
 
 
 @dataclass
@@ -457,10 +462,11 @@ class VaultWriter:
         """Type/Idea.md 양식: 관련 문서 [[링크]] + #태그. 인식 상태(epistemic-status) 표시 포함."""
         title = _one_line(ins.title) or "제목 없음"
         lines = [f"### {hhmm} · {title}", f"<!-- digest:{ins.thought_ref} -->"]
+        model = ins.model or DEFAULT_GEMINI_MODEL
         if ins.analysis_failed:
-            lines.append(f"> [unknown] 분석 실패 — 기본값 사용 ({GEMINI_MODEL}). 수동 확인 필요")
+            lines.append(f"> [unknown] 분석 실패 — 기본값 사용 ({model}). 수동 확인 필요")
         else:
-            lines.append(f"> [inferred] Gemini 1차 분석 ({GEMINI_MODEL}) — 원문은 위 단상 블록 [confirmed]")
+            lines.append(f"> [inferred] Gemini 1차 분석 ({model}) — 원문은 위 단상 블록 [confirmed]")
         lines.append("")
         if ins.summary:
             lines += [_escape_md(ins.summary.strip()), ""]
@@ -739,12 +745,14 @@ class GeminiAnalyzer:
 
     def __init__(self, api_key: Optional[str] = None, transport: Optional[Transport] = None,
                  sleep: Callable[[float], None] = time.sleep,
-                 wait_seconds: float = GEMINI_WAIT_SECONDS, model: str = GEMINI_MODEL):
+                 wait_seconds: float = GEMINI_WAIT_SECONDS, model: Optional[str] = None):
         self._key = (api_key or "").strip()
         self._transport = transport or urllib_transport
         self._sleep = sleep
         self._wait = wait_seconds
-        self._model = model
+        # 우선순위: 인자 > 환경변수 GEMINI_MODEL > 기본값. 빈 문자열은 "미설정"으로 본다
+        # (GitHub Actions 에서 빈 변수가 그대로 넘어오는 경우를 막는다).
+        self._model = (model or os.environ.get("GEMINI_MODEL", "")).strip() or DEFAULT_GEMINI_MODEL
         self._calls = 0
 
     @property
@@ -775,13 +783,20 @@ class GeminiAnalyzer:
         try:
             resp = self._transport(url, payload, {"x-goog-api-key": self._key})
         except Exception as e:
-            raise GeminiError("Gemini 호출 실패: " + mask_secrets(e, self._key)) from None
+            msg = "Gemini 호출 실패 (모델=%s): %s" % (self._model, mask_secrets(e, self._key))
+            if "404" in str(e):
+                # 키가 틀리면 400/403 이 온다. 404 는 모델이 없거나 종료됐다는 뜻이다.
+                msg += (" — 모델이 종료되었을 수 있습니다. GEMINI_MODEL 을 "
+                        "https://ai.google.dev/gemini-api/docs/deprecations 의 현재 모델로 바꾸세요")
+            raise GeminiError(msg) from None
 
         try:
             text = resp["candidates"][0]["content"]["parts"][0]["text"]
         except (KeyError, IndexError, TypeError):
             text = ""  # 안전 필터 차단 등으로 후보가 없는 경우 -> 아래에서 '분석 실패' 처리
-        return self._to_insight(text, content, note_date, thought_ref)
+        insight = self._to_insight(text, content, note_date, thought_ref)
+        insight.model = self._model
+        return insight
 
     @staticmethod
     def _to_insight(text: str, content: str, note_date: str, thought_ref: int) -> Insight:
