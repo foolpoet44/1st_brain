@@ -30,3 +30,5 @@ status: Active
 
 ## 관련 템플릿
 - [[templates/signal]]
+- [[templates/obsi-strategy/strategic-message]]: 신년사 → 테마 → 목표 → 과제 → 실행계획 흐름의 출발점. 경영진 메시지(Signal)를 포착해 전략 테마의 근거로 삼는다.
+- [[templates/obsi-strategy/strategic-theme]]: 전략 메시지에서 도출한 테마. Signal 이 Task 로 내려가기 전, 신호를 몇 개의 주제로 묶는 단계.

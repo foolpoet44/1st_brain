@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>CSP-Brain — Quick Capture & Smart Ingest</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap">
+
+<style>
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #3b82f6;
+  --inbox: #f97316;
+  --wiki: #22c55e;
+  --projects: #8b5cf6;
+  --outputs: #06b6d4;
+  --error: #ef4444;
+  --card-bg: #fafafa;
+  --hero-text: #1f2937;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0a0a0a;
+    --fg: #e5e5e5;
+    --muted: #9ca3af;
+    --border: #2d2d2d;
+    --accent: #60a5fa;
+    --inbox: #fb923c;
+    --wiki: #4ade80;
+    --projects: #a78bfa;
+    --outputs: #22d3ee;
+    --error: #f87171;
+    --card-bg: #151515;
+    --hero-text: #e5e5e5;
+    color-scheme: dark;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+}
+
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  color: var(--hero-text);
+  margin: 0 0 0.5rem 0;
+}
+
+.hero-subtitle {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* === Three-Zone Architecture === */
+.capture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.capture-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.capture-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.capture-desc {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+/* Quick Capture */
+.quick-capture-area {
+  background: #f9fafb;
+  border: 2px dashed var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.quick-capture-area:hover {
+  border-color: var(--accent);
+}
+
+.capture-textarea {
+  width: 100%;
+  min-height: 80px;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.875rem;
+  resize: vertical;
+  outline: none;
+}
+
+.capture-textarea::placeholder {
+  color: var(--muted);
+}
+
+.tag-chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.tag-chip {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.tag-chip.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.capture-btn {
+  width: 100%;
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.capture-btn:hover {
+  opacity: 0.9;
+}
+
+/* Smart Ingest */
+.smart-ingest-area {
+  background: #f9fafb;
+  border: 2px dashed var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.smart-ingest-area:hover {
+  border-color: var(--accent);
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.ingest-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.ingest-text {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.ingest-hint {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* Ingest History */
+.ingest-history {
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+.history-title {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  font-size: 0.813rem;
+}
+
+.history-item.success {
+  background: rgba(34, 197, 94, 0.1);
+  color: var(--wiki);
+}
+
+.history-item.pending {
+  background: rgba(249, 115, 22, 0.1);
+  color: var(--inbox);
+}
+
+.history-item.new {
+  background: rgba(139, 92, 246, 0.1);
+  color: var(--projects);
+}
+
+.history-icon {
+  font-size: 1rem;
+}
+
+/* Quick Notes */
+.quick-notes-list {
+  margin-top: 16px;
+}
+
+.note-item {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.note-item:last-child {
+  border-bottom: none;
+}
+
+.note-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.note-tag {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.note-tag.daily { background: rgba(249, 115, 22, 0.15); color: var(--inbox); }
+.note-tag.reflection { background: rgba(139, 92, 246, 0.15); color: var(--projects); }
+.note-tag.idea { background: rgba(6, 182, 212, 0.15); color: var(--outputs); }
+
+.note-content {
+  font-size: 0.875rem;
+  margin-bottom: 4px;
+}
+
+.note-time {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.view-all-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.view-all-link:hover {
+  text-decoration: underline;
+}
+
+/* Status Bar */
+.status-bar {
+  display: flex;
+  gap: 24px;
+  padding: 16px 0;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.status-label {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.status-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Noto Serif KR', serif;
+  color: var(--hero-text);
+}
+
+/* Response Card */
+.response-card {
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 12px;
+  display: none;
+}
+
+.response-card.show {
+  display: block;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.response-title {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.response-content {
+  font-size: 0.813rem;
+}
+
+/* Tabs */
+.nav-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+}
+
+.nav-tab {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 16px;
+  color: var(--fg);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.nav-tab:hover {
+  border-color: var(--accent);
+}
+
+.nav-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Knowledge Grid */
+.knowledge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.knowledge-item {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.knowledge-item a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.knowledge-item a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1 class="hero-title">📥 Quick Capture & Smart Ingest</h1>
+  <p class="hero-subtitle">일상 메모/단상 기록 ↔ AI 분류 → Wiki 지식 체계 통합</p>
+</header>
+
+<div class="status-bar">
+  <div class="status-item">
+    <span class="status-label">총 Wiki 문서</span>
+    <span class="status-value" id="wiki-count">687</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">Quick Notes</span>
+    <span class="status-value" id="notes-count">24</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">Triage 상태</span>
+    <span class="status-value" style="font-size: 1rem;" id="triage-status">🟢 PID 377611</span>
+  </div>
+</div>
+
+<nav class="nav-tabs">
+  <button class="nav-tab active" data-tab="quick-capture">💭 Quick Capture</button>
+  <button class="nav-tab" data-tab="smart-ingest">📥 Smart Ingest</button>
+  <button class="nav-tab" data-tab="knowledge">📚 Wiki Knowledge</button>
+  <button class="nav-tab" data-tab="quick-notes">🗒️ Quick Notes</button>
+</nav>
+
+<!-- Quick Capture Zone -->
+<div id="quick-capture" class="tab-content active">
+  <div class="capture-card">
+    <div class="capture-title">
+      💭 일상적 메모 & 단상
+    </div>
+    <p class="capture-desc">
+      오늘 본 것, 들은 것, 느낀 것을 즉시 기록하세요. AI 가 자동으로 분류하고 인덱싱합니다.
+    </p>
+
+    <div class="quick-capture-area">
+      <textarea class="capture-textarea" id="capture-input" placeholder="오늘 본 것, 들은 것, 느낀 것... (예: AI 에이전트가 나를 이해하기 시작했어요...)"></textarea>
+    </div>
+
+    <div class="tag-chips">
+      <span class="tag-chip active" data-tag="#생각">#생각</span>
+      <span class="tag-chip" data-tag="#성찰">#성찰</span>
+      <span class="tag-chip" data-tag="#아이디어">#아이디어</span>
+      <span class="tag-chip" data-tag="#실험">#실험</span>
+      <span class="tag-chip" data-tag="#메모">#메모</span>
+    </div>
+
+    <button class="capture-btn" onclick="captureNote()">📤 기록하기</button>
+
+    <div id="capture-response" class="response-card">
+      <div class="response-title">✅ 기록 완료!</div>
+      <div class="response-content">
+        <p>inbox/notes/2026-12-06_오늘-본-것.html 에 저장됨</p>
+        <p style="font-size: 0.75rem; color: var(--muted);">
+          Triage 에서 자동 분류 대기 중... (wiki 병합 / archive / local_only)
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Smart Ingest Zone -->
+<div id="smart-ingest" class="tab-content">
+  <div class="capture-grid">
+    <div class="capture-card">
+      <div class="capture-title">🖱️ 드래그 앤 드롭</div>
+      <p class="capture-desc">파일, 링크, Notion 페이지 URL 을 여기에 드롭하세요.</p>
+
+      <div class="smart-ingest-area" id="drop-zone">
+        <div class="ingest-icon">📥</div>
+        <div class="ingest-text">여기에 파일을 드롭하세요</div>
+        <div class="ingest-hint">PDF, MD, 링크, Notion URL 지원</div>
+      </div>
+
+      <input type="file" id="file-input" style="display: none;" onchange="handleFileUpload(this)">
+    </div>
+
+    <div class="capture-card">
+      <div class="capture-title">📊 Ingest 히스토리</div>
+      <p class="capture-desc">최근 자동 처리 결과 (실시간 업데이트)</p>
+
+      <div class="ingest-history" id="ingest-history">
+        <div class="history-title">최근 처리 내역</div>
+
+        <div class="history-item success">
+          <span class="history-icon">✅</span>
+          autonomous-factory.md → [[autonomous-factory]] 병합
+        </div>
+
+        <div class="history-item new">
+          <span class="history-icon">🆕</span>
+          signal-trust-design-patterns → 신규 생성 예정
+        </div>
+
+        <div class="history-item pending">
+          <span class="history-icon">📁</span>
+          HR_Tech_Briefing_2026-07-24 → 아카이브 이동
+        </div>
+
+        <div class="history-item success">
+          <span class="history-icon">✅</span>
+          vibe-coding.md → [[vibe-coding]] 업데이트
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Knowledge Zone -->
+<div id="knowledge" class="tab-content">
+  <div class="knowledge-grid">
+    <div class="capture-card">
+      <div class="capture-title">🧠 개념 문서 (687)</div>
+      <p class="capture-desc">SDT, LMX, Vibe Coding 등 핵심 개념</p>
+      <ul class="doc-list" id="concepts-list"></ul>
+    </div>
+
+    <div class="capture-card">
+      <div class="capture-title">🔷 프레임워크 (42)</div>
+      <p class="capture-desc">이론·모델·방법론</p>
+      <ul class="doc-list" id="frameworks-list"></ul>
+    </div>
+
+    <div class="capture-card">
+      <div class="capture-title">🛠️ 도구·기술 (24)</div>
+      <p class="capture-desc">Obsidian, Claude Code, Git 등</p>
+      <ul class="doc-list" id="tools-list"></ul>
+    </div>
+
+    <div class="capture-card">
+      <div class="capture-title">📡 신호·트렌드 (31)</div>
+      <p class="capture-desc">약한 신호, 관찰, 트렌드 포착</p>
+      <ul class="doc-list" id="signals-list"></ul>
+    </div>
+  </div>
+</div>
+
+<!-- Quick Notes Zone -->
+<div id="quick-notes" class="tab-content">
+  <div class="capture-card">
+    <div class="capture-title">💭 최근 메모 & 단상 (24)</div>
+    <p class="capture-desc">일상적 기록 — 검색 및 필터링 가능</p>
+
+    <div class="quick-notes-list" id="quick-notes-list">
+      <!-- 동적으로 채워짐 -->
+    </div>
+
+    <a href="/inbox/notes/" class="view-all-link">All Quick Notes → 검색 & 필터링</a>
+  </div>
+</div>
+
+<script>
+// === 탭 네비게이션 ===
+document.querySelectorAll('.nav-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.tab).classList.add('active');
+  });
+});
+
+// === Tag chip 선택 ===
+document.querySelectorAll('.tag-chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('.tag-chip').forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+  });
+});
+
+// === Quick Capture ===
+function captureNote() {
+  const input = document.getElementById('capture-input');
+  const response = document.getElementById('capture-response');
+
+  if (!input.value.trim()) {
+    alert('내용을 입력해주세요.');
+    return;
+  }
+
+  // API 호출 시뮬레이션
+  setTimeout(() => {
+    response.classList.add('show');
+    input.value = '';
+
+    setTimeout(() => {
+      response.classList.remove('show');
+    }, 3000);
+  }, 200);
+}
+
+// === File Upload Simulation ===
+const dropZone = document.getElementById('drop-zone');
+dropZone.addEventListener('dragover', (e) => {
+  e.preventDefault();
+  dropZone.style.borderColor = 'var(--accent)';
+  dropZone.style.background = 'rgba(59, 130, 246, 0.1)';
+});
+
+dropZone.addEventListener('dragleave', () => {
+  dropZone.style.borderColor = 'var(--border)';
+  dropZone.style.background = '#f9fafb';
+});
+
+dropZone.addEventListener('drop', (e) => {
+  e.preventDefault();
+  dropZone.style.borderColor = 'var(--border)';
+  dropZone.style.background = '#f9fafb';
+
+  const files = e.dataTransfer.files;
+  if (files.length > 0) {
+    alert(`파일 업로드: ${files[0].name}\nTriage API 에 전송 중...`);
+  }
+});
+
+function handleFileUpload(input) {
+  const files = input.files;
+  if (files.length > 0) {
+    dropZone.querySelector('.ingest-text').textContent = '처리 중: ' + files[0].name;
+  }
+}
+
+// === Quick Notes Data ===
+const quickNotesData = [
+  { tag: '#생각', content: 'AI 에이전트가 나를 이해하기 시작했어요.', time: '오늘 08:32', type: 'daily' },
+  { tag: '#성찰', content: '신뢰는 속도를 거부한다.', time: '오늘 07:45', type: 'reflection' },
+  { tag: '#아이디어', content: 'Fabro식 그래프를 CSP-brain 에 적용?', time: '12-05 14:20', type: 'idea' },
+  { tag: '#메모', content: '오늘 본 HR Tech 브리핑 — 자율 채용의 역설', time: '12-05 10:15', type: 'daily' }
+];
+
+function renderQuickNotes() {
+  const list = document.getElementById('quick-notes-list');
+  quickNotesData.forEach(note => {
+    const div = document.createElement('div');
+    div.className = 'note-item';
+    div.innerHTML = `
+      <div class="note-meta">
+        <span class="note-tag ${note.type}">${note.tag}</span>
+        <span class="note-time">${note.time}</span>
+      </div>
+      <div class="note-content">${note.content}</div>
+    `;
+    list.appendChild(div);
+  });
+}
+
+// === Knowledge Lists ===
+const knowledgeLists = {
+  concepts: ['[[vibe-coding]]', '[[autonomous-factory]]', '[[SDT_self-determination-theory]], '[[LMX_leaders-member_exchange]], '[[bp-signal-intelligence]],],
+  frameworks: ['[[ax-internalization]]', '[[fde-talent-model]], '[[hr-conceptual-atoms]], [[signal-trust-design-patterns]]'],
+  tools: ['[[obsidian.md]], [[claude-code]], [[git-basics]], [[notion-integration]]],
+  signals: ['[[2026-12-05-autonomous-hiring-economics]], '[[signal-skill-adjacency-matching]],]
+};
+
+function renderKnowledgeLists() {
+  Object.entries(knowledgeLists).forEach(([key, items]) => {
+    const list = document.getElementById(`${key}-list`);
+    items.forEach(item => {
+      const li = document.createElement('li');
+      li.className = 'knowledge-item';
+      li.innerHTML = `<a href="/wiki/${key}/${item.replace(/[[\]]/g, '').replace(/-/g, '_')}.html">${item}</a>`;
+      list.appendChild(li);
+    });
+  });
+}
+
+// === 초기 렌더링 ===
+renderQuickNotes();
+renderKnowledgeLists();
+</script>
+</body>
+</html>

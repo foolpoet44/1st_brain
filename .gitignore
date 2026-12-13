@@ -69,3 +69,14 @@ projects/worldmonitor/
 /sync/
 /syncs/
 /sy/
+
+# 자격파일 — 절대 커밋 금지
+.claude/.credentials.json
+**/.credentials.json
+.env
+.env.*
+!.env.example
+
+# 텔레그램 수집 offset (daily-brain.yml collect-analyze 가 커밋해야 다음 실행이 이어진다)
+# 위의 "*.json" 규칙이 이 파일을 막아 두었으므로 이 파일 하나만 예외로 푼다.
+!_ops/state/telegram_offset.json

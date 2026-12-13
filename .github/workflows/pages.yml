@@ -69,10 +69,7 @@ jobs:
       - name: Verify rendered index
         run: |
           set -euo pipefail
-          grep -o '총 [0-9]* 개\|총 [0-9]*개' _site/knowledge/index.html || {
-            echo "::error::_site/knowledge/index.html 에서 문서 수를 찾지 못했다"
-            exit 1
-          }
+          python3 _ops/scripts/verify_knowledge_index.py
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

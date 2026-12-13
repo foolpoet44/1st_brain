@@ -1,0 +1,43 @@
+---
+layout: default
+title: 지식 인덱스
+---
+<div class="container-lg px-3 my-5 markdown-body">
+
+<h1>🧠 CSP-Brain 지식 인덱스</h1>
+
+<p>
+  Vault에 축적된 지식 문서를 폴더 구분 없이 <strong>전체 최신 수정순</strong>
+  (git 마지막 커밋 기준)으로 나열합니다. 새 문서가 동기화되면 다음 배포에서 자동 갱신됩니다.
+  <a href="{{ '/' | relative_url }}">← 대시보드로 돌아가기</a>
+</p>
+
+{%- assign data_size = site.data.knowledge | size -%}
+{%- assign latest = site.data.knowledge[0] -%}
+
+<p id="knowledge-count" data-count="{{ data_size }}">총 {{ data_size }}개 · 최신 수정순</p>
+
+{% if data_size == 0 %}
+<div style="background:#fff3cd; padding:1rem; border-radius:0.5rem; margin:1rem 0;">
+  <strong>⚠️ 경고:</strong> <code>_data/knowledge.json</code>이 비어 있거나 로드되지 않았습니다.
+  <br>GitHub Actions 로그에서 <code>Generate knowledge index</code> 단계를 확인하세요.
+</div>
+{% else %}
+<p id="knowledge-latest" data-date="{{ latest.date }}" data-title="{{ latest.title }}">
+  최신: {{ latest.date }} — {{ latest.title }}
+</p>
+
+<ul class="knowledge-feed">
+  {% for d in site.data.knowledge %}
+    <li>
+      {% if d.date and d.date != "" %}
+        <small style="color:#888; font-variant-numeric:tabular-nums">{{ d.date }}</small>
+      {% endif %}
+      <a href="{{ d.url | relative_url }}">{{ d.title }}</a>
+      <small style="color:#aaa">· {{ d.dir }}</small>
+    </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+</div>

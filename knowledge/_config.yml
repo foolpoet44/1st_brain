@@ -1,0 +1,22 @@
+# Jekyll config for knowledge wiki dashboard
+title: CSP-Brain Wiki Knowledge Dashboard
+description: 위키 지식 체계 모니터링 대시보드
+url: https://foolpoet44.github.io/1st_brain
+baseurl: /1st_brain/knowledge
+
+collections:
+  knowledge:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+exclude:
+  - .gitignore
+  - .github
+  - node_modules
+  - Gemfile
+  - Gemfile.lock

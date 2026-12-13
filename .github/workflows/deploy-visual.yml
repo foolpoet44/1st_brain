@@ -1,8 +1,8 @@
 name: Update Knowledge Dashboard
 
 on:
-  schedule:
-    - cron: "0 0 * * *" # Runs at 09:00 KST daily
+  # schedule(cron "0 0 * * *", 09:00 KST) 은 daily-brain.yml 로 이관됨
+  # (cloud-sync 잡, 14:00 KST). 이중 실행·push 경합을 막으려고 여기서는 제거했다.
   push:
     branches: [main]
   workflow_dispatch: # Allows manual trigger from GitHub web UI
