@@ -588,3 +588,47 @@ def test_bad_args(vault):
     with pytest.raises(SystemExit) as ei:
         tvw.main(["bogus"], env={})
     assert ei.value.code == 2
+
+
+# ---------------------------------------------------------------------------
+# 비밀값 가림 (GitHub 푸시 보호에 걸려 수집 전체가 멈추는 사고 방지)
+# ---------------------------------------------------------------------------
+
+# 값은 모두 테스트용 가짜다. 형식만 실제와 같다.
+@pytest.mark.parametrize("secret,label", [
+    ("AIza" + "A" * 35, "GOOGLE_API_KEY"),
+    ("sk-" + "a" * 40, "OPENAI_KEY"),
+    ("sk-ant-" + "b" * 40, "ANTHROPIC_KEY"),
+    ("ghp_" + "c" * 36, "GITHUB_TOKEN"),
+    ("xoxb-1234567890-abcdefghij", "SLACK_TOKEN"),
+    ("123456789:" + "d" * 35, "TELEGRAM_BOT_TOKEN"),
+    ("AKIA" + "E" * 16, "AWS_ACCESS_KEY"),
+    ("eyJ" + "f" * 20 + "." + "g" * 20 + "." + "h" * 20, "JWT"),
+    ("-----BEGIN RSA PRIVATE KEY-----", "PRIVATE_KEY"),
+])
+def test_redact_known_secret_formats(secret, label):
+    out = tvw.sanitize_content("메모입니다 " + secret + " 끝")
+    assert secret not in out
+    assert "[REDACTED:%s]" % label in out
+    assert out.startswith("메모입니다") and out.endswith("끝")  # 주변 글은 보존
+
+
+def test_redact_leaves_normal_text_untouched():
+    text = "점심에 12:30 회의, 전화 010-1234-5678, 주문번호 20261213, task-force 구성"
+    assert tvw.sanitize_content(text) == text
+
+
+def test_redacted_secret_never_reaches_note(tmp_path):
+    key = "AIza" + "Z" * 35
+    w = VaultWriter(tmp_path)
+    th = Thought(update_id=1, chat_id=CHAT, timestamp="2026-12-13T09:00:00+09:00",
+                 content="키를 실수로 보냄 " + key)
+    path = w.write_thought(th)
+    body = path.read_text(encoding="utf-8")
+    assert key not in body and "[REDACTED:GOOGLE_API_KEY]" in body
+
+
+def test_secret_only_message_is_still_valid_length(tmp_path):
+    # 가린 뒤 길이가 10자 미만으로 줄어 거절되면 사용자가 모르고 지나간다. 표식 자체가 충분히 길다.
+    out = tvw.sanitize_content("AIza" + "Q" * 35)
+    assert len(out) >= tvw.MIN_LEN
