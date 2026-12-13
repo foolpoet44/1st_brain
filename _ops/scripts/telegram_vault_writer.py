@@ -824,6 +824,15 @@ class GeminiAnalyzer:
             text = resp["candidates"][0]["content"]["parts"][0]["text"]
         except (KeyError, IndexError, TypeError):
             text = ""  # 안전 필터 차단 등으로 후보가 없는 경우 -> 아래에서 '분석 실패' 처리
+        if not str(text).strip():
+            # 비어 있는 이유를 남긴다: MAX_TOKENS(출력 한도로 잘림) / SAFETY(차단) / 후보 없음.
+            # 단상 내용이나 응답 본문은 남기지 않고 사유 코드만 기록한다.
+            try:
+                reason = resp["candidates"][0].get("finishReason", "없음")
+            except (KeyError, IndexError, TypeError, AttributeError):
+                reason = "후보 없음(%s)" % (resp.get("promptFeedback", {}).get("blockReason", "원인 불명")
+                                          if isinstance(resp, dict) else "응답 형식 이상")
+            logger.warning("Gemini 응답이 비어 있음 (update_id=%s, 사유=%s)", thought_ref, reason)
         insight = self._to_insight(text, content, note_date, thought_ref)
         insight.model = self._model
         return insight
