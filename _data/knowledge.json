@@ -1,10 +1,1018 @@
 [
  {
+  "path": "KNOWLEDGE_PULSE.md",
+  "url": "/KNOWLEDGE_PULSE.html",
+  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
+  "dir": "root",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-09.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-09.html",
+  "title": "🌅 HR Tech 아침 브리핑 — 2026년 10월 9일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-10.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-10.html",
+  "title": "🌅 Horizon Scan — 2026년 10월 10일: \"From Change to Transformation\" 이면의 지각 변화",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-12.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-12.html",
+  "title": "🌅 Horizon Scan — 2026년 10월 12일: \"준수의 환상(Compliance Illusion)\"과 스킬의 민주화",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-13.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-13.html",
+  "title": "🌅 Morning Briefing — HR Tech Horizon, 2026-10-13",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-14.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-14.html",
+  "title": "HR Tech 브리핑: 에이전틱 리크루팅의 티핑 포인트와 신뢰의 붕괴",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-15.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-15.html",
+  "title": "🌅 Horizon Scan — 2026-10-15: AI Superagent 의 HR 정복과 거버넌스의 귀환",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-16.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-16.html",
+  "title": "에이전트의 홍수와 감시의 냉수 — 2026년 10월 16일 HR Tech 시장 브리핑",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-17.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-17.html",
+  "title": "🌅 HR Tech 아침 브리핑 — 2026-10-17",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-18.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-18.html",
+  "title": "🌅 HR Tech 브리핑 — 2026-10-18: 문화적 부채의 계절",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-19.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-19.html",
+  "title": "오케스트레이터의 탄생: 에이전틱 시대에 HR은 어떤 지휘봉을 잡는가",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-20.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-20.html",
+  "title": "에이전틱 리크루팅의 임계점: 52%가 넘어서는 순간",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-21.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-21.html",
+  "title": "🌅 Morning Horizon — HR Tech Briefing (2026-10-21)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-22.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-22.html",
+  "title": "🌅 지평의 확장: 2026년 10월 22일, 채용의 주권이 이동하는 순간",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-23.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-23.html",
+  "title": "🌅 속도의 신학, 그리고 경직의 묵시록 — HR Tech 아침 브리핑",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-24.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-24.html",
+  "title": "🌅 HR Tech 브리핑 — 2026년 10월 24일: 에이전트의 침대에서 깨어난 채용",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-25.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-25.html",
+  "title": "에이전트의 물결, 그리고 침묵하는 고장 — HR Tech 브리핑 (2026-10-25)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-26.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-26.html",
+  "title": "🧬 HR Tech 브리핑 — 2026-10-26: 에이전틱 AI의 주류 진입과 규제의 그림자",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-27.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-27.html",
+  "title": "🌅 HR Tech Morning Briefing — 2026-10-27",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-30.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-30.html",
+  "title": "🌅 에이전트가 사람을 고용하는 날: 2026년 10월, HR Tech 지평선의 지각 변동",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-31.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-10-31.html",
+  "title": "🌅 오케스트라 없는 악기들 — 에이전틱 채용의 화음과 불협화음",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-11-02.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-11-02.html",
+  "title": "🌅 Morning Horizon — 2026-11-02: 채용의 신뢰 위기, 그리고 정원사로의 전환",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-11-03.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-11-03.html",
+  "title": "🌅 HR Tech 아침 브리핑 — 2026-11-03",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-11-06.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-11-06.html",
+  "title": "2026-11-06 에이전틱 리크루팅의 오케스트라화: 단일 연주자의 시대는 끝났다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-11-07.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-11-07.html",
+  "title": "에이전트가 된 인사 데이터: 조직의 무의식이 말을 건네는 날",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-11-08.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-11-08.html",
+  "title": "🌅 Morning Horizon — HR Tech Briefing | 2026-11-08",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-13.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-13",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-09.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-09.html",
+  "title": "IO Psychology Daily Briefing — 2026-10-09",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-10.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-10.html",
+  "title": "🧠 I/O 심리학 데일리 브리핑 — 2026년 10월 10일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-12.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-12.html",
+  "title": "🧠 I/O 심리학 데일리 브리핑 — 2026-10-12",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-14.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-14.html",
+  "title": "🧠 I/O 심리학 데일리 브리핑 — 2026-10-14",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-15.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-15.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 10월 15일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-16.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-16.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 10월 16일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-17.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-17.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 10월 17일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-18.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-18.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 10월 18일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-19.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-19.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 10월 19일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-20.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-20.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026-10-20",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.html",
+  "title": "🧠 I/O 심리학 아침 브리핑 — 2026년 10월 22일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-23.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-23.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 10월 23일: 조직은 기계를 넘어 감정의 생태계이다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-24.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-24.html",
+  "title": "🧠 I/O Psychology Morning Briefing — 2026-10-24",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-25.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-25.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026-10-25",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-26.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-26.html",
+  "title": "🧠 오늘의 I/O 심리학 브리핑 — 2026년 10월 26일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-27.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-27.html",
+  "title": "🧠 I/O Psychology Morning Briefing — 2026-10-27",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-30.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-30.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026-10-30",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-10-31.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-31.html",
+  "title": "🧠 I/O 심리학 브리핑 — 에이전틱 조직의 심리학",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-01.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-01.html",
+  "title": "🧠 I/O Psychology Morning Briefing — 2026-11-01",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-02.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-02.html",
+  "title": "🧠 I/O 심리학 아침 브리핑 — 2026년 11월 2일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-03.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-03.html",
+  "title": "🧠 I/O 심리학 아침 브리핑 — 2026년 11월 3일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-04.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-04.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026년 11월 4일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-06.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-06.html",
+  "title": "🧠 오늘의 I/O 심리학 브리핑: 인간과 기계의 공동 진화 서사",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-07.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-07.html",
+  "title": "🧠 I/O Psychology 아침 브리핑 — 2026년 11월 7일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-11-08.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-11-08.html",
+  "title": "🧠 I/O Psychology Morning Briefing — 2026-11-08",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11.html",
+  "title": "🧠 I/O Psychology Morning Briefing — 2026-12-11",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-09.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-09.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 10월 9일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-10.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-10.html",
+  "title": "돈의 이동 — Morning Briefing (2026-10-10)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-12.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-12.html",
+  "title": "MONEY-FLOW 브리핑 — 2026년 10월 12일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-13.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-13.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 10월 13일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-14.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-14.html",
+  "title": "📜 MONEY-FLOW 브리핑 — 2026년 10월 14일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-16.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-16.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 10월 16일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-19.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-19.html",
+  "title": "🌊 MONEY-FLOW 브리핑 — 2026년 10월 19일 (월)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-20.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-20.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026-10-20",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-21.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-21.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 10월 21일 (화)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-23.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-23.html",
+  "title": "🏛️ Money Flow Morning Briefing — 2026-10-23",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-25.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-25.html",
+  "title": "🌊 Money-Flow Morning Briefing — 2026-10-25",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-27.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-27.html",
+  "title": "MONEY-FLOW 브리핑 — 2026년 10월 27일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-28.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-28.html",
+  "title": "💰 돈의 흐름 브리핑 — 2026년 10월 28일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-29.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-29.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 10월 29일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-30.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-30.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 10월 30일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-31.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-10-31.html",
+  "title": "🌙 MONEY-FLOW 브리핑: 2026년 10월 31일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-01.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-01.html",
+  "title": "🏛️ MONEY-FLOW Morning Briefing — 2026-11-01",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-02.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-02.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 11월 2일, 월요일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-03.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-03.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 11월 3일, 화요일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-04.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-04.html",
+  "title": "돈의 심리학: 트라우마를 넘어 정원을 가꾸다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-05.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-05.html",
+  "title": "🌊 Money Flow Morning Briefing — 2026-11-05",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-06.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-06.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 11월 6일 (금)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-07.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-07.html",
+  "title": "MONEY-FLOW 브리핑: 보수의 시간이 흐르는 방식",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-08.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-11-08.html",
+  "title": "🏛️ MONEY-FLOW 브리핑 — 2026년 11월 8일",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-13.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-13.html",
+  "title": "🌊 2026년 12월 3주 — 연준 풋이 사라지고, 금이 안전자산이기를 그치다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-10-20.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-10-20.html",
+  "title": "🧠 csp-brain 일일 기억 공고화 리포트 — 2026-10-20",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-11-07.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-11-07.html",
+  "title": "🧠 csp-brain 지식 대사 리포트 — 2026-11-07",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-10_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-10_hermes.html",
+  "title": "🧠 저녁 성찰 — Evening Reflect 2026-10-10",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-11_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-11_hermes.html",
+  "title": "🧠 저녁 성찰 — Evening Reflect 2026-10-11",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-12_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-12_hermes.html",
+  "title": "🧠 저녉 성찰 — Evening Reflect 2026-10-12",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-13_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-13_hermes.html",
+  "title": "🧠 저녉 성찰 — Evening Reflect 2026-10-13",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-18_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-18_hermes.html",
+  "title": "2026-10-18 Evening Reflect — 5일간의 기록 침묵은 \"할 일이 없었다\"와 \"기록하지 않았다\"를 구별하지 못하는 상태다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-19_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-19_hermes.html",
+  "title": "2026-10-19 Evening Reflect — 6일간의 기록 침묵은 끝났고, 그 침묵의 첫 흔적이 오늘이다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-21_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-21_hermes.html",
+  "title": "2026-10-21 Evening Reflect — 기록 장치가 엿새 만에 숨을 쉬기 시작했다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-24_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-24_hermes.html",
+  "title": "저녁 성찰 — 2026-10-24",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-26_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-26_hermes.html",
+  "title": "저녁 성찰 — 2026-10-26",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-28_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-28_hermes.html",
+  "title": "저녁 성찰 — 2026-10-28",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-11-01_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-11-01_hermes.html",
+  "title": "2026-11-01 Evening Reflect — 열여덟 일의 기록 침묵은 \"없음\"이 아니라 \"볼 수 없음\"이다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-11-03_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-11-03_hermes.html",
+  "title": "2026-11-03 Evening Reflect — AI가 동료가 되는 날, 우리는 번역자가 된다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-11-04_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-11-04_hermes.html",
+  "title": "저녁 성찰 — 2026-11-04",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-11-05_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-11-05_hermes.html",
+  "title": "2026-11-05 Evening Reflect — 스물셋 일의 침묵 끝에 성찰이 돌았지만, 원장은 여전히 멈춰 있다",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-11-06_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-11-06_hermes.html",
+  "title": "저녁 성찰 — 2026-10-13 (오늘의 작업 복기)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-11-08_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-11-08_hermes.html",
+  "title": "저녁 성찰 — 2026-11-08 (파이프라인 붕괴 26일째, 숨 쉬는 생산과 멈춘 기록)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-12_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-12_hermes.html",
+  "title": "저녁 성찰 — 2026-12-12 (기록은 돌아왔는데, 담을 것이 비었다)",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-10-10.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-10-10.html",
+  "title": "TELEGRAM_SUMMARY_2026-10-10",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-10-12.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-10-12.html",
+  "title": "TELEGRAM_SUMMARY_2026-10-12",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-10-13.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-10-13.html",
+  "title": "TELEGRAM_SUMMARY_2026-10-13",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-11-03.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-11-03.html",
+  "title": "🌙 저녁 성찰 요약 — 2026-11-03",
+  "dir": "outputs",
+  "date": "2026-12-13"
+ },
+ {
+  "path": "Atoms/concepts/ax-internalization.md",
+  "url": "/Atoms/concepts/ax-internalization.html",
+  "title": "AX Internalization (AI Transformation)",
+  "dir": "Atoms",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Atoms/concepts/brain-system.md",
+  "url": "/Atoms/concepts/brain-system.html",
+  "title": "개념: CSP Brain 시스템",
+  "dir": "Atoms",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Atoms/concepts/data-sensing.md",
+  "url": "/Atoms/concepts/data-sensing.html",
+  "title": "Data Sensing (L1/L2/L3 Architecture)",
+  "dir": "Atoms",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Atoms/concepts/knowledge-capitalization.md",
+  "url": "/Atoms/concepts/knowledge-capitalization.html",
+  "title": "오늘의 인사이트: 지식의 자산화 (Knowledge Capitalization)",
+  "dir": "Atoms",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Atoms/concepts/vibe-coding.md",
+  "url": "/Atoms/concepts/vibe-coding.html",
+  "title": "Vibe-Coding",
+  "dir": "Atoms",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Atoms/concepts/weak-signal-theory.md",
+  "url": "/Atoms/concepts/weak-signal-theory.html",
+  "title": "Weak Signal Theory (Ansoff)",
+  "dir": "Atoms",
+  "date": "2026-12-12"
+ },
+ {
   "path": "CLAUDE.md",
   "url": "/CLAUDE.html",
   "title": "CSP-Brain — Agent Operating Manual",
   "dir": "root",
-  "date": "2026-12-05"
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Type/Signal.md",
+  "url": "/Type/Signal.html",
+  "title": "Signal",
+  "dir": "Type",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "Type/Task.md",
+  "url": "/Type/Task.html",
+  "title": "Task",
+  "dir": "Type",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "decisions/2026-04-28-karpathy-skills-adoption.md",
+  "url": "/decisions/2026-04-28-karpathy-skills-adoption.html",
+  "title": "결정: Karpathy Skills 00_brain 적용",
+  "dir": "decisions",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "outputs/test/WIKI_FORMAT_TEST_2026-12-11.md",
+  "url": "/outputs/test/WIKI_FORMAT_TEST_2026-12-11.html",
+  "title": "지식 대사 파이프라인 — 수집에서 평가까지의 흐름",
+  "dir": "outputs",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "people/csp-CSP.md",
+  "url": "/people/csp-CSP.html",
+  "title": "Person: CSP",
+  "dir": "people",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W19.md",
+  "url": "/weekly/2026-W19.html",
+  "title": "Weekly — 2026-W19 (2026-05-04 ~ 2026-05-10)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W20.md",
+  "url": "/weekly/2026-W20.html",
+  "title": "Weekly — 2026-W20 (2026-05-11 ~ 2026-05-17)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W21.md",
+  "url": "/weekly/2026-W21.html",
+  "title": "Weekly — 2026-W21 (2026-05-18 ~ 2026-05-24)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W22.md",
+  "url": "/weekly/2026-W22.html",
+  "title": "Weekly — 2026-W22 (2026-05-25 ~ 2026-05-31)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W23.md",
+  "url": "/weekly/2026-W23.html",
+  "title": "Weekly — 2026-W23 (2026-06-01 ~ 2026-06-07)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W24.md",
+  "url": "/weekly/2026-W24.html",
+  "title": "Weekly — 2026-W24 (2026-06-08 ~ 2026-06-14)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W25.md",
+  "url": "/weekly/2026-W25.html",
+  "title": "Weekly — 2026-W25 (2026-06-15 ~ 2026-06-21)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W26.md",
+  "url": "/weekly/2026-W26.html",
+  "title": "Weekly — 2026-W26 (2026-06-22 ~ 2026-06-28)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W27.md",
+  "url": "/weekly/2026-W27.html",
+  "title": "Weekly — 2026-W27 (2026-06-29 ~ 2026-07-05)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W28.md",
+  "url": "/weekly/2026-W28.html",
+  "title": "Weekly — 2026-W28 (2026-07-06 ~ 2026-07-12)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W29.md",
+  "url": "/weekly/2026-W29.html",
+  "title": "Weekly — 2026-W29 (2026-07-13 ~ 2026-07-19)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W30.md",
+  "url": "/weekly/2026-W30.html",
+  "title": "Weekly — 2026-W30 (2026-07-20 ~ 2026-07-26)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W31.md",
+  "url": "/weekly/2026-W31.html",
+  "title": "Weekly — 2026-W31 (2026-07-27 ~ 2026-08-02)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W32.md",
+  "url": "/weekly/2026-W32.html",
+  "title": "Weekly — 2026-W32 (2026-08-03 ~ 2026-08-09)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W33.md",
+  "url": "/weekly/2026-W33.html",
+  "title": "Weekly — 2026-W33 (2026-08-10 ~ 2026-08-16)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W34.md",
+  "url": "/weekly/2026-W34.html",
+  "title": "Weekly — 2026-W34 (2026-08-17 ~ 2026-08-23)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W35.md",
+  "url": "/weekly/2026-W35.html",
+  "title": "Weekly — 2026-W35 (2026-08-24 ~ 2026-08-30)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W36.md",
+  "url": "/weekly/2026-W36.html",
+  "title": "Weekly — 2026-W36 (2026-08-31 ~ 2026-09-06)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W37.md",
+  "url": "/weekly/2026-W37.html",
+  "title": "Weekly — 2026-W37 (2026-09-07 ~ 2026-09-13)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W38.md",
+  "url": "/weekly/2026-W38.html",
+  "title": "Weekly — 2026-W38 (2026-09-14 ~ 2026-09-20)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W39.md",
+  "url": "/weekly/2026-W39.html",
+  "title": "Weekly — 2026-W39 (2026-09-21 ~ 2026-09-27)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W40.md",
+  "url": "/weekly/2026-W40.html",
+  "title": "Weekly — 2026-W40 (2026-09-28 ~ 2026-10-04)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W41.md",
+  "url": "/weekly/2026-W41.html",
+  "title": "Weekly — 2026-W41 (2026-10-05 ~ 2026-10-11)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W42.md",
+  "url": "/weekly/2026-W42.html",
+  "title": "Weekly — 2026-W42 (2026-10-12 ~ 2026-10-18)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W43.md",
+  "url": "/weekly/2026-W43.html",
+  "title": "Weekly — 2026-W43 (2026-10-19 ~ 2026-10-25)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W44.md",
+  "url": "/weekly/2026-W44.html",
+  "title": "Weekly — 2026-W44 (2026-10-26 ~ 2026-11-01)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W45.md",
+  "url": "/weekly/2026-W45.html",
+  "title": "Weekly — 2026-W45 (2026-11-02 ~ 2026-11-08)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W46.md",
+  "url": "/weekly/2026-W46.html",
+  "title": "Weekly — 2026-W46 (2026-11-09 ~ 2026-11-15)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W47.md",
+  "url": "/weekly/2026-W47.html",
+  "title": "Weekly — 2026-W47 (2026-11-16 ~ 2026-11-22)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W48.md",
+  "url": "/weekly/2026-W48.html",
+  "title": "Weekly — 2026-W48 (2026-11-23 ~ 2026-11-29)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "weekly/2026-W49.md",
+  "url": "/weekly/2026-W49.html",
+  "title": "Weekly — 2026-W49 (2026-11-30 ~ 2026-12-06)",
+  "dir": "weekly",
+  "date": "2026-12-12"
+ },
+ {
+  "path": "outputs/weekly/2026-W49.md",
+  "url": "/outputs/weekly/2026-W49.html",
+  "title": "주간 다이제스트 2026-W49",
+  "dir": "outputs",
+  "date": "2026-12-11"
  },
  {
   "path": "outputs/weekly/2026-W48.md",
@@ -523,6 +1531,13 @@
   "title": "저녁 성찰 (Evening Reflect) — 2026-10-15 (木)",
   "dir": "outputs",
   "date": "2026-10-15"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-08_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-08_hermes.html",
+  "title": "저녁 성찰 — 완료는 발신측의 선언이 아니라 원격이 우리 해시를 가졌다는 수신측 확인",
+  "dir": "outputs",
+  "date": "2026-10-14"
  },
  {
   "path": "outputs/daily-reflect/REFLECT_2026-10-14.md",
@@ -1692,13 +2707,6 @@
   "title": "저녁 성찰 (Evening Reflect) — 2026-09-24 (木)",
   "dir": "outputs",
   "date": "2026-09-24"
- },
- {
-  "path": "KNOWLEDGE_PULSE.md",
-  "url": "/KNOWLEDGE_PULSE.html",
-  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
-  "dir": "root",
-  "date": "2026-09-23"
  },
  {
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-09-20.md",
@@ -3605,13 +4613,6 @@
   "date": "2026-08-06"
  },
  {
-  "path": "Type/Signal.md",
-  "url": "/Type/Signal.html",
-  "title": "Signal",
-  "dir": "Type",
-  "date": "2026-08-05"
- },
- {
   "path": "concepts/human-agency-paradox.md",
   "url": "/concepts/human-agency-paradox.html",
   "title": "Human Agency 의 역설 (Paradox of Human Agency)",
@@ -4280,13 +5281,6 @@
   "path": "Type/Resource.md",
   "url": "/Type/Resource.html",
   "title": "Resource",
-  "dir": "Type",
-  "date": "2026-07-27"
- },
- {
-  "path": "Type/Task.md",
-  "url": "/Type/Task.html",
-  "title": "Task",
   "dir": "Type",
   "date": "2026-07-27"
  },
