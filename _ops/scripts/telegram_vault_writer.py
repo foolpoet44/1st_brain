@@ -173,6 +173,9 @@ _SECRET_PATTERNS = [
     # 순서 주의: sk-ant- 는 아래 일반 sk- 패턴에도 걸리므로 구체적인 것을 먼저 둔다
     ("ANTHROPIC_KEY", re.compile(r"sk-ant-[A-Za-z0-9_-]{20,}")),
     ("OPENAI_KEY", re.compile(r"sk-(?:proj-)?[A-Za-z0-9_-]{20,}")),
+    # OAuth Client ID 자체는 공개용 식별자지만 GitHub 푸시 보호가 차단 대상으로 보므로 가린다
+    ("GOOGLE_OAUTH_CLIENT_ID", re.compile(r"[0-9]{6,}-[a-z0-9]{20,}\.apps\.googleusercontent\.com")),
+    ("GOOGLE_OAUTH_CLIENT_SECRET", re.compile(r"GOCSPX-[A-Za-z0-9_-]{20,}")),
     ("GITHUB_TOKEN", re.compile(r"gh[pousr]_[A-Za-z0-9]{30,}")),
     ("GITHUB_PAT", re.compile(r"github_pat_[A-Za-z0-9_]{40,}")),
     ("SLACK_TOKEN", re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}")),

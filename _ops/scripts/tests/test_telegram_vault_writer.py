@@ -605,6 +605,8 @@ def test_bad_args(vault):
     ("AKIA" + "E" * 16, "AWS_ACCESS_KEY"),
     ("eyJ" + "f" * 20 + "." + "g" * 20 + "." + "h" * 20, "JWT"),
     ("-----BEGIN RSA PRIVATE KEY-----", "PRIVATE_KEY"),
+    ("123456789012-" + "a" * 32 + ".apps.googleusercontent.com", "GOOGLE_OAUTH_CLIENT_ID"),
+    ("GOCSPX-" + "i" * 28, "GOOGLE_OAUTH_CLIENT_SECRET"),
 ])
 def test_redact_known_secret_formats(secret, label):
     out = tvw.sanitize_content("메모입니다 " + secret + " 끝")
