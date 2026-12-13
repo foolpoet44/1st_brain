@@ -634,3 +634,25 @@ def test_secret_only_message_is_still_valid_length(tmp_path):
     # 가린 뒤 길이가 10자 미만으로 줄어 거절되면 사용자가 모르고 지나간다. 표식 자체가 충분히 길다.
     out = tvw.sanitize_content("AIza" + "Q" * 35)
     assert len(out) >= tvw.MIN_LEN
+
+
+# ---------------------------------------------------------------------------
+# 빈 응답 사유 기록 (JSON 미발견 원인을 MAX_TOKENS / SAFETY 로 가르기 위함)
+# ---------------------------------------------------------------------------
+
+def test_empty_response_logs_finish_reason(caplog):
+    reply = {"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": [{"text": ""}]}}]}
+    an, _, _ = make_analyzer(reply)
+    with caplog.at_level(logging.WARNING):
+        ins = an.analyze("원문 내용입니다", "2026-12-11", 7)
+    assert ins.analysis_failed
+    assert "MAX_TOKENS" in caplog.text and "update_id=7" in caplog.text
+    assert "원문 내용입니다" not in caplog.text  # 단상 내용은 로그에 남기지 않는다
+
+
+def test_blocked_prompt_logs_block_reason(caplog):
+    reply = {"promptFeedback": {"blockReason": "SAFETY"}}
+    an, _, _ = make_analyzer(reply)
+    with caplog.at_level(logging.WARNING):
+        an.analyze("원문 내용입니다", "2026-12-11", 8)
+    assert "SAFETY" in caplog.text
