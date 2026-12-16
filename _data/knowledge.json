@@ -42,6 +42,13 @@
   "date": "2026-12-16"
  },
  {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-16.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-16.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-16",
+  "dir": "outputs",
+  "date": "2026-12-16"
+ },
+ {
   "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-13.md",
   "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-13.html",
   "title": "I/O 심리학·행동·인지 브리핑 — 2026년 12월 13일",
@@ -49,9 +56,23 @@
   "date": "2026-12-16"
  },
  {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026년 12월 16일",
+  "dir": "outputs",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-16.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-16.html",
+  "title": "저녁 성찰 — 2026-12-16 (장부는 내용이 아니라 자리를 센다)",
+  "dir": "outputs",
+  "date": "2026-12-16"
+ },
+ {
   "path": "outputs/daily-reflect/REFLECT_2026-12-16_hermes.md",
   "url": "/outputs/daily-reflect/REFLECT_2026-12-16_hermes.html",
-  "title": "저녁 성찰 — 2026-12-16 (요약이 지운 것을 세는 날)",
+  "title": "저녁 성찰 — 2026-12-16 (누가 그 자리에 있었고, 누가 말하지 않았는가)",
   "dir": "outputs",
   "date": "2026-12-16"
  },
