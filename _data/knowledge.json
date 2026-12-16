@@ -1,17 +1,73 @@
 [
  {
+  "path": "KNOWLEDGE_PULSE.md",
+  "url": "/KNOWLEDGE_PULSE.html",
+  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
+  "dir": "root",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_HR-TECH_2026-11-04.md",
+  "url": "/Users/dkmac/csp-brain/outputs/briefings/BRIEFING_HR-TECH_2026-11-04.html",
+  "title": "🌅 HR Tech Morning Briefing — 2026.11.04",
+  "dir": "Users",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.md",
+  "url": "/Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.html",
+  "title": "🧠 I/O 심리학 브리핑 — 2026-10-22",
+  "dir": "Users",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md",
+  "url": "/Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.html",
+  "title": "I/O Psychology Daily Briefing — 2026-12-12",
+  "dir": "Users",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "Users/dkmac/csp-brain/outputs/daily-reflect/REFLECT_2026-10-25_hermes.md",
+  "url": "/Users/dkmac/csp-brain/outputs/daily-reflect/REFLECT_2026-10-25_hermes.html",
+  "title": "🌙 저녁 성찰 (Evening Reflect) — 2026-10-25",
+  "dir": "Users",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "Users/dkmac/csp-brain/outputs/daily-reflect/TELEGRAM_SEND_LOG_2026-10-25.md",
+  "url": "/Users/dkmac/csp-brain/outputs/daily-reflect/TELEGRAM_SEND_LOG_2026-10-25.html",
+  "title": "📤 텔레그램 전송 로그 — 2026-10-25",
+  "dir": "Users",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-13.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-13.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026년 12월 13일",
+  "dir": "outputs",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-16_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-16_hermes.html",
+  "title": "저녁 성찰 — 2026-12-16 (요약이 지운 것을 세는 날)",
+  "dir": "outputs",
+  "date": "2026-12-16"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-12-16.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-12-16.html",
+  "title": "🌙 저녁 성찰 요약 — 2026-12-16",
+  "dir": "outputs",
+  "date": "2026-12-16"
+ },
+ {
   "path": "outputs/weekly/2026-W50.md",
   "url": "/outputs/weekly/2026-W50.html",
   "title": "주간 다이제스트 2026-W50",
   "dir": "outputs",
   "date": "2026-12-14"
- },
- {
-  "path": "KNOWLEDGE_PULSE.md",
-  "url": "/KNOWLEDGE_PULSE.html",
-  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
-  "dir": "root",
-  "date": "2026-12-13"
  },
  {
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-10-09.md",
