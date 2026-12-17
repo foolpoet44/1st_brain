@@ -597,3 +597,9 @@ Protocol 1-b 일일 규칙 첫 적용. 오늘(KST) 생성된 Drive 파일 6 건 
 
 - 10-12 편입한 `wiki/concepts/vibe-to-prompt-music.md` 는 개인 취향 신호(긱스 〈짝사랑〉 도입부 기타 리프 선호, 유튜브 링크)를 담고 있었다. 위키는 Pages로 공개 발행되므로, CSP 결정에 따라 비공개 취향 묶음 `personal/taste/concepts/vibe-to-prompt-music.md` 로 옮기고 위키에서 삭제했다. 원장에 `relocated` 줄을 추가했다.
 - 앞으로 드라이브 수집에서 취향 신호를 만나면 처음부터 취향 묶음으로 보낸다(Protocol 1-b c').
+
+## 2026-12-17 — Drive backfill (12-10~12-17)
+Protocol 1-b `drive backfill` (CSP 지시). Drive 신규 16건 중 1건 편입, 2묶음 관찰/skip.
+- `캐싱 기반 컴플라이언스 설계` → wiki/concepts/caching-based-compliance-design.md / **new**
+- EXI 스킬체계 ' - 복사' xlsx → skip (사본)
+- AI/ML 서적 PDF 12건 + zip → observed (제3자 저작물, 본문 수입 안 함)
