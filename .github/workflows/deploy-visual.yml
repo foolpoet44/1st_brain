@@ -15,14 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           submodules: false
           # 지식 관제탑은 위키의 시간 흐름을 저장 기록 전체에서 계산한다 (2026-12-18)
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
           python-version: "3.10"
 
@@ -42,4 +42,8 @@ jobs:
           git config --global user.email "hermes@agentic.engineering"
           git add data.json _ops/web/data.json _ops/web/history.jsonl atlas.json atlas-search.json atlas.html _ops/web/atlas.json
           git commit -m "Cloud Sync: Dashboard Pulse Update [Automated]" || echo "No changes to commit"
-          git push origin main
+          git pull --rebase --autostash origin main && git push origin main || {
+            echo "push 실패 — 5초 후 1회 재시도"
+            sleep 5
+            git pull --rebase --autostash origin main && git push origin main
+          }
