@@ -71,6 +71,22 @@ class SplitTest(unittest.TestCase):
         self.assertTrue(all(len(p) <= rag.MAX_CHUNK for p in parts))
 
 
+class MonthTest(unittest.TestCase):
+    def test_query_months(self):
+        import datetime as dt
+        today = dt.date(2026, 12, 19)
+        self.assertEqual(rag.query_months("12월 브리핑", today), {"2026-12"})
+        self.assertEqual(rag.query_months("6~7월 동안", today), {"2026-06", "2026-07"})
+        self.assertEqual(rag.query_months("2025년 3월", today), {"2025-03"})
+        self.assertEqual(rag.query_months("결정 피로", today), set())
+        # 1월에 "12월"을 물으면 작년 12월이다
+        self.assertEqual(rag.query_months("12월", dt.date(2027, 1, 5)), {"2026-12"})
+
+    def test_doc_month(self):
+        self.assertEqual(rag.doc_month("outputs/briefings/BRIEFING_HR-TECH_2026-12-17"), "2026-12")
+        self.assertIsNone(rag.doc_month("wiki/concepts/decision-fatigue"))
+
+
 class ExportTest(unittest.TestCase):
     def test_public_export_safe_and_stable(self):
         import json
