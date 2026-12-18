@@ -90,6 +90,33 @@ class SummaryTest(unittest.TestCase):
             self.assertTrue(gc.is_private("inbox/taste/card.md"))
 
 
+class LedgerTest(unittest.TestCase):
+    def test_priority_frontmatter_over_ledger_over_auto(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            for rel, text in [("wiki/concepts/a.md", DOC_WITH_SUMMARY), ("wiki/concepts/b.md", DOC_WITHOUT_SUMMARY),
+                              ("wiki/concepts/c.md", DOC_WITHOUT_SUMMARY), ("wiki/concepts/e.md", DOC_WITHOUT_SUMMARY)]:
+                (root / rel).parent.mkdir(parents=True, exist_ok=True)
+                (root / rel).write_text(text, encoding="utf-8")
+            ledger = root / "_ops" / "context" / "summaries.tsv"
+            ledger.parent.mkdir(parents=True)
+            ledger.write_text("# 경로\t요약\t상태\t날짜\n"
+                              "wiki/concepts/a.md\t장부가 머리말을 이기면 안 됨\tdraft\t2026-12-19\n"
+                              "wiki/concepts/b.md\t확인된 요약\tconfirmed\t2026-12-19\n"
+                              "wiki/concepts/c.md\tAI 초안 요약\tdraft\t2026-12-19\n"
+                              "wiki/concepts/e.md\t상태가 이상한 줄\tmaybe\t2026-12-19\n", encoding="utf-8")
+            rows = {r["path"]: r for _, rs in gc.collect(root) for r in rs}
+            index = gc.render_index(gc.collect(root), dt.date(2026, 12, 19))
+        self.assertEqual((rows["wiki/concepts/a.md"]["src"], rows["wiki/concepts/a.md"]["summary"]),
+                         ("fm", "의지가 아니라 결정 구조의 문제"))
+        self.assertEqual(rows["wiki/concepts/b.md"]["src"], "confirmed")
+        self.assertEqual(rows["wiki/concepts/c.md"]["src"], "draft")
+        self.assertEqual(rows["wiki/concepts/e.md"]["src"], "auto")
+        self.assertIn("— ✎ AI 초안 요약", index)
+        self.assertIn("— 확인된 요약", index)
+        self.assertIn("확인된 요약 2편 · ✎ AI 초안(확인 전) 1편 · ≈ 자동 발췌 1편", index)
+
+
 class NowTest(unittest.TestCase):
     def test_recent_changes_window(self):
         log = "## [2026-12-18] 새 문서 [KNOWLEDGE]\n\n## [2026-12-01] 오래된 일 [OPS]\n\n## [2026-12-12] 경계 [OPS]\n"

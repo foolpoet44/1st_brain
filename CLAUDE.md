@@ -227,6 +227,8 @@ evidence: confirmed | mixed | inferred
 ---
 ```
 
+`summary:` 는 새로 만드는 문서부터 머리말에 쓴다. 기존 문서의 요약은 `_ops/context/summaries.tsv`(요약 장부, `draft`=AI 초안 → `confirmed`=CSP 확인)에 둔다. 기존 문서 머리말을 한꺼번에 고치면 저장 기록상 "고친 문서"가 되어 관제탑의 문서 나이 지표가 왜곡되기 때문이다.
+
 ### 인식 상태 표시 (2026-10-13)
 
 Compiled Truth의 소절이나 문장에 `[confirmed]`(CSP 직접 진술·원문 확인) · `[inferred]`(AI 해석·연결·추정) · `[unknown]`(근거 부족)을 붙인다. `inferred`는 Timeline에 `CSP 확인 YYYY-MM-DD` 한 줄이 생기기 전에는 `confirmed`로 올리지 않는다. 새로 만들거나 Compiled Truth를 고치는 문서부터 적용하고, 기존 문서는 일괄 소급하지 않는다. INGEST도 이 규칙의 출처별 기본값을 따른다. 상세는 `.claude/rules/epistemic-status.md`.

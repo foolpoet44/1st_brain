@@ -10,8 +10,15 @@
 - _ops/context/INDEX.md : wiki/·projects/·decisions/ 문서 한 줄 목록
 - _ops/context/NOW.md   : 활성 프로젝트, 최근 변경, 수집 상태
 
-요약 칸 규칙: 머리말에 summary: 가 있으면 그대로 쓴다. 없으면 Compiled Truth(없으면 본문)
-첫 문장을 자동으로 뽑고 앞에 ≈ 를 붙인다. ≈ 는 "사람이 확인하지 않은 자동 발췌"라는 뜻이다.
+요약 칸 규칙 (우선순위 순):
+1. 문서 머리말의 summary:            — 표시 없음
+2. 요약 장부의 confirmed 줄           — 표시 없음 (CSP 확인)
+3. 요약 장부의 draft 줄               — ✎ (AI 초안, CSP 확인 전)
+4. Compiled Truth(없으면 본문) 첫 문장 — ≈ (자동 발췌)
+
+요약 장부(_ops/context/summaries.tsv)를 따로 두는 이유: 기존 문서 머리말에 요약을 써넣으면
+그 문서가 "이번에 고친 문서"로 저장 기록에 잡힌다. 지식 관제탑은 저장 기록으로 문서의 나이를
+세므로, 145편을 한꺼번에 고치면 "오래 손대지 않은 문서" 같은 건강 지표가 하루아침에 왜곡된다.
 
 AI 를 부르지 않고 표준 라이브러리만 쓴다. 같은 입력이면 같은 결과가 나온다.
 개인 영역(personal/, inbox/taste/)은 읽지도 싣지도 않는다.
@@ -36,6 +43,8 @@ INDEX_GROUPS = [
 PRIVATE_PREFIXES = ("personal/", "inbox/taste/")
 SUMMARY_MAX = 90
 RECENT_DAYS = 7
+LEDGER = OUT / "summaries.tsv"
+MARKS = {"fm": "", "confirmed": "", "draft": "✎ ", "auto": "≈ "}
 DRIVE_WARN_DAYS = 3
 # 요약이 아니라 출처·날짜를 적은 줄 — 자동 발췌에서 건너뛴다
 META_LINE = re.compile(r"^(\(|（|(작성일|작성자|출처|원문|날짜|태그|관련|source|date)\s*[:：]|\d{4}-\d{2}-\d{2}\s*(신설|갱신|작성|생성))", re.I)
@@ -101,19 +110,35 @@ def describe(path):
     text = path.read_text(encoding="utf-8", errors="ignore")
     fm, body = split_frontmatter(text)
     if fm.get("summary"):
-        summary, auto = clip(plain(fm["summary"])), False
+        summary, src = clip(plain(fm["summary"])), "fm"
     else:
-        summary, auto = first_sentence(body), True
+        summary, src = first_sentence(body), "auto"
     meta = "·".join(x for x in (fm.get("type"), fm.get("status"), fm.get("evidence")) if x)
-    return dict(title=title_of(fm, body, path), meta=meta, summary=summary, auto=auto,
+    return dict(title=title_of(fm, body, path), meta=meta, summary=summary, src=src, auto=src == "auto",
                 status=fm.get("status", ""), updated=fm.get("updated", ""))
+
+
+def load_ledger(path=LEDGER):
+    """요약 장부: `경로<TAB>요약<TAB>상태(draft|confirmed)<TAB>날짜`. # 으로 시작하는 줄은 설명."""
+    ledger = {}
+    if not path.exists():
+        return ledger
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        cols = line.split("\t")
+        if len(cols) >= 3 and cols[1].strip() and cols[2].strip() in ("draft", "confirmed"):
+            ledger[cols[0].strip()] = (clip(cols[1].strip()), cols[2].strip())
+    return ledger
 
 
 def is_private(rel):
     return rel.startswith(PRIVATE_PREFIXES)
 
 
-def collect(root=ROOT):
+def collect(root=ROOT, ledger=None):
+    if ledger is None:
+        ledger = load_ledger(root / "_ops" / "context" / "summaries.tsv")
     groups = []
     for label, pattern in INDEX_GROUPS:
         rows = []
@@ -121,7 +146,11 @@ def collect(root=ROOT):
             rel = p.relative_to(root).as_posix()
             if is_private(rel) or p.name == "_index.md":
                 continue
-            rows.append(dict(path=rel, **describe(p)))
+            row = dict(path=rel, **describe(p))
+            if row["src"] == "auto" and rel in ledger:
+                row["summary"], row["src"] = ledger[rel]
+                row["auto"] = False
+            rows.append(row)
         groups.append((label, rows))
     return groups
 
@@ -131,12 +160,12 @@ def collect(root=ROOT):
 # ---------------------------------------------------------------------------
 def render_index(groups, today):
     rows = [r for _, rs in groups for r in rs]
-    manual = sum(1 for r in rows if not r["auto"])
+    count = {k: sum(1 for r in rows if r["src"] == k) for k in MARKS}
     out = [
         "# 지도 — 위키·프로젝트·결정 문서 한 줄 목록",
         "",
-        f"> 자동 생성 {today} · `_ops/scripts/gen_context.py` · 직접 고치지 말 것 (머리말 `summary:` 를 고치면 다음 생성에 반영된다).",
-        f"> 문서 {len(rows)}편 · 사람이 쓴 요약 {manual}편 · 나머지는 자동 발췌(≈, 확인되지 않음).",
+        f"> 자동 생성 {today} · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.",
+        f"> 문서 {len(rows)}편 · 확인된 요약 {count['fm'] + count['confirmed']}편 · ✎ AI 초안(확인 전) {count['draft']}편 · ≈ 자동 발췌 {count['auto']}편.",
         "> 쓰는 법: 여기서 읽을 문서를 고르고, 그 문서의 Compiled Truth 부터 읽는다.",
         "",
     ]
@@ -151,7 +180,7 @@ def render_index(groups, today):
                 sub = folder
                 out += ["", f"### {folder}/"]
             meta = f" ({r['meta']})" if r["meta"] else ""
-            mark = "≈ " if r["auto"] and r["summary"] else ""
+            mark = MARKS[r["src"]] if r["summary"] else ""
             summ = f" — {mark}{r['summary']}" if r["summary"] else ""
             out.append(f"- `{r['path']}` {r['title']}{meta}{summ}")
         out.append("")
@@ -213,7 +242,7 @@ def render_now(groups, today, root=ROOT):
     active = [r for r in projects if r["status"] != "archived"]
     for r in active:
         upd = f", 갱신 {r['updated']}" if r["updated"] else ""
-        mark = "≈ " if r["auto"] and r["summary"] else ""
+        mark = MARKS[r["src"]] if r["summary"] else ""
         out.append(f"- **{r['title']}** (`{r['path']}`, {r['status'] or '상태 미기재'}{upd}) — {mark}{r['summary'] or '요약 없음'}")
     out.append("")
 
@@ -250,9 +279,10 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "INDEX.md").write_text(render_index(groups, today), encoding="utf-8")
     (OUT / "NOW.md").write_text(render_now(groups, today), encoding="utf-8")
-    n = sum(len(rs) for _, rs in groups)
-    manual = sum(1 for _, rs in groups for r in rs if not r["auto"])
-    print(f"context: INDEX {n} docs (summary {manual}, auto {n - manual}), NOW written")
+    rows = [r for _, rs in groups for r in rs]
+    c = {k: sum(1 for r in rows if r["src"] == k) for k in MARKS}
+    print(f"context: INDEX {len(rows)} docs (frontmatter {c['fm']}, confirmed {c['confirmed']}, "
+          f"draft {c['draft']}, auto {c['auto']}), NOW written")
 
 
 if __name__ == "__main__":
