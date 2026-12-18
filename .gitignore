@@ -84,3 +84,6 @@ projects/worldmonitor/
 # 지식 관제탑 공개 자료 (2026-12-18). atlas-local.json 은 비공개라 *.json 규칙으로 막아 둔다
 !/atlas.json
 !_ops/web/atlas.json
+
+# 서드파티 플러그인 번들 — 비밀키 탐지(2026-12-19 push 차단) 및 설정 파일 보호
+.obsidian/plugins/mcp-tools-istefox/
