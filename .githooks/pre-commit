@@ -1,0 +1,3 @@
+#!/bin/sh
+# 모든 커밋 직전에 비밀키 문지기를 부른다 (2026-12-19). 오탐이 확실할 때만 git commit --no-verify.
+exec python3 "$(git rev-parse --show-toplevel)/_ops/scripts/secret_guard.py"
