@@ -2057,8 +2057,21 @@
           staticIdx = { d, tf, len, df, post, avg, n: len.length };
           return staticIdx;
         }
+        // 질문 속 시기("12월", "6~7월", "2026년 9월") → YYYY-MM 집합. rag.py 의 query_months 와 같은 규칙
+        function queryMonths(q) {
+          const now = new Date(), out = new Set();
+          const y = q.match(/(20\d\d)\s*년/);
+          for (const m of q.matchAll(/(\d{1,2})\s*(?:[~\-–]\s*(\d{1,2}))?\s*월/g)) {
+            for (let k = +m[1]; k <= +(m[2] || m[1]); k++) {
+              if (k < 1 || k > 12) continue;
+              const yy = y ? +y[1] : k <= now.getMonth() + 1 ? now.getFullYear() : now.getFullYear() - 1;
+              out.add(yy + "-" + String(k).padStart(2, "0"));
+            }
+          }
+          return out;
+        }
         function searchStatic(ix, q, k, confirmedOnly) {
-          // BM25 (k1=1.5, b=0.75) — rag.py 의 키워드 검색과 같은 식
+          // ① 조각 점수: BM25 (k1=1.5, b=0.75) — rag.py 의 키워드 검색과 같은 식
           const sc = new Float64Array(ix.n);
           for (const t of new Set(tokenize(q))) {
             const df = ix.df.get(t);
@@ -2069,20 +2082,34 @@
               sc[i] += (idf * f * 2.5) / (f + 1.5 * (0.25 + (0.75 * ix.len[i]) / ix.avg));
             }
           }
-          const order = Array.from(sc.keys())
-            .filter((i) => sc[i] > 0)
-            .sort((a, b) => sc[b] - sc[a]);
-          const top = sc[order[0]] || 1, seen = new Set(), res = [];
-          for (const i of order) {
+          // ② 문서 점수 = 가장 잘 맞는 조각 점수 × 보정(위키 가산, 시기 맞춤) — 확인용 문제에서 0.82 → 0.87
+          const cfg = ix.d.cfg || { wiki_boost: 0, date_boost: 1 };
+          const months = queryMonths(q), best = new Map();
+          for (let i = 0; i < ix.n; i++) {
+            if (sc[i] <= 0) continue;
             const c = ix.d.chunks[i];
             if (confirmedOnly && c[2] !== "confirmed") continue;
-            const doc = ix.d.docs[c[0]];
-            if (seen.has(doc[0])) continue; // 문서마다 가장 잘 맞는 조각 하나만
-            seen.add(doc[0]);
-            res.push({ doc: doc[0], title: doc[1], heading: c[1], epistemic: c[2], text: c[3], score: sc[i] / top });
-            if (res.length >= k) break;
+            const cur = best.get(c[0]);
+            if (!cur || sc[i] > sc[cur]) best.set(c[0], i);
           }
-          return { mode: "keyword", results: res };
+          const ranked = [];
+          best.forEach((i, di) => {
+            const path = ix.d.docs[di][0];
+            let s = sc[i] * (path.startsWith("wiki/") ? 1 + cfg.wiki_boost : 1);
+            const dm = path.match(/(20\d\d)-(\d\d)/);
+            if (months.size && dm && cfg.date_boost > 1)
+              s *= months.has(dm[1] + "-" + dm[2]) ? cfg.date_boost : 1 / cfg.date_boost;
+            ranked.push([s, di, i]);
+          });
+          ranked.sort((a, b) => b[0] - a[0]);
+          const top = ranked.length ? ranked[0][0] : 1;
+          return {
+            mode: "keyword",
+            results: ranked.slice(0, k).map(([s, di, i]) => {
+              const c = ix.d.chunks[i];
+              return { doc: ix.d.docs[di][0], title: ix.d.docs[di][1], heading: c[1], epistemic: c[2], text: c[3], score: s / top };
+            }),
+          };
         }
         function docHref(path) {
           return IS_LOCAL

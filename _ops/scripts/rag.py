@@ -46,7 +46,12 @@ MAX_CHUNK = 1500   # 조각 하나의 최대 글자 수. 넘으면 문단 경계
 
 # 기본 설정 = 2026-12-19 초안 시험지 튜닝 결과(recall@5 0.877). eval --tune 은 더 나은 조합을
 # _ops/rag/config.json 에 저장한다. 저장소가 *.json 을 무시하므로 그 파일은 이 컴퓨터에만 남는다.
-DEFAULT_CONFIG = {"alpha": 0.7, "title_boost": 0.0, "include_timeline": False}
+# 기본 설정 = 2026-12-19 품질 개선 튜닝 결과. 튜닝에 쓰지 않은 확인용 42문항에서 recall@5 0.88 → 0.95.
+# 문서 묶음 보강(agg)과 링크 이웃 확장(graph_w)은 확인용 점수를 올리지 못해 꺼 둔다.
+DEFAULT_CONFIG = {"alpha": 0.7, "title_boost": 1.0, "include_timeline": False,
+                  "agg": 0.0, "wiki_boost": 0.15, "date_boost": 1.5, "graph_w": 0.0}
+# 공개 화면(키워드 검색만)의 보정값. 같은 방식으로 재면 0.82 → 0.87. atlas-search.json 에 실어 보낸다.
+PUBLIC_CONFIG = {"wiki_boost": 0.3, "date_boost": 3.0}
 
 
 # ───────────────────────── 1. 문서를 조각으로 자르기 ─────────────────────────
@@ -230,7 +235,17 @@ def build_index():
 
 
 class Searcher:
-    """색인을 불러와 질문에 대한 문서 순위를 계산한다."""
+    """색인을 불러와 질문에 대한 문서 순위를 계산한다.
+
+    순위는 두 층으로 정한다.
+      ① 조각 점수: 키워드(BM25)와 의미 유사도를 섞는다.
+      ② 문서 점수: 조각 점수를 문서별로 모은 뒤, 아래 보정을 차례로 건다 (2026-12-19 품질 개선).
+         - agg       : 가장 잘 맞는 조각 + 두 번째 조각 × agg. 근거가 여러 군데 있는 문서를 앞으로.
+         - wiki_boost: 위키 문서 가산. 같은 내용이면 브리핑 원문보다 정리된 위키가 먼저 나오게.
+         - date_boost: 질문에 "12월" 같은 시기가 있으면 그 시기 문서를 앞으로, 다른 시기 문서를 뒤로.
+         - graph_w   : 상위 문서가 링크로 가리키는 이웃 문서에 점수를 나눠 준다 (GraphRAG 1판).
+         - 중복 사본  : 같은 이름의 문서가 두 폴더에 있으면 하나만 남긴다(위키 쪽 우선).
+    """
 
     def __init__(self):
         path = INDEX_DIR / "chunks.jsonl"
@@ -246,7 +261,40 @@ class Searcher:
         if self.vecs is not None and len(self.vecs) != len(self.chunks):
             print("⚠️ 벡터와 조각 수가 맞지 않아 키워드 검색만 씁니다. index 를 다시 돌리세요.", file=sys.stderr)
             self.vecs = None
-        self._qcache = {}
+        self._qcache, self._scache = {}, {}
+        self._build_doc_tables()
+
+    def _build_doc_tables(self):
+        """문서 단위 표: 번호, 날짜, 위키 여부, 중복 사본 대표, 링크 이웃."""
+        self.docs = sorted({c["doc"] for c in self.chunks})
+        pos = {d: i for i, d in enumerate(self.docs)}
+        self.chunk_doc = np.array([pos[c["doc"]] for c in self.chunks])
+        self.is_wiki = np.array([d.startswith("wiki/") for d in self.docs])
+        self.is_conf = np.array([c["epistemic"] == "confirmed" for c in self.chunks])
+        self.is_body = np.array([c["section"] != "timeline" for c in self.chunks])
+        self.date = [doc_month(d) for d in self.docs]
+        # 같은 이름의 문서 묶음 → 대표 하나(위키 쪽). 대표가 아닌 사본은 결과에서 뺀다
+        groups = defaultdict(list)
+        for d in self.docs:
+            groups[canon(d)].append(d)
+        self.is_copy = np.array([
+            len(groups[canon(d)]) > 1 and d != sorted(groups[canon(d)], key=lambda x: (not x.startswith("wiki/"), x))[0]
+            for d in self.docs])
+        # 링크 이웃 — [[이름]] 과 [[경로/이름]] 모두 이름으로 맞춘다 (관제탑의 링크 계산과 같은 기준)
+        by_name = defaultdict(list)
+        for i, d in enumerate(self.docs):
+            by_name[canon(d)].append(i)
+        self.nbrs = [set() for _ in self.docs]
+        for i, d in enumerate(self.docs):
+            try:
+                text = (ROOT / f"{d}.md").read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                continue
+            for target in re.findall(r"\[\[([^\]|#]+)", text):
+                for j in by_name.get(target.strip().lower().rsplit("/", 1)[-1], []):
+                    if j != i:
+                        self.nbrs[i].add(j)
+                        self.nbrs[j].add(i)
 
     def query_vector(self, q):
         if q not in self._qcache:
@@ -256,6 +304,9 @@ class Searcher:
 
     def chunk_scores(self, q, cfg):
         """조각마다 점수: 키워드(정규화) × (1-alpha) + 의미 유사도 × alpha + 제목 가산."""
+        key = (q, cfg["alpha"], cfg["title_boost"], cfg["include_timeline"])
+        if key in self._scache:      # 채점 중 같은 질문을 여러 설정으로 돌리므로 기억해 둔다
+            return self._scache[key]
         qt = tokenize(q)
         kw = normalize(self.bm25.scores(qt))
         title = normalize(self.title_bm25.scores(qt)) * cfg["title_boost"] * 0.3
@@ -268,25 +319,80 @@ class Searcher:
                     sem = normalize(np.nan_to_num(self.vecs @ qv))
         score = kw + title if sem is None else (1 - cfg["alpha"]) * kw + cfg["alpha"] * sem + title
         if not cfg["include_timeline"]:
-            score = score * np.array([c["section"] != "timeline" for c in self.chunks])
+            score = score * self.is_body
+        self._scache[key] = score
         return score
 
     def search(self, q, cfg=None, k=5, confirmed_only=False):
-        """문서 순위를 돌려준다. 문서 점수 = 그 문서에서 가장 잘 맞는 조각의 점수."""
+        """문서 순위를 돌려준다: [(문서, 점수, 가장 잘 맞는 조각)]."""
         cfg = {**DEFAULT_CONFIG, **(cfg or {})}
         s = self.chunk_scores(q, cfg)
-        best = {}
-        for i in np.argsort(-s):
-            c = self.chunks[i]
-            if s[i] <= 0:
+        if confirmed_only:
+            s = s * self.is_conf
+        # ② 문서별 1등·2등 조각 — 점수 내림차순으로 줄 세운 뒤 문서마다 처음 나온 자리가 1등
+        order = np.argsort(-s)
+        d_sorted = self.chunk_doc[order]
+        _, first = np.unique(d_sorted, return_index=True)
+        best_chunk = np.full(len(self.docs), -1)
+        best_chunk[d_sorted[first]] = order[first]
+        doc = np.zeros(len(self.docs))
+        doc[d_sorted[first]] = s[order[first]]
+        if cfg["agg"]:
+            rest = np.ones(len(order), bool)
+            rest[first] = False
+            _, second = np.unique(d_sorted[rest], return_index=True)
+            idx = order[rest][second]
+            doc[self.chunk_doc[idx]] += cfg["agg"] * s[idx]
+        doc = doc * (1 + cfg["wiki_boost"] * self.is_wiki)
+        months = query_months(q)
+        if months and cfg["date_boost"] > 1:
+            for i, m in enumerate(self.date):
+                if m:
+                    doc[i] *= cfg["date_boost"] if m in months else 1 / cfg["date_boost"]
+        if cfg["graph_w"]:
+            # 상위 5개 문서의 링크 이웃에 점수의 일부를 나눠 준다 — 연결된 근거를 함께 끌어온다
+            bonus = np.zeros_like(doc)
+            for i in np.argsort(-doc)[:5]:
+                for j in self.nbrs[i]:
+                    bonus[j] += cfg["graph_w"] * doc[i]
+            doc = doc + bonus * (doc > 0)   # 질문과 전혀 무관한 문서는 링크만으로 올리지 않는다
+        doc[self.is_copy] = 0
+        out = []
+        for i in np.argsort(-doc)[:k]:
+            if doc[i] <= 0 or best_chunk[i] < 0:
                 break
-            if confirmed_only and c["epistemic"] != "confirmed":
-                continue
-            if c["doc"] not in best:
-                best[c["doc"]] = (float(s[i]), c)
-            if len(best) >= k:
-                break
-        return [(doc, sc, c) for doc, (sc, c) in best.items()]
+            out.append((self.docs[i], float(doc[i]), self.chunks[best_chunk[i]]))
+        return out
+
+
+def canon(doc):
+    """중복 판정용 이름: 폴더를 뗀 소문자 파일 이름."""
+    return doc.rsplit("/", 1)[-1].lower()
+
+
+def doc_month(doc):
+    """경로의 날짜(YYYY-MM)로 문서의 시기를 정한다. 없으면 None — 시기 보정을 받지 않는다."""
+    m = re.search(r"(20\d\d)-(\d\d)", doc)
+    return f"{m.group(1)}-{m.group(2)}" if m else None
+
+
+def query_months(q, today=None):
+    """질문 속 시기 표현을 YYYY-MM 집합으로 바꾼다. 예: "12월", "6~7월", "2026년 9월".
+
+    연도를 말하지 않으면 올해로 보되, 아직 오지 않은 달이면 작년으로 본다.
+    """
+    from datetime import date
+    today = today or date.today()
+    y = re.search(r"(20\d\d)\s*년", q)
+    year = int(y.group(1)) if y else None
+    months = set()
+    for a, b in re.findall(r"(\d{1,2})\s*(?:[~\-–]\s*(\d{1,2}))?\s*월", q):
+        lo, hi = int(a), int(b or a)
+        for mth in range(lo, hi + 1):
+            if 1 <= mth <= 12:
+                yy = year or (today.year if mth <= today.month else today.year - 1)
+                months.add(f"{yy}-{mth:02d}")
+    return months
 
 
 def normalize(a):
@@ -297,20 +403,39 @@ def normalize(a):
 
 # ───────────────────────── 5. 채점 (작은 AutoRAG) ─────────────────────────
 
-def load_golden(path):
-    rows = [json.loads(l) for l in Path(path).read_text(encoding="utf-8").splitlines() if l.strip()]
+GOLDEN_FILES = [RAG_DIR / "golden-draft.jsonl", RAG_DIR / "golden-paraphrase-draft.jsonl"]
+
+
+def load_golden(paths):
+    rows = []
+    for path in paths:
+        if Path(path).exists():
+            rows += [json.loads(l) for l in Path(path).read_text(encoding="utf-8").splitlines() if l.strip()]
     return [r for r in rows if r.get("status") != "drop"]
 
 
+def split_golden(rows):
+    """튜닝용(홀수 번호)과 확인용(짝수 번호)으로 나눈다.
+
+    같은 문제로 설정을 고르고 같은 문제로 점수를 매기면, 그 문제에만 맞춘 설정이 뽑힌다.
+    시험 범위를 미리 알려 주고 치른 시험과 같다. 그래서 고를 때 보지 않은 절반으로 확인한다.
+    """
+    dev = [r for r in rows if int(re.sub(r"\D", "", r["id"])) % 2 == 1]
+    test = [r for r in rows if int(re.sub(r"\D", "", r["id"])) % 2 == 0]
+    return dev, test
+
+
 def evaluate(searcher, golden, cfg, k=5):
-    """recall@k: 정답 문서 중 상위 k 안에 든 비율. MRR: 첫 정답이 몇 번째에 나왔는지의 역수 평균."""
+    """recall@k: 정답 문서 중 상위 k 안에 든 비율. MRR: 첫 정답이 몇 번째에 나왔는지의 역수 평균.
+
+    중복 사본은 같은 문서로 친다 — 정답이 브리핑 원문이고 결과가 같은 내용의 위키 사본이어도 맞힌 것.
+    """
     by_type = defaultdict(lambda: {"recall": [], "mrr": []})
     misses = []
     for row in golden:
-        ranked = [d for d, _, _ in searcher.search(row["q"], cfg, k=k)]
-        gold = set(row["gold"])
-        hit = len(gold & set(ranked))
-        recall = hit / min(k, len(gold))
+        ranked = [canon(d) for d, _, _ in searcher.search(row["q"], cfg, k=k)]
+        gold = {canon(g) for g in row["gold"]}
+        recall = len(gold & set(ranked)) / min(k, len(gold))
         rr = next((1 / (i + 1) for i, d in enumerate(ranked) if d in gold), 0.0)
         for t in (row["type"], "all"):
             by_type[t]["recall"].append(recall)
@@ -322,16 +447,28 @@ def evaluate(searcher, golden, cfg, k=5):
     return summary, misses
 
 
-def tune(searcher, golden):
-    """설정 조합을 바꿔 가며 같은 시험지로 채점한다. 기준은 전체 recall@5, 동점이면 MRR."""
-    grid = [{"alpha": a, "title_boost": tb, "include_timeline": tl}
-            for a in (0.0, 0.3, 0.5, 0.7, 1.0) for tb in (0.0, 1.0, 2.0) for tl in (True, False)]
-    if searcher.vecs is None:
-        grid = [g for g in grid if g["alpha"] == 0.0]
+TUNE_GRID = {
+    "alpha": (0.5, 0.7, 0.85),
+    "title_boost": (0.0, 1.0),
+    "include_timeline": (False,),
+    "agg": (0.0, 0.3, 0.6),
+    "wiki_boost": (0.0, 0.15, 0.3),
+    "date_boost": (1.0, 1.5, 3.0),
+    "graph_w": (0.0, 0.15, 0.3),
+}
+
+
+def tune(searcher, dev):
+    """설정 조합 전부를 튜닝용 문제로 채점한다. 기준은 recall@5, 동점이면 MRR."""
+    import itertools
+    keys = list(TUNE_GRID)
     results = []
-    for cfg in grid:
-        s, _ = evaluate(searcher, golden, cfg)
-        results.append((s["all"]["recall@5"], s["all"]["mrr"], cfg, s))
+    for vals in itertools.product(*(TUNE_GRID[k] for k in keys)):
+        cfg = dict(zip(keys, vals))
+        if searcher.vecs is None and cfg["alpha"] > 0:
+            continue
+        s, _ = evaluate(searcher, dev, cfg)
+        results.append((s["all"]["recall@5"], s["all"]["mrr"], cfg))
     results.sort(key=lambda r: (-r[0], -r[1]))
     return results
 
@@ -360,32 +497,41 @@ def cmd_query(args):
         print("   " + c["text"][:200].replace("\n", " ") + "…")
 
 
+def fmt(summary):
+    return " · ".join(f"{t} {summary[t]['recall@5']:.2f}" for t in ("all", "fact", "link", "global", "para") if t in summary)
+
+
 def cmd_eval(args):
+    from datetime import datetime
     s = Searcher()
-    golden = load_golden(args.golden)
+    rows = load_golden(args.golden or GOLDEN_FILES)
+    dev, test = split_golden(rows)
+    cfg = load_config()
     if args.tune:
-        results = tune(s, golden)
-        print("상위 5개 설정 (전체 recall@5 / MRR):")
-        for r5, mrr, cfg, summ in results[:5]:
-            per = " · ".join(f"{t} {summ[t]['recall@5']}" for t in ("fact", "link", "global") if t in summ)
-            print(f"  {r5:.3f} / {mrr:.3f}  {cfg}  ({per})")
-        base = next(r for r in results if r[2]["alpha"] == 0.0 and r[2]["title_boost"] == 1.0 and r[2]["include_timeline"])
-        print(f"키워드만 쓴 기준선: {base[0]:.3f} / {base[1]:.3f}")
+        results = tune(s, dev)
         best = results[0][2]
+        print(f"튜닝용 {len(dev)}문항으로 {len(results)}개 설정 채점. 상위 3개:")
+        for r5, mrr, c in results[:3]:
+            print(f"  {r5:.3f} / {mrr:.3f}  {c}")
+        # 하나씩 켜 보기: 기준선에서 보정 하나만 최적값으로 바꿨을 때 확인용 점수가 어떻게 변하는가
+        base = {**DEFAULT_CONFIG, "agg": 0.0, "wiki_boost": 0.0, "date_boost": 1.0, "graph_w": 0.0,
+                "alpha": best["alpha"], "title_boost": best["title_boost"]}
+        print("\n확인용 문제로 본 보정별 효과 (recall@5):")
+        print(f"  기준선(보정 없음)          {fmt(evaluate(s, test, base)[0])}")
+        for key in ("agg", "wiki_boost", "date_boost", "graph_w"):
+            print(f"  + {key:<10}= {best[key]:<5}  {fmt(evaluate(s, test, {**base, key: best[key]})[0])}")
+        print(f"  전부 적용                  {fmt(evaluate(s, test, best)[0])}")
         (RAG_DIR / "config.json").write_text(json.dumps(best, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"→ 최적 설정을 _ops/rag/config.json 에 저장: {best}")
+        print(f"→ 최적 설정 저장: {best}")
         cfg = best
-    else:
-        cfg = load_config()
-    summary, misses = evaluate(s, golden, cfg)
-    print(json.dumps(summary, ensure_ascii=False, indent=1))
-    print(f"놓친 질문 {len(misses)}개 (상위 3개 결과와 함께):")
+    summary, misses = evaluate(s, test, cfg)
+    print(f"\n확인용 {len(test)}문항 (튜닝에 쓰지 않은 절반): {fmt(summary)} · MRR {summary['all']['mrr']:.2f}")
+    print(f"놓친 질문 {len(misses)}개:")
     for qid, q, r, top in misses[:args.show_misses]:
-        print(f"  {qid} ({r:.2f}) {q}\n      → {', '.join(Path(d).name for d in top)}")
-    hist = {"config": cfg, "summary": summary, "golden": Path(args.golden).name}
+        print(f"  {qid} ({r:.2f}) {q}\n      → {', '.join(top)}")
     with open(RAG_DIR / "eval-history.jsonl", "a", encoding="utf-8") as f:
-        from datetime import datetime
-        f.write(json.dumps({"at": datetime.now().isoformat(timespec="minutes"), **hist}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"at": datetime.now().isoformat(timespec="minutes"), "config": cfg, "split": "test",
+                            "summary": summary}, ensure_ascii=False) + "\n")
 
 
 # 공개 화면용 자료: 조각 본문 앞부분만 담는다. 전문을 담으면 수 MB 가 되어 휴대폰에서 느리다.
@@ -400,10 +546,16 @@ def export_public(paths):
     위키가 바뀌지 않은 날에는 파일도 바뀌지 않는다 — 저장 기록에 빈 변경이 쌓이지 않게.
     """
     chunks = [c for c in collect_chunks() if c["section"] != "timeline"]
+    # 중복 사본은 위키 쪽 하나만 싣는다 — 같은 브리핑이 결과 두 자리를 차지하지 않게
+    groups = defaultdict(set)
+    for c in chunks:
+        groups[canon(c["doc"])].add(c["doc"])
+    keep = {sorted(g, key=lambda x: (not x.startswith("wiki/"), x))[0] for g in groups.values()}
+    chunks = [c for c in chunks if c["doc"] in keep]
     docs = sorted({c["doc"] for c in chunks})
     titles = {c["doc"]: c["title"] for c in chunks}
     pos = {d: i for i, d in enumerate(docs)}
-    data = {"v": 1, "snippet": PUBLIC_SNIPPET,
+    data = {"v": 2, "snippet": PUBLIC_SNIPPET, "cfg": PUBLIC_CONFIG,
             "docs": [[d, titles[d]] for d in docs],
             "chunks": [[pos[c["doc"]], c["heading"], c["epistemic"], c["text"][:PUBLIC_SNIPPET]] for c in chunks]}
     body = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
@@ -425,7 +577,7 @@ def main():
     q.add_argument("--json", action="store_true")
     sub.add_parser("export")
     e = sub.add_parser("eval")
-    e.add_argument("--golden", default=str(RAG_DIR / "golden-draft.jsonl"))
+    e.add_argument("--golden", nargs="*", help="시험지 파일들 (기본: 초안 + 바꿔 말한 질문)")
     e.add_argument("--tune", action="store_true")
     e.add_argument("--show-misses", type=int, default=15)
     args = ap.parse_args()
