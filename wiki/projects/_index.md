@@ -19,3 +19,5 @@ tags: [index, wiki]
 
 ## 링크 모음
 - [[pri-hr-ax-operating-architecture|PRI HR AX 운영 아키텍처 v0.1]] — Build/Borrow/Buy, 6계층, 데이터 3등급, 90일 로드맵
+- [[olaf-portal|OLAF 포털]] — 커뮤니티·빌더·선발 에이전트를 새 리포로 통합하는 설계(보안 부분 제거본), 미결 Q2~Q10
+- [[pri-local-windows-server-hosting|PRI 로컬 Windows 서버 호스팅]] — 신규 앱 계약, 빌드 환경, 클라우드 VM 실측의 구조(보안 부분 제거본)
