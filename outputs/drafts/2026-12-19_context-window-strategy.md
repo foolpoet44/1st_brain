@@ -3,7 +3,7 @@ title: csp-brain 컨텍스트 윈도우 반영 전략 — LLM 협업 최적화 �
 created: 2026-12-19
 updated: 2026-12-19
 type: decision
-status: seed
+status: growing
 tags: [context-engineering, claude-code, llm-협업, 지식시스템, 기획]
 generated: { by: ai-assisted-ingest, at: 2026-12-19 }
 evidence: mixed
@@ -158,3 +158,4 @@ raw/legacy-concepts/
 ### 2026-12-19
 
 - CSP 질문 "이 리포의 내용을 컨텍스트 윈도우로 반영하는 최적의 방법은? LLM과의 최적 협업을 위한 작업을 목적으로 제안해줘"에 대한 답으로 작성. 실측: 텍스트 파일 약 1,900개, 자동 로드 지침 약 56KB, 위키 154편 중 summary 0편·Compiled Truth 76편, `.claude/CLAUDE.md`가 다른 저장소(`@26/dev`)의 ex-analyzer 지침임을 확인.
+- CSP 확인 2026-12-19: 결정 네 가지 모두 승인(ex-analyzer 지침 삭제, CLAUDE.md 구조 변경, summary 칸, 검색 제외 목록). 같은 날 제안 1·2·3·4를 적용했다. 결정 기록은 [[2026-12-19-context-layering]]. 자동 로드 크기는 15KB 목표에 못 미친 약 19KB. summary 실제 채우기는 다음 묶음으로 남겼다.
