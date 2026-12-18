@@ -18,6 +18,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           submodules: false
+          # 지식 관제탑은 위키의 시간 흐름을 저장 기록 전체에서 계산한다 (2026-12-18)
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v4
@@ -28,10 +30,16 @@ jobs:
         run: |
           python3 _ops/scripts/update_dashboard.py
 
+      # 지식 관제탑 공개 자료 갱신 (2026-12-18). 저장할 때마다 공개 화면(atlas.html)이 최신이 된다.
+      # 자동 작업이 자기 권한으로 올린 기록은 다른 자동 작업을 부르지 않아 반복 실행이 생기지 않는다.
+      - name: Update Knowledge Atlas
+        run: |
+          python3 _ops/scripts/knowledge_atlas.py
+
       - name: Commit and Push Changes
         run: |
           git config --global user.name "Hermes Cloud Agent"
           git config --global user.email "hermes@agentic.engineering"
-          git add data.json _ops/web/data.json _ops/web/history.jsonl
+          git add data.json _ops/web/data.json _ops/web/history.jsonl atlas.json atlas.html _ops/web/atlas.json
           git commit -m "Cloud Sync: Dashboard Pulse Update [Automated]" || echo "No changes to commit"
           git push origin main
