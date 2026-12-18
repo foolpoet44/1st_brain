@@ -1,4 +1,5 @@
 ---
+title: "AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로"
 type: concept
 created: 2026-09-30
 updated: 2026-09-30

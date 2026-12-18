@@ -1,4 +1,6 @@
 ---
+title: "HR Tech Briefing Summary — 2026 년 8 월 1 일"
+created: 2026-08-01
 type: Note
 status: Active
 processed: true

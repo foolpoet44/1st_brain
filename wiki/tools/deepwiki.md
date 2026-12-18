@@ -1,4 +1,5 @@
 ---
+title: "DeepWiki"
 type: Tool
 category: "AI Documentation"
 status: Signal

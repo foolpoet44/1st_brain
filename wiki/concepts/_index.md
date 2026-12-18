@@ -20,12 +20,12 @@ tags: [index, wiki, concepts]
 
 ### AI & 워크플로우
 
-- [[vibe-coding|Vibe Coding]] — AI와 함께하는 흐름 코딩
+- [[wiki/concepts/vibe-coding|Vibe Coding]] — AI와 함께하는 흐름 코딩
 - [[autonomous-factory|Autonomous Factory (자율공장)]] — 공정 지식을 검증 가능한 행동으로
 - [[work-network-data-governance|Work Network 데이터 정비 원칙]] — 원문·추출·확정 분리
 - [[caching-based-compliance-design|캐싱 기반 컴플라이언스 설계]] — 사내 로컬 모델, 읽어 둔 상태 재사용, 사람이 승인한 케이스 카드
-- [[ax-internalization|AX Internalization (AI Transformation)]]
-- [[knowledge-capitalization|Knowledge Capitalization (지식의 자산화)]]
+- [[wiki/concepts/ax-internalization|AX Internalization (AI Transformation)]]
+- [[wiki/concepts/knowledge-capitalization|Knowledge Capitalization (지식의 자산화)]]
 - [[ai-recruitment-behavioral-economics|AI Recruitment Solutions]]
 - [[antigravity-2-0|Antigravity 2.0]] — 에이전트 관제 허브
 - [[claude-code-workflow|Claude Code Workflow]] — 에이전트 협업 흐름
@@ -35,7 +35,7 @@ tags: [index, wiki, concepts]
 ### 시스템 & 아키텍처
 
 - [[csp-brain-system|CSP Brain System]]
-- [[data-sensing|Data Sensing (L1/L2/L3 Architecture)]]
+- [[wiki/concepts/data-sensing|Data Sensing (L1/L2/L3 Architecture)]]
 - [[ex-intelligence|EX Intelligence]]
 - [[pulse-check|Pulse Check]]
 - [[context-corpus|Context Corpus]] — 지식의 맥락 뭉치
@@ -46,7 +46,7 @@ tags: [index, wiki, concepts]
 
 ### 전략
 
-- [[weak-signal-theory|Weak Signal Theory (Ansoff)]]
+- [[wiki/concepts/weak-signal-theory|Weak Signal Theory (Ansoff)]]
 - [[economic-freedom|Economic Freedom (경제적 자유)]]
 
 ### HR & 심리 진단
@@ -70,7 +70,7 @@ tags: [index, wiki, concepts]
 
 ### HR & 조직 (2026-07-02 INGEST 편입)
 
-- [[fde-talent-model]] — Palantir FDE 현장 해결사 인재 모델
+- [[wiki/concepts/fde-talent-model]] — Palantir FDE 현장 해결사 인재 모델
 - [[social-ide]] — 대화형 인터페이스로 진화하는 협업 환경
 - [[poststroke-depression-network]] — 네트워크 단절성과 회복 (조직 연결망 유비)
 

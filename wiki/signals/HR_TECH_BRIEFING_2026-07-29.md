@@ -1,4 +1,6 @@
 ---
+title: "HR Tech 브리핑 — 2026 년 7 월 29 일"
+created: 2026-07-29
 type: Note
 status: Active
 processed: true

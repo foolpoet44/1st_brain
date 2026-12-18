@@ -1,4 +1,6 @@
 ---
+title: "돈키호테 레포 정리를 위한 DeepWiki 활용"
+created: 2026-07-11
 type: Signal
 status: Active
 source: LinkedIn

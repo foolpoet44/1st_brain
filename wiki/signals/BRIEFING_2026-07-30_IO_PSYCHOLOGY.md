@@ -1,4 +1,6 @@
 ---
+title: "HR Tech Psychology Daily Briefing"
+created: 2026-07-30
 type: Note
 status: Active
 processed: true

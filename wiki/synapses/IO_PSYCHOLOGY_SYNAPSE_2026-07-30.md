@@ -1,4 +1,6 @@
 ---
+title: "시냅스 제안: I/O Psychology 4 편 논문 연결 (2026-07-30)"
+created: 2026-07-30
 type: Note
 status: Active
 ---

@@ -20,4 +20,4 @@ tags: [index, wiki]
 ## 링크 모음
 
 - [[2026-05-10-system-evolution|2026-05-10 System Evolution: Transition to Coding Factory Control Tower]] — 코딩 공장 관제탑 전환 및 아키텍처 정립
-- [[2026-05-21-knowledge-metabolism|2026-05-21 Knowledge Metabolism: 3-Layer Isolation Architecture]] — 지식 대사 및 3계층 고립 아키텍처 도입
+- 2026-05-21 Knowledge Metabolism: 3-Layer Isolation Architecture (문서 미작성) — 지식 대사 및 3계층 고립 아키텍처 도입

@@ -1,4 +1,5 @@
 ---
+created: 2026-09-13
 type: briefing
 date: 2026-09-13
 domain: HR-TECH

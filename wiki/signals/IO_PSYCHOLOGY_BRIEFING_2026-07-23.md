@@ -1,4 +1,5 @@
 ---
+created: 2026-07-23
 title: "I/O 심리학 일일 브리핑 — AI 시대, 인간 중심성의 재발견"
 date: 2026-07-23
 type: daily-briefing

@@ -13,6 +13,6 @@ tags: [index, wiki, people]
 
 ## 프로필 목록
 
-- [[csp|CSP (Creative Solution Provider)]] — 17년차 HR 전문가, Vibe Coder
-- [[sanguine-kim|Sanguine Kim]] — Google I/O 컨텍스트 소스
-- [[jong-hak-seo|Jong-Hak Seo]] — Hermes Pi 철학 영감 소스
+- [[wiki/people/csp|CSP (Creative Solution Provider)]] — 17년차 HR 전문가, Vibe Coder
+- Sanguine Kim (문서 미작성) — Google I/O 컨텍스트 소스
+- Jong-Hak Seo (문서 미작성) — Hermes Pi 철학 영감 소스

@@ -1,4 +1,6 @@
 ---
+title: "HR Tech Morning Briefing: 2026-07-26 (일)"
+created: 2026-07-26
 type: HR_Tech_Briefing
 date: 2026-07-26
 tags:

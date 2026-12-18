@@ -1,4 +1,5 @@
 ---
+title: "김덕중 (Duckjung Kim)"
 type: Person
 status: Active
 role: "[[HR]] Expert & Vibe Coder"

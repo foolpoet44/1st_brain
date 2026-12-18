@@ -1,4 +1,5 @@
 ---
+title: "AI 웰빙의 간접 경로 — 작업 최적화·안전성을 통해서만"
 type: concept
 created: 2026-12-18
 updated: 2026-12-18

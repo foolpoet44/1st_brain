@@ -1,4 +1,5 @@
 ---
+title: "AI 의사결정의 준비도와 알고리즘 자기선호 편향"
 type: signal
 created: 2026-12-18
 updated: 2026-12-18

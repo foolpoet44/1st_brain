@@ -1,4 +1,5 @@
 ---
+title: "HR Tech Briefing: 2026-07-24"
 type: Signal Intelligence
 created: 2026-07-24 08:00 KST
 source: Global HR Tech Scan

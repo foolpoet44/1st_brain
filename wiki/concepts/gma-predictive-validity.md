@@ -1,4 +1,5 @@
 ---
+title: "일반 지능(GMA)의 직무성과 예측력 하락"
 type: concept
 created: 2026-09-30
 updated: 2026-09-30

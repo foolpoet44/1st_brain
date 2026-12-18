@@ -1,4 +1,5 @@
 ---
+created: 2026-09-11
 type: briefing
 date: 2026-09-11
 domain: IO-PSYCH

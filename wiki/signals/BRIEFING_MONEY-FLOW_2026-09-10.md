@@ -1,4 +1,5 @@
 ---
+created: 2026-09-10
 type: briefing
 date: 2026-09-10
 domain: MONEY-FLOW

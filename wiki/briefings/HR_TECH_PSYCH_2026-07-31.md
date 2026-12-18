@@ -1,4 +1,6 @@
 ---
+title: "HR Tech 심리학 브리핑: 인간-AI 협업의 신뢰와 인지 편향"
+created: 2026-07-31
 type: Briefing
 date: 2026-07-31
 domain: HR Tech Psychology

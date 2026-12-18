@@ -1,4 +1,5 @@
 ---
+title: "Agentic ROI (에이전틱 투자 수익률)"
 type: Concept
 status: Active
 tags: [agentic, roi, business-metric, hr-tech]

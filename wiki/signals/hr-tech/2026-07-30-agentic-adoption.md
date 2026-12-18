@@ -1,4 +1,6 @@
 ---
+title: "Agentic AI Adoption & Trust Asymmetry — 2026-07-30"
+created: 2026-07-30
 type: Signal
 date: 2026-07-30
 tags: [agentic-ai, adoption, trust-ladder, regulation, market-intelligence]

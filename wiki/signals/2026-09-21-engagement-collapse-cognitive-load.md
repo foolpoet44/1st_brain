@@ -1,4 +1,5 @@
 ---
+title: "몰입의 붕괴와 인지적 부하 — 도구가 아니라 일의 질"
 type: signal
 created: 2026-09-30
 updated: 2026-09-30

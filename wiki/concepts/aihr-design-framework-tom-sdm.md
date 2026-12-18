@@ -1,4 +1,5 @@
 ---
+title: "AIHR 설계 프레임워크: TOM과 SDM의 재정의"
 type: Note
 status: Active
 source: LinkedIn

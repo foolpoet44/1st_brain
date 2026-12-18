@@ -1,4 +1,6 @@
 ---
+title: "Knowledge Synapse — HR Tech Psychology 2026-07-29"
+created: 2026-07-29
 type: Note
 status: Active
 ---
