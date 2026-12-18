@@ -52,6 +52,15 @@ git ls-files --stage | awk '$1 == "160000" {print $4}' | while IFS= read -r gl; 
     fi
 done
 
+# ④ 비밀키 문지기 (2026-12-19): 새로 깔린 플러그인 폴더가 통째로 담겨 GitHub 가 API 키 의심으로
+#   업로드를 막은 일이 있었다. 공개 저장소라 GitHub 의 차단을 마지막 방어선으로 두지 않는다.
+#   의심이 하나라도 있으면 아무것도 커밋하지 않고 멈춘다 — 판단은 사람이 한다.
+if ! GUARD_OUT=$(python3 "$VAULT_PATH/_ops/scripts/secret_guard.py"); then
+    git reset -q
+    echo "$GUARD_OUT"
+    fail "secret-suspect — 커밋하지 않음, 위 목록 확인"
+fi
+
 # gitlink 정리 결과를 반영한 뒤 스테이징을 풀고, 의미 그룹별로 다시 담는다.
 git reset -q
 

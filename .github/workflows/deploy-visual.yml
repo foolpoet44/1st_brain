@@ -40,6 +40,6 @@ jobs:
         run: |
           git config --global user.name "Hermes Cloud Agent"
           git config --global user.email "hermes@agentic.engineering"
-          git add data.json _ops/web/data.json _ops/web/history.jsonl atlas.json atlas.html _ops/web/atlas.json
+          git add data.json _ops/web/data.json _ops/web/history.jsonl atlas.json atlas-search.json atlas.html _ops/web/atlas.json
           git commit -m "Cloud Sync: Dashboard Pulse Update [Automated]" || echo "No changes to commit"
           git push origin main

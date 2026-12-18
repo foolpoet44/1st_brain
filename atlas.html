@@ -559,6 +559,120 @@
       .hit {
         fill: transparent;
       }
+      /* 질문 탭 (2026-12-19) */
+      .askbar {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .askbar input[type="search"] {
+        flex: 1 1 260px;
+        min-width: 0;
+        font: inherit;
+        font-size: 15px;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--axis);
+        border-radius: 5px;
+        padding: 9px 12px;
+      }
+      .askbar input[type="search"]:focus {
+        outline: 2px solid var(--wiki);
+        outline-offset: 1px;
+      }
+      .btn {
+        font: inherit;
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--surface);
+        background: var(--ink);
+        border: 0;
+        border-radius: 5px;
+        padding: 9px 16px;
+        cursor: pointer;
+      }
+      .btn.ghost {
+        color: var(--ink-2);
+        background: none;
+        border: 1px solid var(--line);
+      }
+      .btn:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      .askopts {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        align-items: center;
+        font-size: 13px;
+        color: var(--ink-2);
+      }
+      .askopts label {
+        display: inline-flex;
+        gap: 6px;
+        align-items: center;
+        cursor: pointer;
+      }
+      .examples {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .examples button {
+        font: inherit;
+        font-size: 12.5px;
+        color: var(--ink-2);
+        background: var(--off-bg);
+        border: 0;
+        border-radius: 999px;
+        padding: 4px 11px;
+        cursor: pointer;
+      }
+      .chip.off {
+        background: var(--off-bg);
+        color: var(--off-ink);
+      }
+      .hit {
+        display: grid;
+        gap: 4px;
+      }
+      .hit .top {
+        display: flex;
+        gap: 8px;
+        align-items: baseline;
+        flex-wrap: wrap;
+      }
+      .hit .rank {
+        font-family: var(--f-mono);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .hit a {
+        color: var(--ink);
+        font-weight: 600;
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+      }
+      .hit a:hover {
+        border-bottom-color: var(--ink);
+      }
+      .hit .sec {
+        font-size: 12.5px;
+        color: var(--ink-2);
+      }
+      .hit .snip {
+        font-size: 13px;
+        color: var(--ink-2);
+        line-height: 1.55;
+        overflow-wrap: anywhere;
+      }
+      .hit .path {
+        font-family: var(--f-mono);
+        font-size: 11px;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
       [hidden] {
         display: none !important;
       }
@@ -631,6 +745,14 @@
           aria-selected="false"
         >
           행동
+        </button>
+        <button
+          role="tab"
+          id="tab-ask"
+          aria-controls="p-ask"
+          aria-selected="false"
+        >
+          질문
         </button>
       </nav>
 
@@ -801,6 +923,51 @@
         </div>
       </section>
 
+      <section
+        class="panel"
+        id="p-ask"
+        role="tabpanel"
+        aria-labelledby="tab-ask"
+        hidden
+      >
+        <div class="card">
+          <h2>위키에 묻기</h2>
+          <p class="take">
+            질문을 쓰면 근거가 되는 위키·브리핑 문서를 찾아 준다. 답은 찾은
+            근거를 읽고 정한다. 아래 복사 단추로 Claude Code 에 그대로 물을 수
+            있다.
+          </p>
+          <form class="askbar" id="ask-form" role="search">
+            <input
+              type="search"
+              id="ask-q"
+              aria-label="위키에 물을 질문"
+              placeholder="예: 오후에 내린 인사 결정은 어떻게 다뤄야 하나"
+              maxlength="300"
+              autocomplete="off"
+            />
+            <button class="btn" type="submit" id="ask-go">찾기</button>
+          </form>
+          <div class="askopts">
+            <label
+              ><input type="checkbox" id="ask-conf" />확인된 근거만
+              ([confirmed])</label
+            >
+            <span id="ask-mode"></span>
+          </div>
+          <div class="examples" id="ask-ex"></div>
+        </div>
+        <div class="card" id="ask-out" hidden>
+          <div class="askopts" style="justify-content: space-between">
+            <span id="ask-status" role="status" aria-live="polite"></span>
+            <button class="btn ghost" type="button" id="ask-copy" hidden>
+              Claude Code 에 물을 문장 복사
+            </button>
+          </div>
+          <ol class="list" id="ask-res"></ol>
+        </div>
+      </section>
+
       <footer>
         공개 화면에는 지식의 흐름과 테마만 보인다. 수집·결재 신호등과 예약 작업
         상태는 내 컴퓨터(localhost:8080/atlas.html)에서만 보인다. 계산:
@@ -901,6 +1068,7 @@
           ["tab-flow", "p-flow"],
           ["tab-content", "p-content"],
           ["tab-action", "p-action"],
+          ["tab-ask", "p-ask"],
         ];
         function show(i) {
           tabs.forEach(([t, p], k) => {
@@ -920,6 +1088,7 @@
         } catch (e) {}
         if (location.hash === "#content") start = 1;
         if (location.hash === "#action") start = 2;
+        if (location.hash === "#ask") start = 3;
         show(start);
 
         function setLamp(id, state, detail) {
@@ -1840,6 +2009,187 @@
           wrap.appendChild(t);
           jb.appendChild(wrap);
         }
+
+        // ---------------- 질문 탭 (2026-12-19) ----------------
+        // 내 컴퓨터 화면: 로컬 서버(/api/ask)가 키워드+의미 검색을 한다.
+        // 공개 화면: 의미 검색 모델이 없으므로 atlas-search.json 으로 브라우저가 키워드 검색을 한다.
+        // 토큰 자르는 법은 rag.py 의 tokenize 와 같다 — 두 화면의 검색 기준을 맞추기 위해.
+        const IS_LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
+        const EP_LABEL = {
+          confirmed: ["확인됨", "ok"],
+          inferred: ["해석", "mid"],
+          unknown: ["미확인", "no"],
+          mixed: ["섞임", "off"],
+          none: ["표시 없음", "off"],
+        };
+        const EXAMPLES = [
+          "오후에 내린 인사 결정은 어떻게 다뤄야 하나",
+          "직원 의견이 요약 과정에서 사라지는 문제",
+          "에이전틱 채용은 어떻게 진화했나",
+          "Compiled Truth 와 Timeline 을 나누는 이유",
+        ];
+        function tokenize(text) {
+          text = String(text).toLowerCase();
+          const out = text.match(/[a-z][a-z0-9\-]{1,}/g) || [];
+          for (const w of text.match(/[가-힣]+/g) || []) {
+            for (let i = 0; i + 1 < w.length; i++) out.push(w.slice(i, i + 2));
+          }
+          return out;
+        }
+        let staticIdx = null; // 공개 검색 자료 — 질문을 처음 할 때 한 번만 불러온다
+        async function loadStatic() {
+          if (staticIdx) return staticIdx;
+          const d = await getJSON("atlas-search.json");
+          const tf = [], len = [], df = new Map(), post = new Map();
+          d.chunks.forEach((c, i) => {
+            const toks = tokenize(d.docs[c[0]][1] + " " + c[1] + " " + c[3]);
+            const m = new Map();
+            toks.forEach((t) => m.set(t, (m.get(t) || 0) + 1));
+            tf.push(m);
+            len.push(toks.length);
+            m.forEach((_, t) => {
+              df.set(t, (df.get(t) || 0) + 1);
+              if (!post.has(t)) post.set(t, []);
+              post.get(t).push(i);
+            });
+          });
+          const avg = len.reduce((a, b) => a + b, 0) / Math.max(1, len.length);
+          staticIdx = { d, tf, len, df, post, avg, n: len.length };
+          return staticIdx;
+        }
+        function searchStatic(ix, q, k, confirmedOnly) {
+          // BM25 (k1=1.5, b=0.75) — rag.py 의 키워드 검색과 같은 식
+          const sc = new Float64Array(ix.n);
+          for (const t of new Set(tokenize(q))) {
+            const df = ix.df.get(t);
+            if (!df) continue;
+            const idf = Math.log(1 + (ix.n - df + 0.5) / (df + 0.5));
+            for (const i of ix.post.get(t)) {
+              const f = ix.tf[i].get(t);
+              sc[i] += (idf * f * 2.5) / (f + 1.5 * (0.25 + (0.75 * ix.len[i]) / ix.avg));
+            }
+          }
+          const order = Array.from(sc.keys())
+            .filter((i) => sc[i] > 0)
+            .sort((a, b) => sc[b] - sc[a]);
+          const top = sc[order[0]] || 1, seen = new Set(), res = [];
+          for (const i of order) {
+            const c = ix.d.chunks[i];
+            if (confirmedOnly && c[2] !== "confirmed") continue;
+            const doc = ix.d.docs[c[0]];
+            if (seen.has(doc[0])) continue; // 문서마다 가장 잘 맞는 조각 하나만
+            seen.add(doc[0]);
+            res.push({ doc: doc[0], title: doc[1], heading: c[1], epistemic: c[2], text: c[3], score: sc[i] / top });
+            if (res.length >= k) break;
+          }
+          return { mode: "keyword", results: res };
+        }
+        function docHref(path) {
+          return IS_LOCAL
+            ? "obsidian://open?vault=csp-brain&file=" + encodeURIComponent(path + ".md")
+            : path.split("/").map(encodeURIComponent).join("/") + ".html";
+        }
+        let lastAsk = null;
+        function renderHits(q, data) {
+          const box = clear("ask-res");
+          const st = document.getElementById("ask-status");
+          lastAsk = { q, results: data.results };
+          document.getElementById("ask-copy").hidden = !data.results.length;
+          st.textContent = data.results.length
+            ? `근거 후보 ${data.results.length}편 · ` +
+              (data.mode === "hybrid" ? "의미+키워드 검색" : "키워드 검색")
+            : "맞는 근거를 찾지 못했다. 다른 말로 바꿔 물어보거나, '확인된 근거만'을 끈다.";
+          data.results.forEach((h, i) => {
+            const li = document.createElement("li");
+            li.className = "hit";
+            const top = document.createElement("div");
+            top.className = "top";
+            const rk = document.createElement("span");
+            rk.className = "rank";
+            rk.textContent = i + 1 + ".";
+            const a = document.createElement("a");
+            a.href = docHref(h.doc);
+            a.textContent = h.title;
+            if (!IS_LOCAL) a.target = "_blank", a.rel = "noopener";
+            const [lab, cls] = EP_LABEL[h.epistemic] || EP_LABEL.none;
+            const chip = document.createElement("span");
+            chip.className = "chip " + cls;
+            chip.textContent = lab;
+            top.append(rk, a, chip);
+            const sec = document.createElement("div");
+            sec.className = "sec";
+            sec.textContent = "› " + (h.heading || "(머리말)");
+            const sn = document.createElement("div");
+            sn.className = "snip";
+            sn.textContent = h.text.replace(/[*_`#>|]+/g, "").replace(/\s+/g, " ").trim().slice(0, 260) + "…"; // 마크다운 기호는 읽기에 방해만 된다
+            const pa = document.createElement("div");
+            pa.className = "path";
+            pa.textContent = h.doc + ".md";
+            li.append(top, sec, sn, pa);
+            box.appendChild(li);
+          });
+        }
+        async function runAsk(q) {
+          q = q.trim().slice(0, 300);
+          if (!q) return;
+          const conf = document.getElementById("ask-conf").checked;
+          const go = document.getElementById("ask-go");
+          document.getElementById("ask-out").hidden = false;
+          document.getElementById("ask-status").textContent = "찾는 중…";
+          clear("ask-res");
+          go.disabled = true;
+          try {
+            let data = null;
+            if (IS_LOCAL) {
+              try {
+                const r = await fetch(`/api/ask?q=${encodeURIComponent(q)}&k=8&confirmed=${conf ? 1 : 0}`, { cache: "no-store" });
+                const j = await r.json();
+                if (r.ok && !j.error) data = j;
+              } catch (e) {
+                data = null; // 로컬 서버가 옛 버전이면 공개 자료로 대신 찾는다
+              }
+            }
+            if (!data) data = searchStatic(await loadStatic(), q, 8, conf);
+            renderHits(q, data);
+          } catch (e) {
+            document.getElementById("ask-status").textContent =
+              "검색 자료를 읽지 못했다 (" + e.message + "). 관제탑이 갱신되면 다시 된다.";
+          } finally {
+            go.disabled = false;
+          }
+        }
+        document.getElementById("ask-mode").textContent = IS_LOCAL
+          ? "내 컴퓨터: 의미+키워드 검색"
+          : "공개 화면: 키워드 검색 (의미 검색은 내 컴퓨터 화면에서만)";
+        EXAMPLES.forEach((x) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.textContent = x;
+          b.addEventListener("click", () => {
+            document.getElementById("ask-q").value = x;
+            runAsk(x);
+          });
+          document.getElementById("ask-ex").appendChild(b);
+        });
+        document.getElementById("ask-form").addEventListener("submit", (e) => {
+          e.preventDefault();
+          runAsk(document.getElementById("ask-q").value);
+        });
+        document.getElementById("ask-copy").addEventListener("click", async () => {
+          if (!lastAsk) return;
+          const txt =
+            "위키 근거로 답해줘. 근거의 인식 상태([confirmed]/[inferred])를 구분해서.\n" +
+            "질문: " + lastAsk.q + "\n근거 후보:\n" +
+            lastAsk.results.map((h) => `- [[${h.doc}]] (${h.title} › ${h.heading || "머리말"})`).join("\n");
+          const b = document.getElementById("ask-copy");
+          try {
+            await navigator.clipboard.writeText(txt);
+            b.textContent = "복사했다";
+          } catch (e) {
+            b.textContent = "복사 실패 — 직접 선택해 복사";
+          }
+          setTimeout(() => (b.textContent = "Claude Code 에 물을 문장 복사"), 2000);
+        });
 
         // ---------------- 조립 ----------------
         async function getJSON(url) {
