@@ -6,12 +6,31 @@
 그 자체가 다시 SENSE 대상이 된다(루프의 ④ARCHIVE 단계).
 """
 import json
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 # update_dashboard 의 분석기를 재사용 (같은 수치 = 같은 진실)
 from update_dashboard import (ROOT, WEB_DIR, WikiAnalyzer, knowledge_events,
                               load_history, days_since, STALE_DAYS)
+
+
+def stagnation_warning(now, created, updated):
+    """이번 주와 지난주 모두 위키 신규·갱신이 0건이면 경고 문단을 돌려준다.
+
+    2026-12-18 추가. 12월에 "신규 0 · 갱신 0" 이 세 주 연속 아무 표시 없이 이어졌다.
+    한 주의 0 은 쉬는 주일 수 있지만, 두 주 연속 0 은 소화 경로(INGEST 결재)가 멈춘 신호다.
+    """
+    if created or updated:
+        return []
+    prev = ROOT / "outputs/weekly" / f"{(now - timedelta(days=7)).strftime('%Y-W%W')}.md"
+    if not prev.exists() or "신규 위키 0건 · 갱신 0건" not in prev.read_text(encoding="utf-8"):
+        return []
+    return [
+        "> [!warning] 위키가 2주 연속 멈춰 있습니다",
+        "> 이번 주와 지난주 모두 새로 생기거나 고쳐진 위키 문서가 0건입니다.",
+        "> 브리핑은 쌓이는데 위키로 옮겨지지 않고 있다는 뜻입니다. 금요일 결재 시간에 INGEST 초안을 먼저 확인하세요.",
+        "",
+    ]
 
 
 def build_digest():
@@ -71,6 +90,7 @@ def build_digest():
         "",
         "> weekly-digest.yml cron 이 자동 생성한 DIGEST 입니다 (Dream Cycle Layer 3).",
         "",
+        *stagnation_warning(now, created, updated),
         "## 이번 주 흐름",
         f"- {trend}",
         f"- 이벤트 {len(events)}건 · 신규 위키 {len(created)}건 · 갱신 {len(updated)}건",
