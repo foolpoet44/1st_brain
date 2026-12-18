@@ -18,3 +18,4 @@ tags: [index, wiki]
 - 프로젝트 간 공유할 가치 있는 지식
 
 ## 링크 모음
+- [[pri-hr-ax-operating-architecture|PRI HR AX 운영 아키텍처 v0.1]] — Build/Borrow/Buy, 6계층, 데이터 3등급, 90일 로드맵
