@@ -84,3 +84,5 @@ tags: [index, wiki, concepts]
 - [[hr-vertical-workflow|HR 버티컬 워크플로우]] — 도메인별 버티컬 + 공통 Agent 실행 엔진, AI 래퍼 판별 질문
 - [[talent-development-vertical-workflow|육성 버티컬 워크플로우]] — 육성 6개 모듈, Skill Evidence·Ontology 구조
 - [[auto-mode-interruption-handling|오토모드 끊김 대응]] — 끊김 4유형과 처방(분할 쓰기, 진행 기록, 훅, 래퍼 루프)
+
+- [[ai-wellbeing-mediated-pathways]]

@@ -78,3 +78,9 @@ tags: [index, wiki]
 - [[2026-09-21-engagement-collapse-cognitive-load]]
 - [[2026-11-23-anthropic-working-with-ai]] — Anthropic 기업 인터뷰 66건: 고가치 AI 활용은 조직 재편을 수반
 - [[2026-11-24-global-skills-report-apac]] — Coursera·Udemy 보고서: AI 스킬과 인간 스킬 동반 성장, 한국 수치
+- [[2026-08-31-ai-decision-readiness-self-preferencing]]
+
+
+### 시스템 자기 관찰 (Monthly Review)
+
+- [[2026-12-18-december-knowledge-activity-review|2026년 12월 지식 활동 종합 리뷰 — 감각은 돌아왔고, 소화는 멈춰 있다]]
