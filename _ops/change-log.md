@@ -1,3 +1,12 @@
+## [2026-12-18] 개념 문서 2편 신설 — 목소리·청취, 결정 피로 [KNOWLEDGE]
+
+### 관제탑이 짚은 빈자리를 처음으로 채움
+
+- 무엇이 바뀌었나: `wiki/concepts/employee-voice-listening.md`(목소리·청취)와 `wiki/concepts/decision-fatigue.md`(결정 피로)를 새로 만들고 개념 목차에 올렸다. 근거 논문은 원문 서지로 대조했다. arXiv 3편은 arXiv API로, Frontiers in Cognition 1편은 Crossref로 확인했다. 초록에서 확인한 사실은 [confirmed], 해석은 [inferred]로 적었다. 위키에 반복 인용됐지만 원문에서 확인되지 않은 수치는 [unknown] 소절로 분리했다. 대상 수치는 결정 피로의 "조직 6·개인 3·외부 1", "수술 확률 10.5%", Gallup 76%·48%(연도 불일치), "하루 35,000번 결정" 등이다.
+- 왜 중요한가: 관제탑의 개념 후보 → CSP 지시 → 개념 문서 → 후보 목록에서 사라짐. 이 고리가 처음으로 끝까지 돌았다. 결정 피로는 7월부터 위키 13편에 나오면서도 정의가 없었고, `[[decision-fatigue]]` 링크는 죽어 있었다.
+- 영향 범위: 위키 143 → 145편. 관제탑 개념 후보는 5개 → 3개(신입·초임, 서명·결정권, 기본값). 검진 결과는 217 → 212건(죽은 링크 42 → 40).
+- 다음 확인: 브리핑이 따로 제안한 신호 노드(voice-retention-audit, bounded-disclosure-model, decision-fatigue-human-gate 등)는 만들지 않고 이 두 문서로 모았다. 앞으로 INGEST가 같은 주제를 새 문서로 만들려 하면, 이 두 문서에 병합(MERGE)하도록 판정해야 한다.
+
 ## [2026-12-18] 위키 건강 검진(claude-obsidian lint) + 목차·머리말 1차 수리 [KNOWLEDGE/OPS]
 
 ### 링크·형식 검진 257건 → 217건
