@@ -1,0 +1,1197 @@
+<title>CSP 위키 테마 지형도</title>
+<meta name="claude:viewport-fit-sides" content="cover" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+/>
+<style>
+  /* 레이아웃: 한 단 리포트. "무엇을 말해 왔나"를 지층별 테마 → 재료와 위키의 비교 → 어휘의 이동 → 연결 지도 → 중심 개념 → 해석 순서로 읽는다 */
+  :root {
+    --bg: #f4f4f1;
+    --surface: #fcfcfb;
+    --ink: #0b0b0b;
+    --ink-2: #52514e;
+    --muted: #7c7a74;
+    --grid: #e1e0d9;
+    --axis: #c3c2b7;
+    --line: #d6d5ce;
+    --warn: #b3540f;
+    --t1: #2a78d6;
+    --t2: #eb6834;
+    --t3: #1baf7a;
+    --t4: #eda100;
+    --t5: #e87ba4;
+    --t6: #008300;
+    --t7: #6250d6;
+    --h0: #f0efec;
+    --h1: #cde2fb;
+    --h2: #9ec5f4;
+    --h3: #6da7ec;
+    --h4: #3987e5;
+    --h5: #1c5cab;
+    --h6: #0d366b;
+    --chip-ok: #e3efe3;
+    --chip-ok-ink: #1f5a1f;
+    --chip-mid: #f6ecd9;
+    --chip-mid-ink: #7a5200;
+    --chip-no: #f7e2dc;
+    --chip-no-ink: #8f2f14;
+    --f-body:
+      "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui,
+      sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d0d0d;
+      --surface: #1a1a19;
+      --ink: #f0efec;
+      --ink-2: #c3c2b7;
+      --muted: #9a988f;
+      --grid: #2c2c2a;
+      --axis: #383835;
+      --line: #383835;
+      --warn: #ec835a;
+      --t1: #3987e5;
+      --t2: #d95926;
+      --t3: #199e70;
+      --t4: #c98500;
+      --t5: #d55181;
+      --t6: #008300;
+      --t7: #9085e9;
+      --h0: #232321;
+      --h1: #10294a;
+      --h2: #163d6e;
+      --h3: #1c5cab;
+      --h4: #2a78d6;
+      --h5: #5598e7;
+      --h6: #9ec5f4;
+      --chip-ok: #1c2e1c;
+      --chip-ok-ink: #8fd08f;
+      --chip-mid: #33291a;
+      --chip-mid-ink: #e8c27a;
+      --chip-no: #3a2019;
+      --chip-no-ink: #f0a58c;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d0d0d;
+    --surface: #1a1a19;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --muted: #9a988f;
+    --grid: #2c2c2a;
+    --axis: #383835;
+    --line: #383835;
+    --warn: #ec835a;
+    --t1: #3987e5;
+    --t2: #d95926;
+    --t3: #199e70;
+    --t4: #c98500;
+    --t5: #d55181;
+    --t6: #008300;
+    --t7: #9085e9;
+    --h0: #232321;
+    --h1: #10294a;
+    --h2: #163d6e;
+    --h3: #1c5cab;
+    --h4: #2a78d6;
+    --h5: #5598e7;
+    --h6: #9ec5f4;
+    --chip-ok: #1c2e1c;
+    --chip-ok-ink: #8fd08f;
+    --chip-mid: #33291a;
+    --chip-mid-ink: #e8c27a;
+    --chip-no: #3a2019;
+    --chip-no-ink: #f0a58c;
+    color-scheme: dark;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--f-body);
+    font-size: 15.5px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 44px;
+  }
+  header {
+    display: grid;
+    gap: 14px;
+  }
+  .eyebrow {
+    font-family: var(--f-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.2;
+    margin: 0;
+    font-weight: 600;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 21px;
+    line-height: 1.35;
+    margin: 0;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  h3 {
+    font-size: 15.5px;
+    margin: 0;
+    font-weight: 600;
+  }
+  p {
+    margin: 0;
+    max-width: 68ch;
+  }
+  .lede {
+    font-size: 17px;
+    color: var(--ink-2);
+  }
+  .three {
+    display: grid;
+    gap: 8px;
+    padding: 18px 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  .three p {
+    max-width: none;
+  }
+  section {
+    display: grid;
+    gap: 14px;
+    min-width: 0;
+  }
+  .take {
+    color: var(--ink-2);
+  }
+  figure {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 16px 14px 10px;
+    min-width: 0;
+  }
+  figcaption {
+    font-size: 12.5px;
+    color: var(--muted);
+    padding: 8px 4px 2px;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  svg text {
+    font-family: var(--f-body);
+    font-size: 11px;
+    fill: var(--muted);
+  }
+  svg .lbl {
+    fill: var(--ink-2);
+    font-size: 12px;
+  }
+  svg .val {
+    fill: var(--ink);
+    font-family: var(--f-mono);
+    font-size: 11px;
+    font-weight: 500;
+  }
+  svg .gridl {
+    stroke: var(--grid);
+    stroke-width: 1;
+  }
+  svg .base {
+    stroke: var(--axis);
+    stroke-width: 1;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    font-size: 12.5px;
+    color: var(--ink-2);
+    padding: 0 4px 10px;
+  }
+  .legend i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    margin-right: 6px;
+    vertical-align: -1px;
+  }
+  .cap-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .cap-row div {
+    font-size: 12.5px;
+    color: var(--ink-2);
+    line-height: 1.5;
+  }
+  .cap-row b {
+    display: block;
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 13px;
+  }
+  @media (max-width: 640px) {
+    .cap-row {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .heatwrap {
+    overflow-x: auto;
+  }
+  table.heat {
+    border-collapse: separate;
+    border-spacing: 2px;
+    font-size: 12.5px;
+    width: 100%;
+    min-width: 620px;
+  }
+  table.heat th {
+    font-weight: 500;
+    color: var(--muted);
+    text-align: center;
+    padding: 4px;
+  }
+  table.heat th.kw {
+    text-align: left;
+    color: var(--ink-2);
+    font-weight: 500;
+    white-space: nowrap;
+    padding-right: 10px;
+  }
+  table.heat td.c {
+    text-align: center;
+    font-family: var(--f-mono);
+    font-variant-numeric: tabular-nums;
+    border-radius: 3px;
+    padding: 6px 4px;
+    min-width: 48px;
+  }
+  table.heat td.w {
+    padding-left: 10px;
+    white-space: nowrap;
+  }
+  table.heat tr.group td {
+    padding-top: 10px;
+    font-size: 11.5px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  .chip {
+    display: inline-block;
+    font-size: 11.5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .chip.ok {
+    background: var(--chip-ok);
+    color: var(--chip-ok-ink);
+  }
+  .chip.mid {
+    background: var(--chip-mid);
+    color: var(--chip-mid-ink);
+  }
+  .chip.no {
+    background: var(--chip-no);
+    color: var(--chip-no-ink);
+  }
+  .netgrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+  }
+  @media (max-width: 700px) {
+    .netgrid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .netnotes {
+    display: grid;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--ink-2);
+  }
+  .netnotes p {
+    max-width: none;
+  }
+  .hubs {
+    display: grid;
+    gap: 6px;
+  }
+  .hub {
+    display: grid;
+    grid-template-columns: minmax(0, 220px) 1fr 40px;
+    gap: 10px;
+    align-items: center;
+    font-size: 13.5px;
+  }
+  .hub .nm {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+  .hub .nm i {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    margin-right: 7px;
+  }
+  .hub .bar {
+    height: 12px;
+    border-radius: 0 3px 3px 0;
+    background: var(--t1);
+  }
+  .hub .n {
+    font-family: var(--f-mono);
+    font-size: 12px;
+    color: var(--ink-2);
+    text-align: right;
+  }
+  @media (max-width: 520px) {
+    .hub {
+      grid-template-columns: minmax(0, 1fr) 30px;
+    }
+    .hub .bar {
+      display: none;
+    }
+  }
+  .findings {
+    display: grid;
+    gap: 18px;
+  }
+  .finding {
+    display: grid;
+    gap: 4px;
+  }
+  .finding h3 {
+    font-size: 16px;
+  }
+  .cands {
+    display: grid;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  .cands li {
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 14.5px;
+    display: grid;
+    gap: 4px;
+  }
+  .cands .kws {
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .tag {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--warn);
+  }
+  details {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+  }
+  summary:focus-visible {
+    outline: 2px solid var(--t1);
+    outline-offset: 3px;
+  }
+  .tablewrap {
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+  table.data {
+    border-collapse: collapse;
+    font-size: 12.5px;
+    width: 100%;
+    min-width: 600px;
+  }
+  table.data th,
+  table.data td {
+    padding: 5px 8px;
+    border-bottom: 1px solid var(--grid);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  table.data th:first-child,
+  table.data td:first-child {
+    text-align: left;
+  }
+  table.data th {
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .method {
+    font-size: 13px;
+    color: var(--muted);
+    display: grid;
+    gap: 6px;
+  }
+  .method p {
+    max-width: none;
+  }
+  #tip {
+    position: fixed;
+    pointer-events: none;
+    background: var(--ink);
+    color: var(--surface);
+    font-size: 12.5px;
+    line-height: 1.45;
+    padding: 7px 10px;
+    border-radius: 5px;
+    max-width: 260px;
+    z-index: 9;
+    opacity: 0;
+    transition: opacity 0.08s;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #tip {
+      transition: none;
+    }
+  }
+  .hit {
+    fill: transparent;
+  }
+.legend svg{width:12px!important;height:12px!important;display:inline-block!important;overflow:visible}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">
+      csp-brain · wiki/ + outputs/briefings · 2026-04 → 2026-12
+    </div>
+    <h1>CSP 위키 테마 지형도</h1>
+    <p class="lede">
+      위키가 8개월 동안 무엇을 이야기해 왔는지 내용 중심으로 다시 읽었다. 위키
+      문서 128편(목차 9편 제외)과 브리핑 181편을 같은 기준의 일곱 테마로
+      나누었다. 그 위에 시기별 중심 주제, 반복되는 어휘, 테마 사이의 연결을
+      살폈다.
+    </p>
+    <div class="three">
+      <p>
+        <b>무엇이 보였나.</b> 위키의 관심은 "도구를 만드는 일"에서 "사람의
+        문제"로, 다시 "결정의 주인은 누구인가"로 옮겨 왔다.
+      </p>
+      <p>
+        <b>왜 중요한가.</b> 브리핑이 가장 자주 쓰는 말은 "신뢰"다. 그런데
+        위키에는 신뢰를 정의한 개념 문서가 한 편도 없다. 12월에 새로 떠오른
+        어휘(목소리, 기본값, 서명, 신입)도 위키에는 거의 없다.
+      </p>
+      <p>
+        <b>무엇을 하나.</b> 반복되는 어휘를 개념 문서 세 편으로 묶는다. "신뢰
+        설계", "결정의 주인", "조직의 청취"가 첫 후보다.
+      </p>
+    </div>
+  </header>
+
+  <section aria-labelledby="s1">
+    <h2 id="s1">지층마다 주인공이 바뀌었다</h2>
+    <p class="take">
+      시기별로 새로 생긴 위키 문서를 테마별로 나눈 것이다. 막대 길이는 문서
+      수다. 처음에는 지식 시스템과 AI 에이전트, 곧 "도구 만들기"가 위키를
+      채웠다. 브리핑이 시작된 뒤에는 신뢰와 조직심리, 곧 "사람의 문제"가
+      주인공이 됐다.
+    </p>
+    <figure>
+      <div class="legend" id="lg1"></div>
+      <svg
+        id="c-strata"
+        viewBox="0 0 860 260"
+        role="img"
+        aria-label="다섯 시기별 새 위키 문서의 테마 구성"
+      ></svg>
+      <div class="cap-row">
+        <div>
+          <b>① 도구를 만드는 사람</b>지식 시스템과 에이전트 엔지니어링이 네 편
+          중 세 편이다.
+        </div>
+        <div>
+          <b>② 영역을 넓히다</b>에이전틱 채용과 인재·역량 모델이 처음 자리를
+          잡았다.
+        </div>
+        <div>
+          <b>③ 사람의 문제로</b>신뢰·공정성과 조직심리가 세 편 중 두 편이다.
+        </div>
+        <div><b>④ 고원</b>인재 모델과 심리 문서 몇 편만 생겼다.</div>
+        <div><b>⑤ 정지·재개</b>12월 결재로 들어온 세 편이 전부다.</div>
+      </div>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s2">
+    <h2 id="s2">재료가 말하는 것과 위키에 남은 것은 달랐다</h2>
+    <p class="take">
+      8월 이후 브리핑 본문에서 각 테마가 차지한 비중(빈 원)과, 같은 기간 위키에
+      새로 생긴 문서의 테마 비중(채운 원)을 나란히 놓았다. 두 원 사이가 멀수록
+      재료와 위키가 어긋난 것이다. 차이가 가장 큰 곳은 돈의 흐름이다.
+      브리핑에서는 신뢰 다음으로 많이 다루는데(18%), 위키 새 문서에서는 6%에 그친다. 반대로 조직심리는 브리핑보다 위키에 두 배 가까이 많이 남았다.
+    </p>
+    <figure>
+      <div class="legend">
+        <span
+          ><svg
+            width="12"
+            height="12"
+            style="display: inline; vertical-align: -1px; margin-right: 6px"
+          >
+            <circle
+              cx="6"
+              cy="6"
+              r="4.5"
+              fill="var(--surface)"
+              stroke="var(--ink-2)"
+              stroke-width="2"
+            /></svg
+          >브리핑 본문 비중 (8–12월)</span
+        ><span
+          ><svg
+            width="12"
+            height="12"
+            style="display: inline; vertical-align: -1px; margin-right: 6px"
+          >
+            <circle cx="6" cy="6" r="5" fill="var(--ink-2)" /></svg
+          >위키 새 문서 비중 (③–⑤ 시기)</span
+        >
+      </div>
+      <svg
+        id="c-dumb"
+        viewBox="0 0 860 300"
+        role="img"
+        aria-label="테마별 브리핑 비중과 위키 새 문서 비중 비교"
+      ></svg>
+      <figcaption>
+        브리핑 비중은 각 브리핑 본문에서 테마별 핵심어가 나온 횟수의 비율을
+        평균한 값이다. 위키 비중은 ③~⑤ 시기에 새로 생긴 위키 문서 중 그 테마가
+        주제인 문서의 비율이다.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s3">
+    <h2 id="s3">어휘는 매달 이동했고, 12월에 새 말들이 한꺼번에 나왔다</h2>
+    <p class="take">
+      브리핑 한 편에 각 어휘가 평균 몇 번 나왔는지를 월별로 칠했다. 진할수록
+      자주 나왔다. 8–9월은 신뢰, 편향, 휴먼 게이트, 결정 피로의 시기였다.
+      10–11월에는 금리와 에이전트가 올라왔다. 12월에는 목소리, 기본값,
+      서명·결정권, 신입·초임 같은 새 어휘가 처음으로 진하게 나타났다. 오른쪽
+      칸은 그 어휘가 위키에 얼마나 들어와 있는지를 보여 준다.
+    </p>
+    <figure>
+      <div class="heatwrap">
+        <table class="heat" id="heat">
+          <thead>
+            <tr>
+              <th class="kw">어휘</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <figcaption>
+        위키 반영 기준:
+        <span class="chip ok">개념 문서 있음</span> 개념·프레임워크 폴더에 그
+        어휘를 제목으로 한 문서가 있음 ·
+        <span class="chip mid">언급만</span> 본문에만 나옴 ·
+        <span class="chip no">거의 없음</span> 위키 문서 두 편 이하에서만 나옴.
+        칸 위에 마우스를 올리면 값이 나온다.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s4">
+    <h2 id="s4">지식 시스템이 다리이고, 돈의 흐름은 섬이다</h2>
+    <div class="netgrid">
+      <figure>
+        <svg
+          id="c-net"
+          viewBox="-60 0 560 400"
+          role="img"
+          aria-label="일곱 테마 사이의 위키 링크 연결 지도"
+        ></svg>
+        <figcaption>
+          원 크기는 문서 수, 선 굵기는 두 테마 문서 사이의 링크 수다. 15건
+          미만의 연결은 생략했다.
+        </figcaption>
+      </figure>
+      <div class="netnotes">
+        <p>
+          위키 문서끼리 서로 건 링크를 테마별로 묶었다. 거의 모든 테마가 지식
+          시스템을 거쳐 이어진다. 특히 "BP 신호 인텔리전스"와 "HR 핵심 지식
+          원자" 두 문서가 다른 테마의 문서들을 한데 묶는 다리 역할을 한다.
+        </p>
+        <p>
+          조직심리와 인재·역량 모델은 서로 강하게 이어져 있다. 자기결정이론과
+          FDE 인재 모델처럼, 사람의 마음과 일의 역량을 함께 다루는 문서들이다.
+        </p>
+        <p>
+          돈의 흐름은 다른 테마와 거의 이어지지 않는다. 브리핑은 매번 "이 돈의
+          흐름이 HR에 주는 의미"를 쓰는데, 그 연결이 위키 링크로는 남지 않았다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s5">
+    <h2 id="s5">중심 개념은 대부분 상반기에 만들어졌다</h2>
+    <p class="take">
+      다른 위키 문서에서 링크를 가장 많이 받는 문서들이다. 위키가 생각할 때 가장
+      자주 기대는 개념이라고 볼 수 있다. 열 편 모두 7월 중순 이전에 만들어졌다. 하반기의 중심 주제인 신뢰, 결정권, 청취에는 이런 기둥 문서가
+      없다.
+    </p>
+    <figure>
+      <div class="hubs" id="hubs"></div>
+      <figcaption>
+        숫자는 그 문서로 링크를 건 위키 문서 수다. 색은 그 문서의 테마다.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s6">
+    <h2 id="s6">내용으로 읽은 세 가지 흐름</h2>
+    <div class="findings">
+      <div class="finding">
+        <h3>정체성의 이동: 도구 제작자 → 사람의 번역가 → 결정의 설계자</h3>
+        <p>
+          상반기 위키는 "어떻게 만들까"를 물었다. 하네스, 스킬, 지식 그래프 같은
+          말이 그 질문에서 나왔다. 8월부터는 "그 도구가 사람에게 무엇을
+          하는가"로 질문이 바뀌었다. 신뢰, 편향, 결정 피로가 그 말들이다. 12월
+          브리핑은 한 걸음 더 나아가 "그 결정은 누가 정했고 누가 확인하는가"를
+          묻는다. 기본값, 서명, 결정권이 여기서 나온 말이다. 브리핑에 꾸준히
+          나오는 "감시자에서 정원사로"라는 표현도 같은 이동을 가리킨다.
+        </p>
+      </div>
+      <div class="finding">
+        <h3>가장 많이 말하는 것에 정의가 없다</h3>
+        <p>
+          "신뢰"는 브리핑 한 편에 평균 열 번 넘게 나오고, 위키 문서 51편에
+          등장한다. "휴먼 게이트"와 "신뢰 사다리"도 거의 매번 나온다. 그런데 이
+          말들을 정의하고 사례를 모은 개념 문서는 없다. 그래서 같은 말이
+          브리핑마다 조금씩 다른 뜻으로 쓰여도 바로잡을 기준이 없다. 회사에
+          핵심가치 문구는 있는데 행동 기준서가 없는 상태와 같다.
+        </p>
+      </div>
+      <div class="finding">
+        <h3>12월의 새 어휘는 하나의 개념을 가리킨다</h3>
+        <p>
+          목소리, 기본값, 서명, 신입, 조용한 퇴사는 서로 달라 보인다. 하지만
+          모두 "보이지 않는 곳에서 누가 무엇을 정하고, 누가 지워지는가"라는
+          질문에 모인다. 채용 필터의 기본값이 신입을 지우고, 의견 요약이 소수의
+          목소리를 지우는 장면이 그 예다. 이 어휘들은 아직 위키에 거의 없다.
+          지금 묶지 않으면 1월 브리핑에서 또 새 이름으로 흩어질 가능성이 크다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s7">
+    <h2 id="s7">개념 문서 후보</h2>
+    <p class="take">
+      위 분석에서 나온, 위키의 다음 기둥이 될 개념 후보다. 모두
+      <span class="tag">CSP 확인 필요</span> 사항이다. 승인되면 금요일 결재 때
+      초안을 올린다.
+    </p>
+    <ul class="cands">
+      <li>
+        <b>신뢰 설계 (Trust by Design)</b>신뢰 사다리, 휴먼 게이트, 편향 감사를
+        한 문서로 묶는다. 하반기 브리핑의 가장 큰 주제를 정의하는 기둥이다.<span
+          class="kws"
+          >묶을 어휘: 신뢰 · 신뢰 사다리 · 휴먼 게이트 · 편향 · 감사</span
+        >
+      </li>
+      <li>
+        <b>결정의 주인 (Decision Ownership)</b>기본값, 서명, 결정권, 위임의
+        계보를 다룬다. 12월 브리핑들의 공통 질문 "누가 정했고 누가 확인하는가"에
+        답하는 문서다.<span class="kws"
+          >묶을 어휘: 기본값 · 서명 · 결정권 · 오케스트레이션 · 신입·초임</span
+        >
+      </li>
+      <li>
+        <b>조직의 청취 (Organizational Listening)</b>목소리, 침묵, AI 요약이
+        지우는 소수 의견, 조용한 퇴사를 다룬다. EX Intelligence와 Pulse Check
+        같은 기존 프로젝트와 바로 이어진다.<span class="kws"
+          >묶을 어휘: 목소리·청취 · 조용한 퇴사 · 심리적 안전 · 인지 부하</span
+        >
+      </li>
+      <li>
+        <b>돈의 흐름 ↔ HR 연결 메모</b>새 개념이 아니라 다리 문서다. 금리·환율
+        신호가 보상, 연금, 해외 인건비에 주는 의미를 기존 「경제적 자유」 문서와
+        HR 문서 사이에 잇는다.<span class="kws"
+          >묶을 어휘: 금리 · 환율 · 보상 · 연금</span
+        >
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="s8">
+    <h2 id="s8">자료와 방법</h2>
+    <details>
+      <summary>테마별 문서 수 표 보기</summary>
+      <div class="tablewrap"><table class="data" id="t-data"></table></div>
+    </details>
+    <div class="method">
+      <p>
+        테마 분류는 일곱 테마의 핵심어 사전으로 문서의 제목(가중 3배), 태그(가중
+        2배), 본문 앞 4,000자를 읽어 가장 많이 맞은 테마를 주제로 정했다.
+        키워드만으로 판단이 어긋난 13편은 제목과 내용을 보고 직접 바로잡았다.
+        분류는 AI의 해석이다 [inferred]. 한 문서가 여러 테마에 걸칠 때도 주제
+        하나로만 셌다.
+      </p>
+      <p>
+        브리핑은 outputs/briefings의 8–12월 181편이다(12월은 18일까지). 어휘
+        빈도는 브리핑 한 편당 평균 등장 횟수이고, 한국어와 영어 표기를 함께
+        셌다. 위키 문서 날짜는 GitHub에 처음 저장된 날을 썼고, 저장 기록이 없는
+        오늘의 새 문서는 오늘 날짜로 넣었다.
+      </p>
+    </div>
+  </section>
+</div>
+<div id="tip" role="status" aria-live="polite"></div>
+
+<script>
+  const DATA = {"themes": ["지식 시스템", "AI 에이전트 엔지니어링", "에이전틱 채용·HR 테크", "신뢰·공정성·거버넌스", "조직심리·구성원 경험", "AX·인재·역량 모델", "돈의 흐름·투자"], "strata": ["① 창세기", "② 정착", "③ 브리핑 엔진", "④ 고원", "⑤ 정지·재개"], "wiki_st": {"① 창세기": {"AI 에이전트 엔지니어링": 21, "지식 시스템": 30, "돈의 흐름·투자": 4, "에이전틱 채용·HR 테크": 3, "AX·인재·역량 모델": 4, "조직심리·구성원 경험": 7}, "② 정착": {"지식 시스템": 6, "AI 에이전트 엔지니어링": 6, "에이전틱 채용·HR 테크": 5, "신뢰·공정성·거버넌스": 1, "AX·인재·역량 모델": 5, "조직심리·구성원 경험": 2}, "③ 브리핑 엔진": {"신뢰·공정성·거버넌스": 10, "조직심리·구성원 경험": 6, "에이전틱 채용·HR 테크": 4, "AI 에이전트 엔지니어링": 2, "돈의 흐름·투자": 2}, "④ 고원": {"AX·인재·역량 모델": 3, "조직심리·구성원 경험": 3, "지식 시스템": 1}, "⑤ 정지·재개": {"신뢰·공정성·거버넌스": 1, "지식 시스템": 1, "조직심리·구성원 경험": 1}}, "briefShare": {"지식 시스템": 11.140331491712706, "AI 에이전트 엔지니어링": 12.21657458563536, "에이전틱 채용·HR 테크": 14.228729281767956, "신뢰·공정성·거버넌스": 24.078453038674027, "조직심리·구성원 경험": 15.1707182320442, "AX·인재·역량 모델": 5.006629834254144, "돈의 흐름·투자": 18.146408839779006}, "wikiShare": {"지식 시스템": 5.88235294117647, "AI 에이전트 엔지니어링": 5.88235294117647, "에이전틱 채용·HR 테크": 11.76470588235294, "신뢰·공정성·거버넌스": 32.35294117647059, "조직심리·구성원 경험": 29.411764705882355, "AX·인재·역량 모델": 8.823529411764707, "돈의 흐름·투자": 5.88235294117647}, "wikiNew": {"AX·인재·역량 모델": 3, "신뢰·공정성·거버넌스": 11, "조직심리·구성원 경험": 10, "지식 시스템": 2, "에이전틱 채용·HR 테크": 4, "AI 에이전트 엔지니어링": 2, "돈의 흐름·투자": 2}, "months": ["2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "heat": {"신뢰": [10.6, 17.5, 7.5, 8.0, 9.8], "신뢰 사다리": [2.5, 1.1, 1.0, 1.7, 0.2], "편향": [8.8, 6.4, 2.8, 2.5, 3.0], "휴먼 게이트": [8.7, 8.8, 4.3, 5.2, 5.0], "오케스트레이션": [0.4, 0.2, 0.2, 0.3, 1.9], "에이전트": [11.3, 8.9, 13.4, 9.0, 15.1], "결정 피로": [2.8, 2.9, 0.6, 0.7, 0.4], "인지 부하": [0.1, 0.4, 0.4, 0.1, 1.6], "인지적 오프로딩": [0.1, 0.1, 0.0, 0.0, 1.1], "심리적 안전": [0.3, 2.2, 1.4, 0.8, 1.2], "목소리·청취": [0.2, 0.1, 0.6, 0.0, 8.3], "조용한 퇴사": [0.0, 0.0, 0.0, 0.0, 1.2], "신입·초임": [0.2, 0.2, 0.2, 0.0, 3.4], "기본값": [0.0, 0.0, 0.0, 0.0, 3.0], "서명·결정권": [0.0, 0.4, 0.4, 0.5, 3.2], "정원사": [4.0, 4.0, 3.1, 3.0, 2.5], "금리": [2.2, 2.7, 4.2, 4.5, 4.0], "환율": [2.4, 1.8, 1.9, 3.4, 2.8]}, "kwGroups": [{"name": "신뢰와 공정", "kws": ["신뢰", "신뢰 사다리", "편향", "휴먼 게이트"]}, {"name": "일하는 사람의 마음", "kws": ["결정 피로", "인지 부하", "인지적 오프로딩", "심리적 안전", "조용한 퇴사"]}, {"name": "결정의 주인 (12월에 떠오른 말)", "kws": ["목소리·청취", "기본값", "서명·결정권", "신입·초임", "오케스트레이션"]}, {"name": "기술과 돈", "kws": ["에이전트", "금리", "환율"]}, {"name": "CSP의 자기 서사", "kws": ["정원사"]}], "wikikw": {"신뢰": {"concept": [], "mentions": 51}, "신뢰 사다리": {"concept": [], "mentions": 18}, "편향": {"concept": [], "mentions": 29}, "휴먼 게이트": {"concept": [], "mentions": 22}, "오케스트레이션": {"concept": [], "mentions": 19}, "에이전트": {"concept": ["Agentic Engineering (에이전틱 엔지니어링)", "Antigravity 2.0 (Agent Hub)"], "mentions": 88}, "결정 피로": {"concept": ["AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로"], "mentions": 13}, "인지 부하": {"concept": [], "mentions": 12}, "인지적 오프로딩": {"concept": [], "mentions": 9}, "심리적 안전": {"concept": [], "mentions": 7}, "목소리·청취": {"concept": [], "mentions": 3}, "조용한 퇴사": {"concept": [], "mentions": 0}, "신입·초임": {"concept": [], "mentions": 2}, "기본값": {"concept": [], "mentions": 7}, "서명·결정권": {"concept": [], "mentions": 5}, "정원사": {"concept": [], "mentions": 19}, "금리": {"concept": [], "mentions": 4}, "환율": {"concept": [], "mentions": 4}}, "links": [["AI 에이전트 엔지니어링", "AI 에이전트 엔지니어링", 35], ["지식 시스템", "지식 시스템", 43], ["AI 에이전트 엔지니어링", "지식 시스템", 43], ["AX·인재·역량 모델", "AX·인재·역량 모델", 25], ["AI 에이전트 엔지니어링", "AX·인재·역량 모델", 21], ["AI 에이전트 엔지니어링", "조직심리·구성원 경험", 14], ["AI 에이전트 엔지니어링", "돈의 흐름·투자", 1], ["AI 에이전트 엔지니어링", "에이전틱 채용·HR 테크", 5], ["조직심리·구성원 경험", "지식 시스템", 70], ["AX·인재·역량 모델", "조직심리·구성원 경험", 58], ["신뢰·공정성·거버넌스", "조직심리·구성원 경험", 7], ["신뢰·공정성·거버넌스", "신뢰·공정성·거버넌스", 3], ["신뢰·공정성·거버넌스", "지식 시스템", 65], ["신뢰·공정성·거버넌스", "에이전틱 채용·HR 테크", 32], ["에이전틱 채용·HR 테크", "에이전틱 채용·HR 테크", 24], ["에이전틱 채용·HR 테크", "지식 시스템", 24], ["AX·인재·역량 모델", "신뢰·공정성·거버넌스", 19], ["조직심리·구성원 경험", "조직심리·구성원 경험", 28], ["에이전틱 채용·HR 테크", "조직심리·구성원 경험", 8], ["AX·인재·역량 모델", "에이전틱 채용·HR 테크", 19], ["AI 에이전트 엔지니어링", "신뢰·공정성·거버넌스", 5], ["돈의 흐름·투자", "돈의 흐름·투자", 5], ["돈의 흐름·투자", "지식 시스템", 8], ["돈의 흐름·투자", "신뢰·공정성·거버넌스", 2], ["AX·인재·역량 모델", "지식 시스템", 23], ["돈의 흐름·투자", "조직심리·구성원 경험", 1]], "docCount": {"지식 시스템": 38, "AI 에이전트 엔지니어링": 29, "AX·인재·역량 모델": 12, "신뢰·공정성·거버넌스": 12, "조직심리·구성원 경험": 19, "에이전틱 채용·HR 테크": 12, "돈의 흐름·투자": 6}, "hubs": [[31, "bp-signal-intelligence", "지식 시스템", "BP Signal Intelligence (신호 생애주기 상태 기계)", "2026-07-18"], [27, "agentic-recruitment-proxy", "에이전틱 채용·HR 테크", "Agentic Recruitment Proxy (에이전틱 채용 대리인)", "2026-05-27"], [26, "fde-talent-model", "AX·인재·역량 모델", "FDE(Field Deployment Engineer) 인재 모델 — 현장의 해결사", "2026-07-02"], [25, "hr-conceptual-atoms", "지식 시스템", "HR 핵심 지식 원자 (HR Conceptual Atoms)", "2026-05-31"], [20, "ax-internalization", "AX·인재·역량 모델", "AX Internalization (AI Transformation)", "2026-04-29"], [17, "self-determination-theory", "조직심리·구성원 경험", "Self-Determination Theory (자기결정이론)", "2026-04-29"], [13, "vibe-coding", "AI 에이전트 엔지니어링", "Vibe Coding", "2026-04-29"], [12, "agentic-engineering", "AI 에이전트 엔지니어링", "Agentic Engineering (에이전틱 엔지니어링)", "2026-05-27"], [12, "ex-intelligence", "조직심리·구성원 경험", "EX Intelligence (Employee Experience Intelligence)", "2026-04-29"], [11, "sf-domain-mapping", "AX·인재·역량 모델", "스마트팩토리 4대 도메인 × 직무역량 매핑", "2026-07-18"]]};
+  (function () {
+    const NS = "http://www.w3.org/2000/svg";
+    const TH = DATA.themes,
+      COL = TH.map((_, i) => `var(--t${i + 1})`);
+    const ST = DATA.strata;
+    const el = (t, a, p, x) => {
+      const e = document.createElementNS(NS, t);
+      for (const k in a) e.setAttribute(k, a[k]);
+      if (x != null) e.textContent = x;
+      if (p) p.appendChild(e);
+      return e;
+    };
+    const tip = document.getElementById("tip");
+    const bind = (n, h) => {
+      n.addEventListener("pointermove", (e) => {
+        tip.innerHTML = h;
+        tip.style.opacity = 1;
+        const w = tip.offsetWidth;
+        let x = e.clientX + 14;
+        if (x + w > innerWidth - 8) x = e.clientX - w - 14;
+        tip.style.left = x + "px";
+        tip.style.top = e.clientY + 14 + "px";
+      });
+      n.addEventListener("pointerleave", () => (tip.style.opacity = 0));
+    };
+
+    // 범례
+    const lg = document.getElementById("lg1");
+    TH.forEach((t, i) => {
+      const s = document.createElement("span");
+      s.innerHTML = `<i style="background:${COL[i]}"></i>${t}`;
+      lg.appendChild(s);
+    });
+
+    // 1) 지층별 테마 구성 — 가로 누적 막대(문서 수)
+    (function () {
+      const s = document.getElementById("c-strata"),
+        L = 110,
+        R = 840,
+        T = 8,
+        rh = 34,
+        g = 14;
+      const max = Math.max(
+        ...ST.map((k) =>
+          Object.values(DATA.wiki_st[k]).reduce((a, b) => a + b, 0),
+        ),
+      );
+      const sc = (R - L - 40) / max;
+      ST.forEach((k, r) => {
+        const y = T + r * (rh + g);
+        el(
+          "text",
+          { x: L - 10, y: y + rh / 2 + 4, "text-anchor": "end", class: "lbl" },
+          s,
+          k,
+        );
+        let x = L,
+          tot = 0;
+        TH.forEach((t, i) => {
+          const v = DATA.wiki_st[k][t] || 0;
+          if (!v) return;
+          const w = v * sc;
+          const rect = el(
+            "rect",
+            {
+              x: x,
+              y: y,
+              width: Math.max(w - 2, 1),
+              height: rh,
+              fill: COL[i],
+              rx: 1,
+            },
+            s,
+          );
+          if (w > 22)
+            el(
+              "text",
+              {
+                x: x + w / 2 - 1,
+                y: y + rh / 2 + 4,
+                "text-anchor": "middle",
+                style:
+                  "fill:#fff;font-family:var(--f-mono);font-size:11px;font-weight:500",
+              },
+              s,
+              v,
+            );
+          bind(rect, `<b>${k}</b><br>${t}: ${v}편`);
+          x += w;
+          tot += v;
+        });
+        el(
+          "text",
+          { x: x + 6, y: y + rh / 2 + 4, class: "val" },
+          s,
+          tot + "편",
+        );
+      });
+      el(
+        "line",
+        {
+          x1: L,
+          x2: L,
+          y1: T - 4,
+          y2: T + ST.length * (rh + g) - g + 4,
+          class: "base",
+        },
+        s,
+      );
+    })();
+
+    // 2) 덤벨: 브리핑 비중 vs 위키 비중
+    (function () {
+      const s = document.getElementById("c-dumb"),
+        L = 180,
+        R = 820,
+        T = 24,
+        rh = 36;
+      const rows = TH.map((t, i) => ({
+        t,
+        i,
+        b: DATA.briefShare[t],
+        w: DATA.wikiShare[t],
+      })).sort((a, b) => b.b - a.b);
+      const max = 40,
+        xs = (v) => L + ((R - L) * v) / max;
+      [0, 10, 20, 30, 40].forEach((v) => {
+        el(
+          "line",
+          {
+            x1: xs(v),
+            x2: xs(v),
+            y1: T - 10,
+            y2: T + rows.length * rh - 10,
+            class: v ? "gridl" : "base",
+          },
+          s,
+        );
+        el(
+          "text",
+          { x: xs(v), y: T + rows.length * rh + 6, "text-anchor": "middle" },
+          s,
+          v + "%",
+        );
+      });
+      rows.forEach((r, k) => {
+        const y = T + k * rh + 6;
+        el(
+          "text",
+          { x: L - 12, y: y + 4, "text-anchor": "end", class: "lbl" },
+          s,
+          r.t,
+        );
+        el(
+          "line",
+          {
+            x1: xs(Math.min(r.b, r.w)),
+            x2: xs(Math.max(r.b, r.w)),
+            y1: y,
+            y2: y,
+            stroke: COL[r.i],
+            "stroke-width": 3,
+            opacity: 0.45,
+          },
+          s,
+        );
+        el(
+          "circle",
+          {
+            cx: xs(r.b),
+            cy: y,
+            r: 6,
+            fill: "var(--surface)",
+            stroke: COL[r.i],
+            "stroke-width": 2.5,
+          },
+          s,
+        );
+        el(
+          "circle",
+          {
+            cx: xs(r.w),
+            cy: y,
+            r: 6.5,
+            fill: COL[r.i],
+            stroke: "var(--surface)",
+            "stroke-width": 2,
+          },
+          s,
+        );
+        const right = Math.max(r.b, r.w);
+        el(
+          "text",
+          { x: xs(right) + 12, y: y + 4, class: "val" },
+          s,
+          `${r.b.toFixed(0)}% → ${r.w.toFixed(0)}%`,
+        );
+        const h = el(
+          "rect",
+          { x: L, y: y - rh / 2, width: R - L, height: rh, class: "hit" },
+          s,
+        );
+        bind(
+          h,
+          `<b>${r.t}</b><br>브리핑 본문 비중 ${r.b.toFixed(1)}%<br>위키 새 문서 비중 ${r.w.toFixed(1)}% (${DATA.wikiNew[r.t] || 0}편)`,
+        );
+      });
+    })();
+
+    // 3) 어휘 히트맵
+    (function () {
+      const tb = document.querySelector("#heat tbody"),
+        hr = document.querySelector("#heat thead tr");
+      DATA.months.forEach((m) => {
+        const th = document.createElement("th");
+        th.textContent = +m.slice(5) + "월";
+        hr.appendChild(th);
+      });
+      const thw = document.createElement("th");
+      thw.textContent = "위키 반영";
+      thw.style.textAlign = "left";
+      thw.style.paddingLeft = "10px";
+      hr.appendChild(thw);
+      const steps = [0.05, 1, 2.5, 5, 8, 12];
+      const shade = (v) => {
+        let i = 0;
+        while (i < steps.length && v >= steps[i]) i++;
+        return `var(--h${i})`;
+      };
+      const inkOn = (v) => (v >= 5 ? "#fff" : "var(--ink)");
+      DATA.kwGroups.forEach((g) => {
+        const gr = document.createElement("tr");
+        gr.className = "group";
+        const gd = document.createElement("td");
+        gd.colSpan = DATA.months.length + 2;
+        gd.textContent = g.name;
+        gr.appendChild(gd);
+        tb.appendChild(gr);
+        g.kws.forEach((k) => {
+          const tr = document.createElement("tr");
+          const th = document.createElement("th");
+          th.className = "kw";
+          th.textContent = k;
+          tr.appendChild(th);
+          DATA.heat[k].forEach((v, i) => {
+            const td = document.createElement("td");
+            td.className = "c";
+            td.textContent = v ? v.toFixed(1) : "·";
+            td.style.background = shade(v);
+            td.style.color = inkOn(v);
+            bind(
+              td,
+              `<b>${k}</b> · ${+DATA.months[i].slice(5)}월<br>브리핑 한 편당 ${v.toFixed(1)}회`,
+            );
+            tr.appendChild(td);
+          });
+          const w = DATA.wikikw[k],
+            td = document.createElement("td");
+          td.className = "w";
+          const cls = w.concept.length ? "ok" : w.mentions > 2 ? "mid" : "no",
+            txt = w.concept.length
+              ? "개념 문서 있음"
+              : w.mentions > 2
+                ? `언급만 ${w.mentions}편`
+                : `거의 없음 (${w.mentions}편)`;
+          td.innerHTML = `<span class="chip ${cls}">${txt}</span>`;
+          tr.appendChild(td);
+          tb.appendChild(tr);
+        });
+      });
+    })();
+
+    // 4) 테마 연결 지도 (원형 배치)
+    (function () {
+      const s = document.getElementById("c-net"),
+        cx = 220,
+        cy = 196,
+        R = 140;
+      const pos = {};
+      TH.forEach((t, i) => {
+        const a = -Math.PI / 2 + (i * 2 * Math.PI) / TH.length;
+        pos[t] = [cx + R * Math.cos(a), cy + R * Math.sin(a)];
+      });
+      const cnt = DATA.docCount;
+      const edges = DATA.links
+        .filter((l) => l[0] !== l[1] && l[2] >= 15)
+        .sort((a, b) => a[2] - b[2]);
+      edges.forEach(([a, b, c]) => {
+        const ln = el(
+          "line",
+          {
+            x1: pos[a][0],
+            y1: pos[a][1],
+            x2: pos[b][0],
+            y2: pos[b][1],
+            stroke: "var(--axis)",
+            "stroke-width": 1 + c / 7,
+            "stroke-linecap": "round",
+          },
+          s,
+        );
+        const mx = (pos[a][0] + pos[b][0]) / 2,
+          my = (pos[a][1] + pos[b][1]) / 2;
+        const hit = el(
+          "line",
+          {
+            x1: pos[a][0],
+            y1: pos[a][1],
+            x2: pos[b][0],
+            y2: pos[b][1],
+            stroke: "transparent",
+            "stroke-width": 14,
+          },
+          s,
+        );
+        bind(hit, `${a} ↔ ${b}<br>링크 ${c}건`);
+        if (c >= 40)
+          el(
+            "text",
+            {
+              x: mx,
+              y: my - 4,
+              "text-anchor": "middle",
+              class: "val",
+              style:
+                "paint-order:stroke;stroke:var(--surface);stroke-width:3px",
+            },
+            s,
+            c,
+          );
+      });
+      TH.forEach((t, i) => {
+        const [x, y] = pos[t],
+          r = 7 + Math.sqrt(cnt[t] || 1) * 3.2;
+        const c = el(
+          "circle",
+          {
+            cx: x,
+            cy: y,
+            r,
+            fill: COL[i],
+            stroke: "var(--surface)",
+            "stroke-width": 2,
+          },
+          s,
+        );
+        bind(c, `<b>${t}</b><br>문서 ${cnt[t]}편`);
+        const dx=x-cx,side=Math.abs(dx)<20?0:(dx>0?1:-1);const lx=side===0?x:x+side*(r+8), ly=side===0?(y<cy?y-r-8:y+r+15):y+4;el("text",{x:lx,y:ly,"text-anchor":side===0?"middle":(side>0?"start":"end"),
+            class: "lbl",
+            style: "paint-order:stroke;stroke:var(--surface);stroke-width:3px",
+          },
+          s,
+          t,
+        );
+        el(
+          "text",
+          {
+            x,
+            y: y + 4,
+            "text-anchor": "middle",
+            style:
+              "fill:#fff;font-family:var(--f-mono);font-size:11px;font-weight:500",
+          },
+          s,
+          cnt[t],
+        );
+      });
+    })();
+
+    // 5) 중심 개념
+    (function () {
+      const box = document.getElementById("hubs"),
+        max = DATA.hubs[0][0];
+      DATA.hubs.forEach(([n, name, theme, title, date]) => {
+        const i = TH.indexOf(theme);
+        const d = document.createElement("div");
+        d.className = "hub";
+        d.innerHTML = `<div class="nm" title="${title}"><i style="background:${COL[i]}"></i>${title}</div><div class="bar" style="width:${((n / max) * 100).toFixed(1)}%;background:${COL[i]}"></div><div class="n">${n}</div>`;
+        bind(
+          d,
+          `<b>${title}</b><br>${theme} · 처음 저장 ${date}<br>링크를 건 문서 ${n}편`,
+        );
+        box.appendChild(d);
+      });
+    })();
+
+    // 표
+    (function () {
+      const t = document.getElementById("t-data");
+      let h =
+        "<thead><tr><th>테마</th>" +
+        ST.map((s) => `<th>${s}</th>`).join("") +
+        "<th>합계</th><th>브리핑 비중</th></tr></thead><tbody>";
+      TH.forEach((th) => {
+        const v = ST.map((s) => DATA.wiki_st[s][th] || 0);
+        h += `<tr><td>${th}</td>${v.map((x) => `<td>${x}</td>`).join("")}<td>${v.reduce((a, b) => a + b, 0)}</td><td>${DATA.briefShare[th].toFixed(1)}%</td></tr>`;
+      });
+      t.innerHTML = h + "</tbody>";
+    })();
+  })();
+</script>

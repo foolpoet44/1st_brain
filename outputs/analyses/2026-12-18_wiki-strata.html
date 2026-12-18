@@ -1,0 +1,1435 @@
+<title>CSP 위키 지층도</title>
+<meta name="claude:viewport-fit-sides" content="cover" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+/>
+<style>
+  /* 레이아웃: 지층 단면처럼 위에서 아래로 시간이 쌓이는 한 단 리포트. 상단 다섯 지층 띠 → 차트별 "한 문장 결론 + 그림" → 해석과 다음 할 일 */
+  :root {
+    --bg: #f4f4f1;
+    --surface: #fcfcfb;
+    --ink: #0b0b0b;
+    --ink-2: #52514e;
+    --muted: #7c7a74;
+    --grid: #e1e0d9;
+    --axis: #c3c2b7;
+    --wiki: #2a78d6;
+    --prod: #eb6834;
+    --stratum-a: #ebeae4;
+    --stratum-b: #e2e1da;
+    --line: #d6d5ce;
+    --seq-1: #86b6ef;
+    --seq-2: #5598e7;
+    --seq-3: #256abf;
+    --seq-4: #104281;
+    --warn: #b3540f;
+    --f-body:
+      "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui,
+      sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d0d0d;
+      --surface: #1a1a19;
+      --ink: #f0efec;
+      --ink-2: #c3c2b7;
+      --muted: #9a988f;
+      --grid: #2c2c2a;
+      --axis: #383835;
+      --wiki: #3987e5;
+      --prod: #d95926;
+      --stratum-a: #22221f;
+      --stratum-b: #2a2a27;
+      --line: #383835;
+      --seq-1: #184f95;
+      --seq-2: #256abf;
+      --seq-3: #3987e5;
+      --seq-4: #86b6ef;
+      --warn: #ec835a;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d0d0d;
+    --surface: #1a1a19;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --muted: #9a988f;
+    --grid: #2c2c2a;
+    --axis: #383835;
+    --wiki: #3987e5;
+    --prod: #d95926;
+    --stratum-a: #22221f;
+    --stratum-b: #2a2a27;
+    --line: #383835;
+    --seq-1: #184f95;
+    --seq-2: #256abf;
+    --seq-3: #3987e5;
+    --seq-4: #86b6ef;
+    --warn: #ec835a;
+    color-scheme: dark;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--f-body);
+    font-size: 15.5px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 44px;
+  }
+  header {
+    display: grid;
+    gap: 14px;
+  }
+  .eyebrow {
+    font-family: var(--f-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.2;
+    margin: 0;
+    font-weight: 600;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 21px;
+    line-height: 1.35;
+    margin: 0;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  h3 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 600;
+  }
+  p {
+    margin: 0;
+    max-width: 66ch;
+  }
+  .lede {
+    font-size: 17px;
+    color: var(--ink-2);
+  }
+  .three {
+    display: grid;
+    gap: 8px;
+    padding: 18px 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  .three p {
+    max-width: none;
+  }
+  .three b {
+    font-weight: 600;
+  }
+  .num {
+    font-family: var(--f-mono);
+    font-variant-numeric: tabular-nums;
+  }
+  section {
+    display: grid;
+    gap: 14px;
+    min-width: 0;
+  }
+  .take {
+    color: var(--ink-2);
+  }
+  figure {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 16px 14px 10px;
+    min-width: 0;
+  }
+  figcaption {
+    font-size: 12.5px;
+    color: var(--muted);
+    padding: 6px 4px 2px;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  svg text {
+    font-family: var(--f-body);
+    font-size: 11px;
+    fill: var(--muted);
+  }
+  svg .lbl {
+    fill: var(--ink-2);
+    font-size: 11.5px;
+  }
+  svg .val {
+    fill: var(--ink);
+    font-family: var(--f-mono);
+    font-size: 11.5px;
+    font-weight: 500;
+  }
+  svg .gridl {
+    stroke: var(--grid);
+    stroke-width: 1;
+  }
+  svg .base {
+    stroke: var(--axis);
+    stroke-width: 1;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 13px;
+    color: var(--ink-2);
+    padding: 0 4px 8px;
+  }
+  .legend i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    margin-right: 6px;
+    vertical-align: -1px;
+  }
+  /* 지층 띠 */
+  .strata {
+    display: grid;
+    gap: 2px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .stratum {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 16px;
+    padding: 14px 16px;
+    background: var(--stratum-a);
+  }
+  .stratum:nth-child(even) {
+    background: var(--stratum-b);
+  }
+  .stratum .when {
+    font-family: var(--f-mono);
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .stratum .when b {
+    display: block;
+    font-family: var(--f-body);
+    font-size: 15px;
+    color: var(--ink);
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+  .stratum p {
+    font-size: 14.5px;
+    min-width: 0;
+  }
+  .stratum.now {
+    box-shadow: inset 3px 0 0 var(--warn);
+  }
+  @media (max-width: 560px) {
+    .stratum {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+  .multiples {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .multiples figure {
+    padding: 12px 10px 6px;
+  }
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 640px) {
+    .multiples,
+    .pair {
+      grid-template-columns: 1fr;
+    }
+  }
+  .notes {
+    counter-reset: n;
+    display: grid;
+    gap: 6px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+  .notes li {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 6px;
+  }
+  .notes li span {
+    font-family: var(--f-mono);
+    color: var(--wiki);
+    font-weight: 500;
+  }
+  .findings {
+    display: grid;
+    gap: 18px;
+  }
+  .finding {
+    display: grid;
+    gap: 4px;
+  }
+  .finding h3 {
+    font-size: 16px;
+  }
+  .todo {
+    display: grid;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  .todo li {
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 14.5px;
+  }
+  .todo .who {
+    font-size: 12px;
+    color: var(--muted);
+    display: block;
+    margin-top: 2px;
+  }
+  .tag {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--warn);
+    margin-left: 6px;
+    white-space: nowrap;
+  }
+  details {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+  }
+  summary:focus-visible {
+    outline: 2px solid var(--wiki);
+    outline-offset: 3px;
+  }
+  .tablewrap {
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+  table {
+    border-collapse: collapse;
+    font-size: 13px;
+    width: 100%;
+    min-width: 560px;
+  }
+  th,
+  td {
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--grid);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  th:first-child,
+  td:first-child {
+    text-align: left;
+  }
+  th {
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .method {
+    font-size: 13px;
+    color: var(--muted);
+    display: grid;
+    gap: 6px;
+  }
+  .method p {
+    max-width: none;
+  }
+  #tip {
+    position: fixed;
+    pointer-events: none;
+    background: var(--ink);
+    color: var(--surface);
+    font-size: 12.5px;
+    line-height: 1.45;
+    padding: 7px 10px;
+    border-radius: 5px;
+    max-width: 240px;
+    z-index: 9;
+    opacity: 0;
+    transition: opacity 0.08s;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #tip {
+      transition: none;
+    }
+  }
+  .hit {
+    fill: transparent;
+    cursor: default;
+  }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">
+      csp-brain · wiki/ · 2026-04-27 → 2026-12-18 · 34주
+    </div>
+    <h1>CSP 위키 지층도</h1>
+    <p class="lede">
+      위키가 지난 8개월 동안 어떻게 자라고, 어디서 멈췄는지 시간 순서대로 다시
+      읽었다. GitHub 저장 기록 1,845건 중 위키를 건드린 91건, 위키 문서 137편의
+      이력, 매일 남긴 건강 점수 60일치를 바탕으로 했다.
+    </p>
+    <div class="three">
+      <p>
+        <b>무슨 일이 있었나.</b> 위키는 4~5월에 77편으로 빠르게 세워졌고, 8월
+        초에 마지막으로 크게 자랐다. 그 뒤 넉 달 동안 새 문서는 손에 꼽을 만큼만
+        생겼다.
+      </p>
+      <p>
+        <b>왜 중요한가.</b> 같은 기간 브리핑과 성찰은 매달 수십 편씩 쌓였다.
+        재료는 계속 들어오는데 위키로 옮기는 일만 멈춰서, 둘 사이의 간격이 매달
+        벌어졌다.
+      </p>
+      <p>
+        <b>무엇을 하나.</b> 오늘 시작한 금요일 결재를 매주 이어 간다. 그리고
+        반복해서 나타나는 신호를 개념 문서로 끌어올리는 정리를 분기마다 한 번
+        한다.
+      </p>
+    </div>
+  </header>
+
+  <section aria-labelledby="s-strata">
+    <h2 id="s-strata">다섯 개의 지층</h2>
+    <p class="take">
+      위키의 역사는 성격이 다른 다섯 시기로 나뉜다. 아래쪽 띠일수록 최근이다.
+    </p>
+    <div class="strata">
+      <div class="stratum">
+        <div class="when"><b>① 창세기</b>4/27 – 5/31</div>
+        <p>
+          옛 저장소에서 개념 문서를 옮겨 오며 위키의 뼈대를 세웠다. 다섯 주 만에
+          <span class="num">77</span>편이 생겼고, 그중 절반 이상이 개념 문서다.
+        </p>
+      </div>
+      <div class="stratum">
+        <div class="when"><b>② 정착</b>6/1 – 7/26</div>
+        <p>
+          새 문서는 한 주에 몇 편 수준으로 줄었다. 대신 6월 넷째 주에 문서 56편을
+          한꺼번에 고치는 큰 정리가 있었다.
+        </p>
+      </div>
+      <div class="stratum">
+        <div class="when"><b>③ 브리핑 엔진</b>7/27 – 9/27</div>
+        <p>
+          아침 브리핑이 매일 나오기 시작했다. 8월 첫 주에 위키가 가장
+          활발했다(새 문서 13편, 고친 문서 58편). 신호 문서가 25편에서 47편으로
+          늘었다.
+        </p>
+      </div>
+      <div class="stratum">
+        <div class="when"><b>④ 고원</b>9/28 – 11/22</div>
+        <p>
+          새 문서는 두 달 동안 여덟 편뿐이다. 고친 기록은 주로 규칙을 적용한
+          정리였다. 10월 중순의 "확인됨/해석함" 표시 도입과 11월 저녁 성찰의
+          손질 처방이 여기에 해당한다.
+        </p>
+      </div>
+      <div class="stratum now">
+        <div class="when"><b>⑤ 정지와 재개</b>11/23 – 12/18</div>
+        <p>
+          네 주 동안 위키 변경이 한 건도 없었다. 12월 18일 첫 금요일 결재로 새
+          문서 세 편이 들어오며 다시 움직이기 시작했다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-cum">
+    <h2 id="s-cum">위키는 8월 이후 거의 자라지 않았다</h2>
+    <p class="take">
+      월말 기준 누적 문서 수다. 처음 넉 달 동안 106편이 됐고, 그 뒤 다섯 달
+      동안은 31편이 늘었다.
+    </p>
+    <figure>
+      <svg
+        id="c-cum"
+        viewBox="0 0 840 300"
+        role="img"
+        aria-label="월별 위키 누적 문서 수, 4월 27편에서 12월 137편"
+      ></svg>
+      <figcaption>
+        지금 남아 있는 문서가 처음 저장된 달 기준. 배경 띠는 위의 다섯 지층이다.
+        12월에는 오늘 결재로 들어온 3편이 포함된다.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s-gap">
+    <h2 id="s-gap">재료는 늘었는데, 소화는 줄었다</h2>
+    <p class="take">
+      파란 막대는 위키에서 새로 쓰거나 고친 건수, 주황 막대는 그달에 새로 쓴
+      브리핑과 성찰 편수다. 8월에 두 막대의 크기가 같아진 뒤, 9월부터는 주황이
+      파랑을 계속 앞섰다.
+    </p>
+    <figure>
+      <div class="legend">
+        <span
+          ><i style="background: var(--wiki)"></i>위키 변경 (새로 쓰기 + 고쳐
+          쓰기)</span
+        ><span><i style="background: var(--prod)"></i>새 브리핑·성찰</span>
+      </div>
+      <svg
+        id="c-gap"
+        viewBox="0 0 840 300"
+        role="img"
+        aria-label="월별 위키 변경 건수와 브리핑·성찰 생산 편수 비교"
+      ></svg>
+      <figcaption>
+        브리핑과 성찰은 파일 이름에 적힌 작성일로 셌다. 12월 13일에 두 달 치를
+        한꺼번에 저장해서, 저장일로 세면 12월로 몰리기 때문이다. 12월은
+        18일까지다.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s-week">
+    <h2 id="s-week">위키는 매일이 아니라 몇 번의 큰 정리로 자랐다</h2>
+    <p class="take">
+      주별 위키 변경 건수다. 34주 중 가장 활발했던 다섯 주가 전체 변경의 61%를
+      차지한다. 근육이 매일의 운동보다 몇 번의 집중 훈련으로 붙은 셈이다. 그래서
+      집중 정리가 끊기면 위키 전체가 멈춘다.
+    </p>
+    <figure>
+      <svg
+        id="c-week"
+        viewBox="0 0 840 290"
+        role="img"
+        aria-label="주별 위키 변경 건수, 34주"
+      ></svg>
+      <ol class="notes" aria-label="표시된 주의 사건">
+        <li><span>1</span>옛 저장소 이관 시작, 첫 주에만 60건</li>
+        <li><span>2</span>개념 문서 대량 편입, 가장 큰 주(75건)</li>
+        <li><span>3</span>위키 일괄 정리(고친 문서 56편)</li>
+        <li><span>4</span>브리핑이 위키로 들어온 마지막 큰 주(71건)</li>
+        <li><span>5</span>"확인됨/해석함" 표시 규칙 도입(41건)</li>
+        <li><span>6</span>네 주 연속 0건, 12월 18일 첫 결재로 재개</li>
+      </ol>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s-folder">
+    <h2 id="s-folder">관찰은 쌓이는데, 이해로 올라가지 않는다</h2>
+    <p class="take">
+      폴더별 누적 문서 수다. 5월까지는 개념 문서가 위키를 이끌었다. 7월 이후
+      개념 문서는 5편 늘었고, 같은 기간 신호(관찰) 문서는 두 배가 됐다. 신호가
+      반복되면 개념으로 묶여야 하는데, 그 승격이 일어나지 않았다.
+    </p>
+    <div class="multiples">
+      <figure>
+        <h3>개념 concepts</h3>
+        <svg
+          id="m-concepts"
+          viewBox="0 0 260 150"
+          role="img"
+          aria-label="개념 문서 누적 11편에서 59편"
+        ></svg>
+      </figure>
+      <figure>
+        <h3>신호 signals</h3>
+        <svg
+          id="m-signals"
+          viewBox="0 0 260 150"
+          role="img"
+          aria-label="신호 문서 누적 1편에서 49편"
+        ></svg>
+      </figure>
+      <figure>
+        <h3>그 밖 (도구·틀·결정 등)</h3>
+        <svg
+          id="m-other"
+          viewBox="0 0 260 150"
+          role="img"
+          aria-label="기타 문서 누적 15편에서 29편"
+        ></svg>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-age">
+    <h2 id="s-age">문서 절반 이상이 석 달 넘게 그대로다</h2>
+    <p class="take">
+      문서마다 마지막으로 고친 날부터 지금까지 지난 기간이다. 저장 기록이 있는
+      134편 중 72편이 석 달 넘게 손대지 않은 상태다. 오늘 결재로 들어온 3편을
+      빼면, 최근 2주 안에 고친 문서는 없다.
+    </p>
+    <figure>
+      <svg
+        id="c-age"
+        viewBox="0 0 840 200"
+        role="img"
+        aria-label="마지막 수정 이후 경과 기간별 문서 수"
+      ></svg>
+      <figcaption>
+        같은 134편 중 21편은 만들어진 뒤 한 번도 고쳐지지 않았다. 반대로 가장
+        많이 고쳐진 두 편(자율 채용의 역설 19회, 자본 흐름과 시장 중립 18회)은
+        허브 역할을 한다.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="s-health">
+    <h2 id="s-health">손질하면 좋아지고, 멈추면 다시 늙는다</h2>
+    <p class="take">
+      계기판이 매일 남긴 최근 60일 기록이다. 11월 초부터 저녁 성찰이 오래된
+      문서를 날마다 손질하자, 오래된 문서 수가 줄고 건강 점수가 올랐다. 11월
+      24일에 손질이 멈추자 문서 몇 편이 다시 "오래됨"으로 넘어갔다.
+    </p>
+    <div class="pair">
+      <figure>
+        <h3>위키 건강 점수</h3>
+        <svg
+          id="h-health"
+          viewBox="0 0 400 180"
+          role="img"
+          aria-label="건강 점수 65에서 69로 올랐다가 68"
+        ></svg>
+      </figure>
+      <figure>
+        <h3>6주 넘게 손대지 않은 문서 수</h3>
+        <svg
+          id="h-stale"
+          viewBox="0 0 400 180"
+          role="img"
+          aria-label="오래된 문서 92편에서 77편으로 줄었다가 82편"
+        ></svg>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-read">
+    <h2 id="s-read">이 그림들이 함께 말하는 것</h2>
+    <div class="findings">
+      <div class="finding">
+        <h3>위키는 정원보다 공사장에 가까웠다</h3>
+        <p>
+          위키가 크게 자란 때는 이관, 대량 편입, 일괄 정리 같은 "공사"가 있던
+          주였다. 매일 조금씩 가꾸는 리듬은 생긴 적이 없다. 공사가 끝나면 위키도
+          멈췄다. 사람에게 습관이 필요하듯, 위키에도 작고 규칙적인 소화 리듬이
+          필요하다. 금요일 결재는 그 리듬을 만드는 첫 장치다.
+        </p>
+      </div>
+      <div class="finding">
+        <h3>입구는 자동화됐고, 출구는 사람 손에 남았다</h3>
+        <p>
+          브리핑과 성찰은 예약 작업이 매일 만든다. 위키로 옮기는 마지막 단계는
+          사람의 결재를 거친다. 이 설계는 옳다. 다만 결재 리듬 없이 자동화된
+          입구만 남으면, 받은편지함만 차오르는 팀처럼 간격은 매달 벌어진다.
+          8월부터 12월까지 브리핑은 181편 쓰였고, 위키에 새로 생긴 문서는
+          31편이다.
+        </p>
+      </div>
+      <div class="finding">
+        <h3>관찰은 많고, 이론은 늘지 않았다</h3>
+        <p>
+          신호 문서는 "무엇을 봤나"의 기록이고, 개념 문서는 "그래서 무엇을
+          이해했나"의 기록이다. 7월 이후 관찰은 두 배가 됐지만 이해는 거의
+          그대로다. 12월 브리핑들이 반복해서 던진 "누가 정했고 누가
+          확인하는가"라는 질문은, 개념 문서 하나로 묶일 때가 됐다는 신호로
+          읽힌다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-next">
+    <h2 id="s-next">다음 지층을 위한 일</h2>
+    <ul class="todo">
+      <li>
+        금요일 결재를 매주 이어 간다. 감시 장치가 매일 대기 건수와 대기 일수를
+        알려 준다.<span class="who"
+          >CSP 결재, 에이전트 요약·적용 · 매주 금요일 15분</span
+        >
+      </li>
+      <li>
+        분기마다 한 번 "신호 → 개념" 승격 정리를 한다. 첫 후보는 12월 브리핑의
+        공통 질문(결정의 주인과 서명)을 묶는 개념 문서다.<span class="tag"
+          >CSP 확인 필요</span
+        ><span class="who">에이전트 초안, CSP 승인 · 1월 첫 금요일 제안</span>
+      </li>
+      <li>
+        문서 상태 표기를 정리한다. 표준은
+        4가지(seed·growing·mature·archived)인데, 지금은 active, listening,
+        completed 등 8가지 값이 섞여 있어 성장 단계를 셀 수 없다.<span
+          class="tag"
+          >CSP 확인 필요</span
+        ><span class="who">에이전트 제안, CSP 결정</span>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="s-data">
+    <h2 id="s-data">자료</h2>
+    <details>
+      <summary>월별 수치 표 보기</summary>
+      <div class="tablewrap">
+        <table id="t-month">
+          <thead>
+            <tr>
+              <th>월</th>
+              <th>누적 문서</th>
+              <th>새 문서</th>
+              <th>고친 건수</th>
+              <th>새 브리핑</th>
+              <th>새 성찰</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+    <div class="method">
+      <p>
+        위키 문서 수와 변경 건수는 GitHub 저장 기록에서 <code>wiki/</code> 아래
+        마크다운 파일의 추가·수정 이벤트를 센 것이다. 한 번 저장할 때 여러
+        파일을 고치면 파일마다 한 건으로 센다. 누적 문서 수는 지금 남아 있는
+        137편이 처음 저장된 달을 기준으로 했다. 중간에 지워지거나 이름이 바뀐
+        문서는 빠진다.
+      </p>
+      <p>
+        브리핑과 성찰은 <code>outputs/briefings</code>,
+        <code>outputs/daily-reflect</code>의 파일 이름에 적힌 날짜로 셌다. 건강
+        점수와 오래된 문서 수는 계기판
+        기록(<code>_ops/web/history.jsonl</code>)의 10월 17일~12월 16일 값이다.
+        계기판은 목차 문서 등을 빼고 세기 때문에 전체 문서 수가 위 숫자와
+        다르다.
+      </p>
+      <p>
+        12월 18일 수치에는 아직 GitHub에 올리지 않은 오늘의 새 문서 3편이
+        포함되어 있다.
+      </p>
+    </div>
+  </section>
+</div>
+<div id="tip" role="status" aria-live="polite"></div>
+
+<script>
+  (function () {
+    const NS = "http://www.w3.org/2000/svg";
+    const months = [
+      "4월",
+      "5월",
+      "6월",
+      "7월",
+      "8월",
+      "9월",
+      "10월",
+      "11월",
+      "12월",
+    ];
+    const cum = [27, 77, 87, 106, 121, 131, 133, 134, 137];
+    const wikiAdd = [27, 50, 18, 15, 14, 10, 3, 1, 3],
+      wikiMod = [33, 57, 67, 41, 94, 13, 38, 28, 0];
+    const brief = [0, 0, 0, 0, 50, 41, 56, 22, 12],
+      refl = [0, 9, 24, 28, 31, 30, 39, 31, 4];
+    const weeks = [
+      ["04-27", 27, 33],
+      ["05-04", 0, 0],
+      ["05-11", 8, 17],
+      ["05-18", 4, 3],
+      ["05-25", 38, 37],
+      ["06-01", 1, 1],
+      ["06-08", 2, 0],
+      ["06-15", 1, 0],
+      ["06-22", 6, 56],
+      ["06-29", 8, 10],
+      ["07-06", 6, 0],
+      ["07-13", 4, 3],
+      ["07-20", 1, 0],
+      ["07-27", 4, 38],
+      ["08-03", 13, 58],
+      ["08-10", 1, 7],
+      ["08-17", 0, 8],
+      ["08-24", 0, 4],
+      ["08-31", 0, 17],
+      ["09-07", 0, 4],
+      ["09-14", 6, 3],
+      ["09-21", 0, 0],
+      ["09-28", 4, 6],
+      ["10-05", 0, 0],
+      ["10-12", 3, 38],
+      ["10-19", 0, 0],
+      ["10-26", 0, 0],
+      ["11-02", 1, 14],
+      ["11-09", 0, 10],
+      ["11-16", 0, 4],
+      ["11-23", 0, 0],
+      ["11-30", 0, 0],
+      ["12-07", 0, 0],
+      ["12-14", 3, 0],
+    ];
+    const notes = {
+      "04-27": 1,
+      "05-25": 2,
+      "06-22": 3,
+      "08-03": 4,
+      "10-12": 5,
+      "12-14": 6,
+    };
+    const folders = {
+      concepts: [11, 43, 45, 54, 54, 56, 58, 58, 59],
+      signals: [1, 14, 21, 25, 39, 47, 47, 47, 49],
+      other: [15, 20, 21, 27, 28, 28, 28, 29, 29],
+    };
+    const hist = [
+      ["10-17", 65, 92],
+      ["10-18", 65, 92],
+      ["10-19", 65, 92],
+      ["10-20", 65, 92],
+      ["10-21", 65, 92],
+      ["10-22", 65, 92],
+      ["10-23", 65, 92],
+      ["10-24", 65, 92],
+      ["10-25", 65, 92],
+      ["10-26", 65, 92],
+      ["10-27", 65, 92],
+      ["10-28", 65, 92],
+      ["10-29", 65, 92],
+      ["10-30", 65, 92],
+      ["10-31", 65, 92],
+      ["11-01", 65, 92],
+      ["11-02", 65, 92],
+      ["11-03", 65, 92],
+      ["11-04", 65, 91],
+      ["11-05", 66, 90],
+      ["11-06", 66, 89],
+      ["11-07", 66, 88],
+      ["11-08", 66, 87],
+      ["11-09", 67, 86],
+      ["11-10", 67, 83],
+      ["11-11", 67, 84],
+      ["11-12", 67, 83],
+      ["11-13", 67, 83],
+      ["11-14", 68, 82],
+      ["11-15", 68, 81],
+      ["11-16", 68, 80],
+      ["11-17", 68, 79],
+      ["11-18", 69, 78],
+      ["11-19", 69, 77],
+      ["11-20", 69, 77],
+      ["11-21", 69, 77],
+      ["11-22", 69, 77],
+      ["11-23", 69, 77],
+      ["11-24", 68, 81],
+      ["11-25", 68, 81],
+      ["11-26", 68, 81],
+      ["11-27", 68, 81],
+      ["11-28", 68, 81],
+      ["11-29", 68, 81],
+      ["11-30", 68, 81],
+      ["12-01", 68, 81],
+      ["12-02", 68, 81],
+      ["12-03", 68, 81],
+      ["12-04", 68, 81],
+      ["12-05", 68, 81],
+      ["12-06", 68, 81],
+      ["12-07", 68, 81],
+      ["12-08", 68, 81],
+      ["12-09", 68, 81],
+      ["12-10", 68, 81],
+      ["12-11", 68, 81],
+      ["12-12", 68, 81],
+      ["12-13", 68, 81],
+      ["12-14", 68, 81],
+      ["12-16", 68, 82],
+    ];
+
+    const el = (tag, attrs, parent, text) => {
+      const e = document.createElementNS(NS, tag);
+      for (const k in attrs) e.setAttribute(k, attrs[k]);
+      if (text != null) e.textContent = text;
+      if (parent) parent.appendChild(e);
+      return e;
+    };
+    const tip = document.getElementById("tip");
+    function bindTip(node, html) {
+      node.addEventListener("pointermove", (ev) => {
+        tip.innerHTML = html;
+        tip.style.opacity = 1;
+        const w = tip.offsetWidth;
+        let x = ev.clientX + 14;
+        if (x + w > innerWidth - 8) x = ev.clientX - w - 14;
+        tip.style.left = x + "px";
+        tip.style.top = ev.clientY + 14 + "px";
+      });
+      node.addEventListener("pointerleave", () => {
+        tip.style.opacity = 0;
+      });
+    }
+    // 위쪽이 둥근 막대(기준선 쪽은 각지게)
+    function bar(p, x, y, w, h, fill) {
+      if (h <= 0) return null;
+      const r = Math.min(3, w / 2, h);
+      return el(
+        "path",
+        {
+          d: `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`,
+          fill,
+        },
+        p,
+      );
+    }
+    function yAxis(svg, L, R, T, B, max, step, fmt) {
+      for (let v = 0; v <= max; v += step) {
+        const y = B - ((B - T) * v) / max;
+        el(
+          "line",
+          { x1: L, x2: R, y1: y, y2: y, class: v === 0 ? "base" : "gridl" },
+          svg,
+        );
+        el(
+          "text",
+          { x: L - 8, y: y + 4, "text-anchor": "end" },
+          svg,
+          fmt ? fmt(v) : v,
+        );
+      }
+    }
+
+    // 1) 누적 문서 수 + 지층 배경
+    (function () {
+      const s = document.getElementById("c-cum"),
+        L = 44,
+        R = 810,
+        T = 26,
+        B = 262,
+        max = 150;
+      const xs = (i) => L + ((R - L) * (i + 0.5)) / months.length,
+        ys = (v) => B - ((B - T) * v) / max;
+      // 지층 경계: 월 인덱스(0=4월) 기준 근사 위치
+      const bands = [
+        [0, 2, "①"],
+        [2, 3.85, "②"],
+        [3.85, 5.9, "③"],
+        [5.9, 7.75, "④"],
+        [7.75, 9, "⑤"],
+      ];
+      const bx = (f) => L + ((R - L) * f) / months.length;
+      bands.forEach((b, i) => {
+        el(
+          "rect",
+          {
+            x: bx(b[0]),
+            y: T - 18,
+            width: bx(b[1]) - bx(b[0]),
+            height: B - T + 18,
+            fill: i % 2 ? "var(--stratum-b)" : "var(--stratum-a)",
+            opacity: 0.7,
+          },
+          s,
+        );
+        el("text", { x: bx(b[0]) + 6, y: T - 5, class: "lbl" }, s, b[2]);
+      });
+      yAxis(s, L, R, T, B, max, 50);
+      months.forEach((m, i) =>
+        el("text", { x: xs(i), y: B + 18, "text-anchor": "middle" }, s, m),
+      );
+      let d = "",
+        a = "";
+      cum.forEach((v, i) => {
+        d += (i ? "L" : "M") + xs(i) + "," + ys(v);
+      });
+      a = d + `L${xs(cum.length - 1)},${B}L${xs(0)},${B}Z`;
+      el("path", { d: a, fill: "var(--wiki)", opacity: 0.12 }, s);
+      el(
+        "path",
+        {
+          d,
+          fill: "none",
+          stroke: "var(--wiki)",
+          "stroke-width": 2,
+          "stroke-linejoin": "round",
+        },
+        s,
+      );
+      cum.forEach((v, i) => {
+        const last = i === cum.length - 1;
+        const c = el(
+          "circle",
+          {
+            cx: xs(i),
+            cy: ys(v),
+            r: last ? 5 : 3.5,
+            fill: "var(--wiki)",
+            stroke: "var(--surface)",
+            "stroke-width": 2,
+          },
+          s,
+        );
+        if (i === 1 || i === 3 || last)
+          el(
+            "text",
+            { x: xs(i), y: ys(v) - 12, "text-anchor": "middle", class: "val" },
+            s,
+            v + "편",
+          );
+        const h = el(
+          "rect",
+          {
+            x: xs(i) - (R - L) / 18,
+            y: T,
+            width: (R - L) / 9,
+            height: B - T,
+            class: "hit",
+          },
+          s,
+        );
+        bindTip(
+          h,
+          `<b>${months[i]} 말</b><br>누적 ${v}편 · 이달 새 문서 ${wikiAdd[i]}편`,
+        );
+      });
+    })();
+
+    // 2) 생산 대 소화 (묶음 막대)
+    (function () {
+      const s = document.getElementById("c-gap"),
+        L = 44,
+        R = 810,
+        T = 16,
+        B = 256,
+        max = 120;
+      yAxis(s, L, R, T, B, max, 30);
+      const slot = (R - L) / months.length,
+        bw = Math.min(26, slot * 0.32),
+        gap = 2;
+      months.forEach((m, i) => {
+        const cx = L + slot * (i + 0.5),
+          w = wikiAdd[i] + wikiMod[i],
+          p = brief[i] + refl[i];
+        const hw = ((B - T) * w) / max,
+          hp = ((B - T) * p) / max;
+        bar(s, cx - bw - gap / 2, B - hw, bw, hw, "var(--wiki)");
+        bar(s, cx + gap / 2, B - hp, bw, hp, "var(--prod)");
+        el("text", { x: cx, y: B + 18, "text-anchor": "middle" }, s, m);
+        if (i >= 4)
+          [
+            ["w", cx - bw / 2 - gap / 2, w, hw],
+            ["p", cx + bw / 2 + gap / 2, p, hp],
+          ].forEach((q) =>
+            el(
+              "text",
+              {
+                x: q[1],
+                y: B - q[3] - 6,
+                "text-anchor": "middle",
+                class: "val",
+              },
+              s,
+              q[2],
+            ),
+          );
+        const h = el(
+          "rect",
+          { x: cx - slot / 2, y: T, width: slot, height: B - T, class: "hit" },
+          s,
+        );
+        bindTip(
+          h,
+          `<b>${m}</b><br>위키 변경 ${w}건 (새 ${wikiAdd[i]} · 고침 ${wikiMod[i]})<br>새 브리핑 ${brief[i]}편 · 새 성찰 ${refl[i]}편`,
+        );
+      });
+    })();
+
+    // 3) 주별 위키 변경
+    (function () {
+      const s = document.getElementById("c-week"),
+        L = 44,
+        R = 816,
+        T = 30,
+        B = 246,
+        max = 80;
+      yAxis(s, L, R, T, B, max, 20);
+      const slot = (R - L) / weeks.length,
+        bw = Math.max(4, slot - 4);
+      weeks.forEach((w, i) => {
+        const x = L + slot * i + (slot - bw) / 2,
+          v = w[1] + w[2],
+          h = ((B - T) * v) / max;
+        bar(s, x, B - h, bw, h, "var(--wiki)");
+        const n = notes[w[0]];
+        if (n) {
+          const cy = B - h - 16;
+          el(
+            "circle",
+            {
+              cx: x + bw / 2,
+              cy,
+              r: 8,
+              fill: "var(--surface)",
+              stroke: "var(--wiki)",
+              "stroke-width": 1.5,
+            },
+            s,
+          );
+          el(
+            "text",
+            {
+              x: x + bw / 2,
+              y: cy + 4,
+              "text-anchor": "middle",
+              class: "val",
+              style: "font-size:10.5px",
+            },
+            s,
+            n,
+          );
+        }
+        if (
+          (w[0].endsWith("-27") && w[0] === "04-27") ||
+          ["06-01", "08-03", "10-05", "12-07"].includes(w[0])
+        ) {
+          el(
+            "text",
+            { x: x + bw / 2, y: B + 18, "text-anchor": "middle" },
+            s,
+            w[0].replace("-", "/"),
+          );
+        }
+        const hit = el(
+          "rect",
+          { x: L + slot * i, y: T, width: slot, height: B - T, class: "hit" },
+          s,
+        );
+        bindTip(
+          hit,
+          `<b>${w[0].replace("-", "/")} 주</b><br>위키 변경 ${v}건 (새 ${w[1]} · 고침 ${w[2]})`,
+        );
+      });
+      // 4주 정지 구간 표시
+      const i0 = weeks.findIndex((w) => w[0] === "11-23"),
+        x0 = L + slot * i0,
+        x1 = L + slot * (i0 + 3);
+      el(
+        "line",
+        {
+          x1: x0 + 2,
+          x2: x1 - 2,
+          y1: B - 10,
+          y2: B - 10,
+          stroke: "var(--warn)",
+          "stroke-width": 2,
+        },
+        s,
+      );
+      el(
+        "text",
+        {
+          x: (x0 + x1) / 2,
+          y: B - 16,
+          "text-anchor": "middle",
+          style: "fill:var(--warn);font-size:11px",
+        },
+        s,
+        "4주 0건",
+      );
+    })();
+
+    // 4) 폴더별 소배수
+    function mini(id, arr, max) {
+      const s = document.getElementById(id),
+        L = 26,
+        R = 250,
+        T = 18,
+        B = 126;
+      const xs = (i) => L + ((R - L) * i) / (arr.length - 1),
+        ys = (v) => B - ((B - T) * v) / max;
+      [0, 30, 60].forEach((v) => {
+        el(
+          "line",
+          { x1: L, x2: R, y1: ys(v), y2: ys(v), class: v ? "gridl" : "base" },
+          s,
+        );
+        el("text", { x: L - 6, y: ys(v) + 4, "text-anchor": "end" }, s, v);
+      });
+      let d = "";
+      arr.forEach((v, i) => (d += (i ? "L" : "M") + xs(i) + "," + ys(v)));
+      el(
+        "path",
+        {
+          d: d + `L${xs(arr.length - 1)},${B}L${xs(0)},${B}Z`,
+          fill: "var(--wiki)",
+          opacity: 0.13,
+        },
+        s,
+      );
+      el(
+        "path",
+        { d, fill: "none", stroke: "var(--wiki)", "stroke-width": 2 },
+        s,
+      );
+      el(
+        "circle",
+        {
+          cx: xs(arr.length - 1),
+          cy: ys(arr[arr.length - 1]),
+          r: 4,
+          fill: "var(--wiki)",
+          stroke: "var(--surface)",
+          "stroke-width": 2,
+        },
+        s,
+      );
+      el(
+        "text",
+        {
+          x: xs(arr.length - 1),
+          y: ys(arr[arr.length - 1]) - 9,
+          "text-anchor": "end",
+          class: "val",
+        },
+        s,
+        arr[arr.length - 1],
+      );
+      // 7월 기준선 표시
+      el(
+        "line",
+        {
+          x1: xs(3),
+          x2: xs(3),
+          y1: T,
+          y2: B,
+          stroke: "var(--axis)",
+          "stroke-dasharray": "3 3",
+        },
+        s,
+      );
+      el("text", { x: xs(3) + 4, y: T + 8 }, s, "7월 " + arr[3]);
+      el("text", { x: L, y: B + 16 }, s, "4월");
+      el("text", { x: R, y: B + 16, "text-anchor": "end" }, s, "12월");
+      arr.forEach((v, i) => {
+        const h = el(
+          "rect",
+          {
+            x: xs(i) - (R - L) / 16,
+            y: T,
+            width: (R - L) / 8,
+            height: B - T,
+            class: "hit",
+          },
+          s,
+        );
+        bindTip(h, `${months[i]} 말 누적 ${v}편`);
+      });
+    }
+    mini("m-concepts", folders.concepts, 60);
+    mini("m-signals", folders.signals, 60);
+    mini("m-other", folders.other, 60);
+
+    // 5) 노화 분포 (가로 막대, 순차 색)
+    (function () {
+      const s = document.getElementById("c-age"),
+        L = 110,
+        R = 780,
+        T = 10;
+      const rows = [
+        ["0–14일", 0, "var(--seq-1)"],
+        ["15–42일", 24, "var(--seq-1)"],
+        ["43–90일", 38, "var(--seq-2)"],
+        ["91–180일", 70, "var(--seq-3)"],
+        ["180일 넘음", 2, "var(--seq-4)"],
+      ];
+      const rh = 30,
+        max = 80;
+      rows.forEach((r, i) => {
+        const y = T + i * (rh + 6);
+        el(
+          "text",
+          { x: L - 10, y: y + rh / 2 + 4, "text-anchor": "end", class: "lbl" },
+          s,
+          r[0],
+        );
+        const w = ((R - L) * r[1]) / max;
+        if (w > 0) {
+          const rr = Math.min(3, w);
+          el(
+            "path",
+            {
+              d: `M${L},${y}H${L + w - rr}Q${L + w},${y} ${L + w},${y + rr}V${y + rh - rr}Q${L + w},${y + rh} ${L + w - rr},${y + rh}H${L}Z`,
+              fill: r[2],
+            },
+            s,
+          );
+        }
+        el(
+          "text",
+          { x: L + w + 8, y: y + rh / 2 + 4, class: "val" },
+          s,
+          r[1] + "편" + (i === 0 ? " (오늘 들어온 3편 제외)" : ""),
+        );
+        const h = el(
+          "rect",
+          { x: L, y, width: R - L, height: rh, class: "hit" },
+          s,
+        );
+        bindTip(h, `마지막 수정 후 ${r[0]}: ${r[1]}편`);
+      });
+      el(
+        "line",
+        { x1: L, x2: L, y1: T - 4, y2: T + 5 * (rh + 6) - 2, class: "base" },
+        s,
+      );
+    })();
+
+    // 6) 건강 기록 소배수
+    function hline(id, idx, lo, hi, step) {
+      const s = document.getElementById(id),
+        L = 30,
+        R = 390,
+        T = 14,
+        B = 150;
+      const xs = (i) => L + ((R - L) * i) / (hist.length - 1),
+        ys = (v) => B - ((B - T) * (v - lo)) / (hi - lo);
+      for (let v = lo; v <= hi; v += step) {
+        el(
+          "line",
+          {
+            x1: L,
+            x2: R,
+            y1: ys(v),
+            y2: ys(v),
+            class: v === lo ? "base" : "gridl",
+          },
+          s,
+        );
+        el("text", { x: L - 6, y: ys(v) + 4, "text-anchor": "end" }, s, v);
+      }
+      let d = "";
+      hist.forEach((h, i) => (d += (i ? "L" : "M") + xs(i) + "," + ys(h[idx])));
+      el(
+        "path",
+        {
+          d,
+          fill: "none",
+          stroke: "var(--wiki)",
+          "stroke-width": 2,
+          "stroke-linejoin": "round",
+        },
+        s,
+      );
+      const iTurn = hist.findIndex((h) => h[0] === "11-24");
+      el(
+        "line",
+        {
+          x1: xs(iTurn),
+          x2: xs(iTurn),
+          y1: T,
+          y2: B,
+          stroke: "var(--axis)",
+          "stroke-dasharray": "3 3",
+        },
+        s,
+      );
+      el("text", { x: xs(iTurn) + 4, y: T + 10 }, s, "11/24 손질 멈춤");
+      const n = hist.length - 1;
+      el(
+        "circle",
+        {
+          cx: xs(n),
+          cy: ys(hist[n][idx]),
+          r: 4,
+          fill: "var(--wiki)",
+          stroke: "var(--surface)",
+          "stroke-width": 2,
+        },
+        s,
+      );
+      el(
+        "text",
+        {
+          x: xs(n) - 6,
+          y: ys(hist[n][idx]) - 9,
+          "text-anchor": "end",
+          class: "val",
+        },
+        s,
+        hist[n][idx],
+      );
+      el("text", { x: L, y: B + 16 }, s, "10/17");
+      el("text", { x: R, y: B + 16, "text-anchor": "end" }, s, "12/16");
+      hist.forEach((h, i) => {
+        const r = el(
+          "rect",
+          {
+            x: xs(i) - (R - L) / hist.length / 2,
+            y: T,
+            width: (R - L) / hist.length,
+            height: B - T,
+            class: "hit",
+          },
+          s,
+        );
+        bindTip(
+          r,
+          `${h[0].replace("-", "/")} · ${idx === 1 ? "건강 점수 " : "오래된 문서 "}${h[idx]}`,
+        );
+      });
+    }
+    hline("h-health", 1, 62, 70, 2);
+    hline("h-stale", 2, 70, 95, 5);
+
+    // 표
+    const tb = document.querySelector("#t-month tbody");
+    months.forEach((m, i) => {
+      const tr = document.createElement("tr");
+      [m, cum[i], wikiAdd[i], wikiMod[i], brief[i], refl[i]].forEach((v) => {
+        const td = document.createElement("td");
+        td.textContent = v;
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+  })();
+</script>
