@@ -86,3 +86,5 @@ tags: [index, wiki, concepts]
 - [[auto-mode-interruption-handling|오토모드 끊김 대응]] — 끊김 4유형과 처방(분할 쓰기, 진행 기록, 훅, 래퍼 루프)
 
 - [[ai-wellbeing-mediated-pathways]]
+- [[employee-voice-listening|목소리·청취]] — 말한 것이 수신되는가: 요약의 빈도 필터, 경계된 공개, 스킵레벨의 맥락
+- [[decision-fatigue|결정 피로]] — 개인의 의지가 아니라 결정 구조의 문제: 시간·순서·결정 차선 설계
