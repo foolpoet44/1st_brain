@@ -40,8 +40,9 @@ SKIP_NAMES = {"_index.md"}
 
 MAX_CHUNK = 1500   # 조각 하나의 최대 글자 수. 넘으면 문단 경계에서 나눈다
 
-# 채점에서 기본값으로 쓰는 설정. eval --tune 이 더 나은 조합을 찾으면 config.json 에 저장된다.
-DEFAULT_CONFIG = {"alpha": 0.5, "title_boost": 1.0, "include_timeline": True}
+# 기본 설정 = 2026-12-19 초안 시험지 튜닝 결과(recall@5 0.877). eval --tune 은 더 나은 조합을
+# _ops/rag/config.json 에 저장한다. 저장소가 *.json 을 무시하므로 그 파일은 이 컴퓨터에만 남는다.
+DEFAULT_CONFIG = {"alpha": 0.7, "title_boost": 0.0, "include_timeline": False}
 
 
 # ───────────────────────── 1. 문서를 조각으로 자르기 ─────────────────────────
