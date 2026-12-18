@@ -1,3 +1,9 @@
+---
+# 2026-12-19 CSP 결정: 이 경로의 파일을 다룰 때만 읽힌다 (항상 읽히는 지침 줄이기). 프로토콜 스킬이 이 파일을 직접 가리킨다.
+paths:
+  - "outputs/daily-reflect/**"
+---
+
 # Evening Reflect 작성 지침 — 비개발자가 읽을 수 있는 말로
 
 > 2026-10-12 CSP 결정. `outputs/daily-reflect/REFLECT_YYYY-MM-DD.md`(저녁 성찰)를 쓰는 모든 에이전트는 이 지침을 따른다.
