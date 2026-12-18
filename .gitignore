@@ -50,6 +50,8 @@ scripts/output/
 !_ops/gdrive-state.json
 # GitHub Pages 발행 대시보드 데이터 (루트 index.html 이 fetch)
 !/data.json
+# 대시보드 질문 탭의 공개 검색 자료 (rag.py export, 2026-12-19)
+!/atlas-search.json
 
 # AI Models and Blobs
 ragapp/ollama/models/blobs/

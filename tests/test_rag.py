@@ -71,5 +71,21 @@ class SplitTest(unittest.TestCase):
         self.assertTrue(all(len(p) <= rag.MAX_CHUNK for p in parts))
 
 
+class ExportTest(unittest.TestCase):
+    def test_public_export_safe_and_stable(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            a, b = Path(d) / "a.json", Path(d) / "b.json"
+            rag.export_public([a])
+            rag.export_public([b])
+            # 위키가 그대로면 파일도 그대로여야 한다 (빈 변경이 저장 기록에 쌓이지 않게)
+            self.assertEqual(a.read_bytes(), b.read_bytes())
+            data = json.loads(a.read_text(encoding="utf-8"))
+            paths = [doc[0] for doc in data["docs"]]
+            self.assertFalse([p for p in paths if p.startswith(rag.BLOCKED_PREFIXES)])
+            self.assertTrue(all(len(c[3]) <= rag.PUBLIC_SNIPPET for c in data["chunks"]))
+
+
 if __name__ == "__main__":
     unittest.main()

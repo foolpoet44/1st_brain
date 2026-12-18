@@ -511,6 +511,12 @@ def main():
     src = WEB / "atlas.html"
     if src.exists():
         shutil.copyfile(src, ROOT / "atlas.html")
+    # 질문 탭의 공개 검색 자료 (2026-12-19). 실패해도 관제탑 갱신은 성공으로 둔다 — 질문 탭만 옛 자료를 쓴다
+    try:
+        import rag
+        rag.export_public([ROOT / "atlas-search.json", WEB / "atlas-search.json"])
+    except Exception as e:
+        print(f"⚠️ 질문 탭 검색 자료 갱신 실패: {e}")
     s = public["signals"]
     print(f"✅ atlas: 위키 {public['summary']['wiki_total']}편 · 소화 {s['digest']} · 건강 {s['health']}"
           + (f" · 수집 {local['signals']['collect']} · 결재 {local['signals']['approval']}" if local else " · (로컬 정보 없음)"))

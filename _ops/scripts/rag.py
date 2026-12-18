@@ -12,6 +12,7 @@
   python3 _ops/scripts/rag.py index
   python3 _ops/scripts/rag.py query "결정 피로를 줄이는 설계" [--k 5] [--confirmed-only]
   python3 _ops/scripts/rag.py eval [--golden _ops/rag/golden-draft.jsonl] [--tune]
+  python3 _ops/scripts/rag.py export        # 대시보드 공개 화면용 키워드 검색 자료(atlas-search.json)
 
 의미 벡터는 로컬 Ollama 의 bge-m3 모델로 만든다(외부 전송 없음). 모델이 없으면 키워드 검색만으로 동작한다.
 """
@@ -24,7 +25,10 @@ import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
-import numpy as np
+try:
+    import numpy as np
+except ImportError:  # export 는 numpy 없이 돈다 — GitHub 자동 작업(지식 관제탑 갱신)에는 numpy 가 없다
+    np = None
 
 ROOT = Path(__file__).resolve().parents[2]
 RAG_DIR = ROOT / "_ops" / "rag"
@@ -341,6 +345,15 @@ def load_config():
 
 def cmd_query(args):
     s = Searcher()
+    if args.json:
+        # 대시보드 서버(/api/ask)가 읽는 형식. 본문은 앞부분만 보낸다
+        hits = s.search(args.question, load_config(), args.k, args.confirmed_only)
+        mode = "hybrid" if s.vecs is not None else "keyword"
+        print(json.dumps({"mode": mode, "results": [
+            {"doc": doc, "score": round(sc, 3), "title": c["title"], "heading": c["heading"],
+             "epistemic": c["epistemic"], "section": c["section"], "text": c["text"][:400]}
+            for doc, sc, c in hits]}, ensure_ascii=False))
+        return
     for rank, (doc, sc, c) in enumerate(s.search(args.question, load_config(), args.k, args.confirmed_only), 1):
         print(f"{rank}. [[{doc}]]  ({sc:.2f}, {c['epistemic']}, {c['section']})")
         print(f"   {c['title']} › {c['heading']}")
@@ -375,6 +388,32 @@ def cmd_eval(args):
         f.write(json.dumps({"at": datetime.now().isoformat(timespec="minutes"), **hist}, ensure_ascii=False) + "\n")
 
 
+# 공개 화면용 자료: 조각 본문 앞부분만 담는다. 전문을 담으면 수 MB 가 되어 휴대폰에서 느리다.
+PUBLIC_SNIPPET = 400
+
+
+def export_public(paths):
+    """대시보드 질문 탭이 공개 화면(GitHub Pages)에서 쓰는 키워드 검색 자료를 쓴다.
+
+    공개 화면에는 의미 검색 모델이 없으므로 브라우저가 이 자료로 키워드 검색을 한다.
+    Timeline 조각은 뺀다(채점에서 빼는 편이 나았다). 날짜 같은 매번 바뀌는 값을 넣지 않아,
+    위키가 바뀌지 않은 날에는 파일도 바뀌지 않는다 — 저장 기록에 빈 변경이 쌓이지 않게.
+    """
+    chunks = [c for c in collect_chunks() if c["section"] != "timeline"]
+    docs = sorted({c["doc"] for c in chunks})
+    titles = {c["doc"]: c["title"] for c in chunks}
+    pos = {d: i for i, d in enumerate(docs)}
+    data = {"v": 1, "snippet": PUBLIC_SNIPPET,
+            "docs": [[d, titles[d]] for d in docs],
+            "chunks": [[pos[c["doc"]], c["heading"], c["epistemic"], c["text"][:PUBLIC_SNIPPET]] for c in chunks]}
+    body = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    for path in paths:
+        tmp = Path(str(path) + ".tmp")
+        tmp.write_text(body, encoding="utf-8")
+        tmp.replace(path)   # 반쪽 파일을 화면이 읽지 않게 한 번에 교체
+    return len(docs), len(chunks)
+
+
 def main():
     ap = argparse.ArgumentParser(description="csp-brain 검색층")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -383,11 +422,17 @@ def main():
     q.add_argument("question")
     q.add_argument("--k", type=int, default=5)
     q.add_argument("--confirmed-only", action="store_true")
+    q.add_argument("--json", action="store_true")
+    sub.add_parser("export")
     e = sub.add_parser("eval")
     e.add_argument("--golden", default=str(RAG_DIR / "golden-draft.jsonl"))
     e.add_argument("--tune", action="store_true")
     e.add_argument("--show-misses", type=int, default=15)
     args = ap.parse_args()
+    if args.cmd == "export":
+        n_docs, n_chunks = export_public([ROOT / "atlas-search.json", ROOT / "_ops" / "web" / "atlas-search.json"])
+        print(f"✅ 공개 검색 자료: 문서 {n_docs}편 · 조각 {n_chunks}개")
+        return
     {"index": lambda a: build_index(), "query": cmd_query, "eval": cmd_eval}[args.cmd](args)
 
 
