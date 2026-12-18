@@ -4,161 +4,161 @@
 # 확인 방법: CSP 가 고칠 줄이나 "모두 확인"을 말하면 에이전트가 상태를 confirmed 로 바꾼다.
 # 왜 문서 머리말이 아니라 여기인가: 기존 문서를 한꺼번에 고치면 저장 기록상 "고친 문서"가 되어 관제탑의 문서 나이 지표가 왜곡된다.
 # 새로 만드는 문서는 머리말 summary: 에 직접 쓴다. 머리말 요약이 있으면 이 장부보다 우선한다.
-wiki/briefings/HR_TECH_PSYCH_2026-07-31.md	인간-AI 협업의 신뢰와 인지 편향 논문 4편을 묶어 Trust Ladder와 Human Gate 4종을 제안한 브리핑	draft	2026-12-19
-wiki/concepts/8-cluster-model.md	분석·창의·영향력 등 8대 심리 역량 클러스터 정의와 면접 질문·인재 배치에 쓰는 에이전틱 활용안	draft	2026-12-19
-wiki/concepts/af-skill-taxonomy.md	자율공장 기술전문가 스킬 체계를 PA·AA·DT 3도메인 164개 기준선으로 정리하고 판본 혼재와 ESCO 대응을 짚음	draft	2026-12-19
-wiki/concepts/agent-friendly-redesign.md	시스템을 UI 대신 상태 명세·직접 상태 변경 통로·코드 검증 중심으로 재설계하는 원칙과 저장소 내 집행 사례	draft	2026-12-19
-wiki/concepts/agentic-engineering.md	에이전틱 엔지니어링을 절차 주입에서 의미 교육으로의 이동, 즉 직무 설계와 같은 교육 설계 과제로 보는 개념	draft	2026-12-19
-wiki/concepts/agentic-recruitment-proxy.md	AI 탤런트 에이전트가 채용의 신뢰 주체를 사람 직관에서 검증된 데이터 리포트로 옮기는 판단의 외주화 개념	draft	2026-12-19
-wiki/concepts/agentic-roi.md	AI 에이전트 도입 가치를 편리함이 아닌 업무 완결 시간 단축과 인지적 오류율 감소로 측정하는 ROI 프레임	draft	2026-12-19
-wiki/concepts/ai-adoption-psychological-contract.md	AI 도입을 심리적 계약의 재협상으로 보고 안전감·알고리즘 불안·직무 crafting·결정 피로 연구를 정리	draft	2026-12-19
-wiki/concepts/ai-era-individual-survival.md	AI 시대 개인의 문제를 여섯 층위로 나누고 관점 중심 가치·위임과 수련 구분 등 일곱 생존 전략을 제시	draft	2026-12-19
-wiki/concepts/ai-evaluation-system.md	AI 산출물의 품질·안전성을 검증하는 Eval 체계를 품질 나침반·벤더 독립·기업 고유 지적 자산으로 설명	draft	2026-12-19
-wiki/concepts/ai-recruitment-behavioral-economics.md	Pymetrics·Arctic Shores·HireVue 등 행동경제학·게임화로 후보자 협업 능력을 측정하는 채용 솔루션 요약	draft	2026-12-19
-wiki/concepts/ai-wellbeing-mediated-pathways.md	AI 도입은 웰빙에 직접 효과가 없고 작업 최적화·안전성을 거쳐서만 간접적으로 웰빙을 높인다는 연구 정리	draft	2026-12-19
-wiki/concepts/aihr-design-framework-tom-sdm.md	AIHR 설계를 내부 운영 구조인 TOM과 3계층 서비스 전달 구조인 SDM 두 축으로 재정의하는 프레임워크	draft	2026-12-19
-wiki/concepts/antigravity-2-0.md	Antigravity 2.0을 코드 작성 도구에서 여러 에이전트를 지휘·검수하는 에이전트 관제 허브로의 진화로 설명	draft	2026-12-19
-wiki/concepts/auto-mode-interruption-handling.md	오토모드 끊김을 네 유형으로 진단하고 상태를 파일에 두어 중단돼도 이어지게 하는 Claude Code 운영 처방	draft	2026-12-19
-wiki/concepts/automated-ontology-generation.md	비정형 텍스트를 다중 에이전트 LLM으로 온톨로지·지식 그래프로 자동 변환하는 방법과 HR 적용 시나리오	draft	2026-12-19
-wiki/concepts/autonomous-factory.md	자율공장을 공정 지식을 명시화해 검증 가능한 행동으로 바꾸고 결과로 교정하는 시스템으로 정의, AF 1기 현황 포함	draft	2026-12-19
-wiki/concepts/ax-internalization.md	AI를 동료로 받아들이는 AX 내재화를 도구·에이전트·내재화 3단계와 인프라·역량·거버넌스 3대 기둥으로 정리	draft	2026-12-19
-wiki/concepts/bp-signal-intelligence.md	EX Intelligence의 BP 신호를 접수에서 종결까지 흐르게 하는 상태 기계 설계, 상태가 곧 작업 큐이자 라우터	draft	2026-12-19
-wiki/concepts/caching-based-compliance-design.md	사내 로컬 모델로 프롬프트 캐싱 기반 법령 컴플라이언스 점검과 사람 승인 케이스 카드 수집을 설계한 안	draft	2026-12-19
-wiki/concepts/claude-code-workflow.md	탐색·설계·구현·확정 4단계 Claude Code 워크플로우의 요점을 되돌릴 수 있는 지점을 미리 만드는 데서 찾음	draft	2026-12-19
-wiki/concepts/codegraph-efficiency.md	지식을 그래프로 미리 인덱싱해 에이전트 탐색 토큰을 줄이는 인덱스 우선 전략과 csp-brain 적용 원칙	draft	2026-12-19
-wiki/concepts/competency-question.md	온톨로지가 도메인 지식에 답할 수 있는지 검증하는 핵심 질문 CQ를 Vibe Check의 표준형으로 설명	draft	2026-12-19
-wiki/concepts/constructed-fit.md	적합성을 고정된 일치가 아니라 직원이 매일 상호작용으로 구성해 가는 동적 과정으로 본 JOOP 논문 정리	draft	2026-12-19
-wiki/concepts/context-corpus.md	에이전트 사고의 토대인 원천 데이터 총체를 L0 RAW 층으로 두고 고충실도·선별 적재·주기적 환원 원칙을 제시	draft	2026-12-19
-wiki/concepts/contextual-ingestion.md	대화·회의록 같은 맥락을 자동으로 마크다운 적재하되 열람 권한 기반 격리를 전제해야 한다는 짧은 노트	draft	2026-12-19
-wiki/concepts/csp-brain-system.md	Git 기반으로 대화 간 맥락을 잇는 인간-AI 공유 메모리 시스템과 Compiled Truth·Timeline·Dream Cycle 구성	draft	2026-12-19
-wiki/concepts/data-sensing.md	HR 데이터를 선언적 L1·행동 L2·맥락 L3로 계층화해 수집하는 구조와 EX Intelligence 적용 사례	draft	2026-12-19
-wiki/concepts/decision-fatigue.md	결정 피로를 개인 의지가 아닌 결정 구조의 문제로 보고 HR이 설계할 시간·순서·결정 차선과 Human Gate를 정리	draft	2026-12-19
-wiki/concepts/digital-unconscious.md	명시적 명령 없이 배경에서 자율 작동하며 사용자 목적을 수행하는 AI 프로세스를 무의식에 빗댄 개념	draft	2026-12-19
-wiki/concepts/durable-execution.md	실행 상태를 영구 기록해 중단 후 마지막 성공 지점부터 재개하는 내구적 실행 패턴과 에이전트 시대의 의미	draft	2026-12-19
-wiki/concepts/economic-freedom.md	CSP의 경제적 자유를 독립적 의사결정권으로 정의하고 부동산·채권ETF·주식 3계층 자산 구조와 리스크 관리를 정리	draft	2026-12-19
-wiki/concepts/employee-voice-listening.md	구성원 목소리의 문제를 말하기보다 수신 여부로 보고, 청취 설계의 세 질문을 연구 세 편으로 정리	draft	2026-12-19
-wiki/concepts/eval.md	AI 결과물을 비즈니스 기준으로 검증하는 Eval을 모델 독립 보증서이자 기업 핵심 IP로 정의	draft	2026-12-19
-wiki/concepts/ex-insight-mining-pipeline.md	신호 인텔리전스의 Triage 모듈로 쓰이는 텍스트 인사이트 엔진, 귀납 클러스터링과 이론 평정을 교차	draft	2026-12-19
-wiki/concepts/ex-intelligence.md	월 1회 Pulse Check로 구성원 신호를 조직 성과로 전환하는 AX 기반 상시 진단 체계	draft	2026-12-19
-wiki/concepts/execution-surface.md	AI가 사용자가 머무는 인터페이스에 실행 권한을 얻은 상태, 비가시적 기능은 멈춤도 보이지 않는다	draft	2026-12-19
-wiki/concepts/failed-pattern-trading.md	기술적 패턴이 실패할 때 생기는 반대 방향의 강한 움직임을 활용하는 투자 전략과 심리적 유추	draft	2026-12-19
-wiki/concepts/fde-talent-model.md	AX를 현장 건축으로 보고 고객 현장에 상주하는 FDE 인재상과 PRI 부트캠프 설계를 정리	draft	2026-12-19
-wiki/concepts/gbrain-personal-ai-os.md	정보 보관함이 아니라 상태가 변하는 뇌로서의 개인 AI OS 원칙과 csp-brain 적용점	draft	2026-12-19
-wiki/concepts/gemini-spark.md	Gemini에서 24시간 백그라운드로 도는 개인 AI 에이전트, 질문에서 작업으로의 이동을 상징	draft	2026-12-19
-wiki/concepts/gma-predictive-validity.md	GMA의 직무성과 예측력이 .51에서 약 .20으로 낮아졌다는 메타분석과 선발 설계 함의	draft	2026-12-19
-wiki/concepts/graph-rag.md	지식 그래프와 LLM 추론을 결합한 GraphRAG의 메커니즘과 csp-brain에서의 활용 의미	draft	2026-12-19
-wiki/concepts/hermes-pi-philosophy.md	하네스의 가치를 모델 지능보다 인지부하 감소와 개인화에 두는 Hermes Pi 철학	draft	2026-12-19
-wiki/concepts/hr-conceptual-atoms.md	P-O Fit·SDT·몰입 성과 세 원자를 담은 인용 상위 허브이나 본문이 얇아 보강이 필요한 문서	draft	2026-12-19
-wiki/concepts/hr-vertical-workflow.md	HR을 도메인별 워크플로우와 공통 에이전트 엔진으로 구성하고 진단 뒤 인계 구간을 웨지로 보는 구상	draft	2026-12-19
-wiki/concepts/k-smart-model.md	독일·미국·일본 벤치마크로 한국형 스마트 제조 기술전문가 육성 아키텍처와 4대 처방을 제안	draft	2026-12-19
-wiki/concepts/knowledge-capitalization.md	기록을 AI가 처리할 원자 단위로 나눠 추론 재료로 만드는 지식 자산화의 정의와 원칙	draft	2026-12-19
-wiki/concepts/knowledge-graph-as-map.md	지식그래프를 검색 기술이 아닌 에이전트가 따라갈 관계의 길로 보고 경쟁력이 그래프에 남는다고 주장	draft	2026-12-19
-wiki/concepts/knowledge-synthesis-steps.md	MEMO 모델이 지식을 개념 구조로 내재화하기 위한 QA 문제집 생성 5단계	draft	2026-12-19
-wiki/concepts/leader-member-exchange.md	리더·구성원 관계 질에 초점을 둔 LMX 이론과 공정한 In-Group 확장의 HR 시스템 설계 함의	draft	2026-12-19
-wiki/concepts/linkedin-agent-automation-20260525.md	사내 에이전트 가재맨의 어드민 자동화 사례에서 뽑은 5대 성공 원칙과 HR 시사점	draft	2026-12-19
-wiki/concepts/maximal-knowledge-exactness.md	범주론의 n-Exact 구조를 빌려 지식 연결은 유사도가 아닌 논리적 완전성을 추구해야 한다는 주장	draft	2026-12-19
-wiki/concepts/memo-architecture.md	지식을 소형 모델 가중치에 암기시켜 메인 LLM 옆에 두는 MEMO 방식과 RAG 대비 장점	draft	2026-12-19
-wiki/concepts/meta-harnessing.md	에이전트 작업 환경 자체를 AI가 설계·구축하는 메타-하네스 개념과 csp-brain 구현 방향	draft	2026-12-19
-wiki/concepts/opq-framework.md	OPQ32 점수로 역량·리더 프로파일을 만들고 성격검사를 판정이 아닌 가설 생산 도구로 바꾸는 설계	draft	2026-12-19
-wiki/concepts/poststroke-depression-network.md	뇌졸중 후 우울 회복이 병변 크기보다 신경망 단절성 회복과 동행한다는 연구와 조직 유추	draft	2026-12-19
-wiki/concepts/pulse-check.md	EX Intelligence의 1계층인 월 1회 3분 상시 진단 설문, SDT·LMX·POS 기반 5개 영역 측정	draft	2026-12-19
-wiki/concepts/self-determination-theory.md	세 기본 욕구 충족이 동기를 매개한다는 SDT와 동기의 양보다 종류가 중요하다는 메타분석	draft	2026-12-19
-wiki/concepts/sf-domain-mapping.md	44개 직무역량 소분류를 스마트팩토리 4대 도메인으로 번역해 인재 분포와 공백을 드러낸 매핑	draft	2026-12-19
-wiki/concepts/skillopt.md	에이전트 능력을 지침 문서 품질에 두고 실행 궤적으로 반복 수정하는 개념, 계획은 미집행 상태	draft	2026-12-19
-wiki/concepts/social-ide.md	에이전트 시대 IDE를 CLI가 아닌 대화가 기록되는 채팅 기반 소셜 공간으로 재정의	draft	2026-12-19
-wiki/concepts/talent-development-vertical-workflow.md	경험을 역량으로, 역량을 기회로 잇는 육성 운영체계를 여섯 모듈과 스킬 근거 데이터로 설계한 제안	draft	2026-12-19
-wiki/concepts/token-maxing.md	불가능을 예단하지 않고 AI 탐색을 토큰 한계까지 밀어붙이는 끈기 있는 실행 방법론	draft	2026-12-19
-wiki/concepts/vibe-coding.md	바이브 코딩을 심리학·HR 경험을 코드로 바꾸는 작업으로 정의하고 일반 특징과 SDT 연결을 정리	draft	2026-12-19
-wiki/concepts/weak-signal-theory.md	앤소프 약한 신호를 4단계로 정리하고 조직 EX 붕괴 징후를 L1~L2에서 포착해 선제 개입하자는 개념	draft	2026-12-19
-wiki/concepts/work-network-data-governance.md	Work Network 업무 데이터에서 원문·추출·확정값을 분리하고 AI 추론값은 사람 확인 뒤에만 확정하는 원칙	draft	2026-12-19
-wiki/decisions/2026-05-10-system-evolution.md	csp-brain을 운영 주체로 바꾼 결정 중 페르소나는 폐기되고 변경 가시성·7계층 원칙만 살아남았음을 정리	draft	2026-12-19
-wiki/frameworks/7-layer-architecture.md	csp-brain 지식을 COMPASS부터 COMPOST까지 7계층으로 나누고 각 층을 폴더와 대응시킨 위계 구조	draft	2026-12-19
-wiki/frameworks/compiled-truth-timeline.md	덮어쓰는 현재 요약과 append-only 증거 기록을 함께 두는 문서 이중 구조 프레임워크	draft	2026-12-19
-wiki/frameworks/hr-ax-case-analysis-2026.md	본부별 HR AX 사례 20건을 업무·판단·조직의 세 연결로 재분류해 기술보다 연결 설계가 핵심이라 본 틀	draft	2026-12-19
-wiki/frameworks/kurt-lewin-action-research.md	변화 저항을 개인이 아닌 장의 문제로 보는 레빈 장 이론·변화 3단계와 액션리서치 순환을 정리한 개론	draft	2026-12-19
-wiki/frameworks/layer-1-compass.md	csp-brain 최상위 방향층으로 CSP와 에이전트의 정체성, 핵심 가치, 운영 지침 문서를 정의	draft	2026-12-19
-wiki/frameworks/protocols.md	INGEST부터 HARNESS까지 csp-brain 프로토콜 목록과 LINT 점검 기준을 표로 정리한 초기 문서	draft	2026-12-19
-wiki/frameworks/weak-signal-ansoff.md	앤소프 약한 신호를 5단계 위계로 보고 HR 이탈 예측과 투자 자산배분에 함께 적용하는 틀	draft	2026-12-19
-wiki/people/csp.md	17년차 HR 전문가이자 바이브 코더인 사용자 CSP의 역할·관심 영역·관련 프로젝트 프로필	draft	2026-12-19
-wiki/people/duckjung-kim.md	HR 도메인 전문가이자 바이브 코더, csp-brain 설계자로 역할만 적힌 짧은 인물 노트	draft	2026-12-19
-wiki/projects/escon.md	ESCO 기반 스킬 온톨로지 플랫폼 ESCON을 College·Level 5계층으로 비파괴 확장하는 설계와 데이터 공백	draft	2026-12-19
-wiki/projects/olaf-portal.md	AF 기술전문가 32명을 다루는 세 리포를 olaf_portal로 통합하며 시계열 인재 원장과 미결 결정을 정리	draft	2026-12-19
-wiki/projects/pri-hr-ax-operating-architecture.md	레지스트리·업무 원장·카드 규율·포털만 직접 만들고 나머지는 빌려 쓰는 PRI HR AX 6계층 운영 아키텍처 제안	draft	2026-12-19
-wiki/projects/pri-local-windows-server-hosting.md	PRI 사내 Windows 서버·Azure VM 호스팅 구조와 빌드 환경 사양, 실측 결과와 미결 인프라 결정을 정리	draft	2026-12-19
-wiki/protocols/validation-protocol.md	OKA 심리진단 분석 결과를 생성 과정과 격리된 검증 에이전트가 4개 규칙으로 판정하는 절차	draft	2026-12-19
-wiki/signals/2026-05-18-ai-boom-labor-distribution.md	AI 반도체 호황이 성과배분·핵심인재 갈등으로 번지는 신호를 AI 시대 심리계약 재협상으로 해석	draft	2026-12-19
-wiki/signals/2026-05-20-google-io-sign-of-agentic-shift.md	Google I/O 2026 발표를 AI가 챗봇에서 에이전틱 생태계로 전환한 신호로 읽고 인사이트를 정리	draft	2026-12-19
-wiki/signals/2026-05-30-automated-task-packaging.md	세션의 반복 패턴을 4가지 검증을 거쳐 스킬·서브에이전트로 자동 패키징하는 흐름을 다룬 신호	draft	2026-12-19
-wiki/signals/2026-05-30-claude-opus-4-8-detailed-harnessing.md	Opus 4.8이 다그치기 스캐폴딩 대신 effort·명시적 범위로 제어된다는 10가지 변화와 적용 전략	draft	2026-12-19
-wiki/signals/2026-05-30-claude-opus-4-8-launch-and-prompting-shift.md	Opus 4.8 발표로 프롬프팅이 다그치기에서 effort 파라미터·범위 지정 제어로 바뀐다는 7가지 변화 요약	draft	2026-12-19
-wiki/signals/2026-05-30-db-schema-knowledge-automation.md	DB 메타데이터를 마크다운으로 자동 추출해 Git으로 관리하는 td-export 사례를 지식 자산화 신호로 기록	draft	2026-12-19
-wiki/signals/2026-05-30-dynamic-workflow-harness.md	에이전트 팀이 구현·검증·수정 루프의 병렬 태스크 파이프라인으로 진화하는 흐름을 다룬 신호	draft	2026-12-19
-wiki/signals/2026-05-30-harness-is-not-just-a-leash.md	하네스를 제약이 아닌 실행 구조 전체로 보고 역할·스킬·오케스트레이터 세 요건과 검증 루프 병목을 정리	draft	2026-12-19
-wiki/signals/2026-05-30-hs-top-failure-long-strategy.md	헤드앤숄더 패턴이 실패해 저항선을 돌파할 때의 숏 스퀴즈 매수 전략과 진입·익절·손절 지점 정리	draft	2026-12-19
-wiki/signals/2026-05-30-josh-kim-ai-native-company-record.md	사내 맥락을 Hermes 에이전트에 적재해 업무 태스크를 역제안하게 한 AI 네이티브 회사 구축 사례 신호	draft	2026-12-19
-wiki/signals/2026-05-30-obelisk-sqlite-durable-execution.md	SQLite 단일 바이너리로 상태를 보존해 장애 지점부터 재개하는 Obelisk 내구 실행 엔진과 적용 아이디어	draft	2026-12-19
-wiki/signals/2026-06-03-logicrag-lazy-graph-reasoning.md	지식 그래프를 미리 만들지 않고 질문 시점에 논리 DAG를 설계하는 LogicRAG와 리졸버 고도화 시사점	draft	2026-12-19
-wiki/signals/2026-06-13-agentic-ta-mainstream-shift.md	자율 채용 에이전트 확산과 인간-AI 혼합팀 관리 역량 공백을 근거로 TA 리더 역할 재정의를 주장하는 신호	draft	2026-12-19
-wiki/signals/2026-06-13-hermes-agent-infrastructure-shift.md	AI 에이전트가 개별 작업 도구에서 운영 인프라로 이동한다는 신호와 큐레이션·절차 기억의 중요성	draft	2026-12-19
-wiki/signals/2026-06-15-agentic-ta-reset.md	에이전틱 TA 리셋과 슈퍼제너럴리스트 부상, Thinkslop 경고를 묶어 HR의 비판적 검증 루틴 필요성을 제기	draft	2026-12-19
-wiki/signals/2026-06-22-agentic-orchestration-shift.md	HR Tech가 기록의 시스템에서 행위의 시스템으로 옮겨가며 AI가 자율 과업 수행 프록시가 된다는 신호	draft	2026-12-19
-wiki/signals/2026-06-25-hr-performance-architect-pivot.md	SAP·UKG 인수와 David Green 선언을 근거로 HR이 성과 시스템 설계자로 전환한다는 신호	draft	2026-12-19
-wiki/signals/2026-06-27-autonomous-talent-agency-shift.md	연봉 협상까지 맡는 슈퍼에이전트 확산으로 채용 진정성이 시스템 무결성으로 측정된다는 신호	draft	2026-12-19
-wiki/signals/2026-07-06-dawn-of-hr-superagents.md	슈퍼에이전트 등장으로 HR 핵심 역량이 직무 분해·재조합과 에이전트 오케스트레이션으로 이동한다는 신호	draft	2026-12-19
-wiki/signals/2026-07-11-deepwiki-post.md	정리 안 된 레포를 DeepWiki로 자동 문서화한 사례로 AI가 코드를 다시 설명하는 이해의 자동화를 다룸	draft	2026-12-19
-wiki/signals/2026-07-22-autonomous-hiring-paradox.md	자율 채용은 속도를 올리지만 신뢰를 깎는 역설이며 인간 게이트가 공정성의 의식으로 기능한다는 정리	draft	2026-12-19
-wiki/signals/2026-07-23-wadi-human-centric-design.md	WADI 프레임워크로 인간 중심성이 도덕이 아닌 경제적 최적화 조건이며 권한 배분 차원이 비어 있다는 정리	draft	2026-12-19
-wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md	AI 자동화는 지루함보다 기쁨부터 가져가며 역량은 AI를 치웠을 때 드러난다는 인지적 오프로딩 정리	draft	2026-12-19
-wiki/signals/2026-07-26-self-evolving-agents-evolution-gate.md	자기진화 에이전트가 평가 기준을 바꿀 때 승인권을 묻고, 세 시점 인간 승인 Evolution Gate를 제안	draft	2026-12-19
-wiki/signals/2026-08-10-capital-flow-market-neutral.md	시장 중립 전략 확대를 자본의 정체성이 수익에서 생존으로 옮겨간 신호로 읽고 HR Tech와 겹쳐 해석	draft	2026-12-19
-wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md	AI 도입 평가를 정확도에서 준비도로 바꾸고 LLM 자기선호 편향과 과정 공정성을 다룬 채용 신호	draft	2026-12-19
-wiki/signals/2026-09-17-ai-era-human-capacity.md	AI 협업 몰입·결정 피로·신경다양성·AI 기각 권한을 묶어 인간 역량의 심리적 조건을 정리	draft	2026-12-19
-wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md	몰입 급락의 원인을 도구 부재가 아닌 일의 질 붕괴와 인지적 부하로 보고 팀 단위 측정 후보를 제시	draft	2026-12-19
-wiki/signals/2026-11-23-anthropic-working-with-ai.md	Anthropic 고객 인터뷰 보고서로 가장 가치 큰 AI 활용은 역할 확대 등 조직 재편을 수반한다는 정리	draft	2026-12-19
-wiki/signals/2026-11-24-global-skills-report-apac.md	Coursera·Udemy APAC 보고서로 AI 도입이 스킬 습득보다 빠르고 AI·인간 스킬이 함께 자란다는 정리	draft	2026-12-19
-wiki/signals/2026-12-18-december-knowledge-activity-review.md	12월 위키 정지 원인을 자동 작업 중단·승인 대기·경보 부재로 진단하고 편입 제안 검토를 우선 과제로 제시	draft	2026-12-19
-wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.md	결정 피로·LLM 채용 문화 편향·AI 채용 공정성·AI 채택 심리 격차를 다룬 I/O 심리학 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_2026-08-01.md	자율 채용 상용화·특화 에이전트·편향 감사 의무화·인간 판단 프리미엄을 다룬 HR Tech 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_2026-08-03.md	AI 채용 확산과 편향 감사 의무화 속에 HR 정체성이 감시자에서 정원사·번역자로 진화한다는 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_HR-TECH_2026-09-10.md	수퍼에이전트 전환점·채용자와 지원자의 신뢰 비대칭·알고리즘 단일문화를 다룬 HR Tech 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_HR-TECH_2026-09-13.md	에이전트 주류화·알고리즘 모노컬처·Eightfold 소송·신뢰 비대칭을 다루고 벤더 다양성 감사를 제안	draft	2026-12-19
-wiki/signals/BRIEFING_IO-PSYCH_2026-09-10.md	AI Brain Fry·TRUST-AI·AI 불안과 결정 피로·알고리즘 단일문화를 다룬 I/O 심리학 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_IO-PSYCH_2026-09-11.md	AI를 심리적 자원으로, 인지적 구두쇠를 진화적 적응으로 보고 인간 중심성을 조직 설계 함수로 다룬 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_IO-PSYCH_2026-09-13.md	쓰레기 작업은 AI에, 의미 있는 작업은 인간에게 남기는 기준과 심리적 계약 재협상을 다룬 브리핑	draft	2026-12-19
-wiki/signals/BRIEFING_MONEY-FLOW_2026-09-10.md	연준 분할 투표·원화 강세와 자본 유출·헤지펀드 중립화·60/40 한계를 신뢰의 벡터로 읽은 머니플로우 브리핑	draft	2026-12-19
-wiki/signals/HR_TECH_BRIEFING_2026-07-29.md	에이전틱 AI 운영 정점과 스킬 채용 역설을 다루고 신뢰 사다리와 감시자에서 정원사로의 전환을 제시	draft	2026-12-19
-wiki/signals/HR_Tech_Briefing_2026-07-23.md	자율 에이전트 주류화·People Analytics 성숙 격차·스킬 기반 채용을 다룬 자율성의 역설 브리핑	draft	2026-12-19
-wiki/signals/HR_Tech_Briefing_2026-07-24.md	자율 채용의 효율과 후보자 불신 사이 역설을 다루고 반박 인터뷰 등 인간 게이트 세 가지를 제안한 브리핑	draft	2026-12-19
-wiki/signals/HR_Tech_Briefing_2026-07-26.md	멀티에이전트 오케스트레이션·자기진화 에이전트·설명 가능 AI 심사·스킬 채용을 다룬 HR Tech 브리핑	draft	2026-12-19
-wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-23.md	AI와 웰빙의 세대·성별 차이, 인간 중심 설계, Challenge Theory, 넛지, 스트레스를 다룬 I/O 심리학 브리핑	draft	2026-12-19
-wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-24.md	성과 압력의 양가 효과·LLM 성격 추론 한계·일의 기쁨 자동화·스킬 디케이를 다룬 I/O 심리학 브리핑	draft	2026-12-19
-wiki/signals/REFLECT_2026-08-01_SUMMARY.md	HR Tech 브리핑 요약본으로, AI는 가설·인간은 검증자라는 신뢰 사다리와 Human Gate 설계를 제시	draft	2026-12-19
-wiki/signals/hr-tech/2026-07-30-agentic-adoption.md	채용 AI 에이전트 도입은 보편화됐으나 후보자 신뢰는 낮은 신뢰 비대칭을 짚고 Human Gate 실행안을 정리	draft	2026-12-19
-wiki/signals/talent-market-disruption.md	AI 에이전트가 구직자와 기업 사이 판단 필터가 되며 잡보드 채용 시장이 흔들린다는 약한 신호	draft	2026-12-19
-wiki/signals/transportation-ai-pivot.md	AI 데이터센터 수요와 연동된 물류 섹터 강세를 반도체 대안 투자 신호로 본 관찰 메모	draft	2026-12-19
-wiki/skills/context-restore.md	새 대화 시작 시 CLAUDE.md·주간 파일·프로젝트 README·Git log 순으로 이전 상태를 복원하는 절차	draft	2026-12-19
-wiki/skills/dream-cycle.md	금요일마다 inbox 정리, Compiled Truth 갱신, 주간 파일 생성으로 기억을 정리하는 루틴 절차	draft	2026-12-19
-wiki/skills/memory-save.md	대화 종료 후 핵심 결정을 추출해 프로젝트 Timeline·개념 문서·inbox에 기록하는 절차	draft	2026-12-19
-wiki/synapse/HR_TECH_PSYCHOLOGY_2026-07-29.md	HR Tech 심리학 연구를 채용 Human Gate 등 기존 위키 개념에 잇고 HR의 감시자→정원사 전환을 제안	draft	2026-12-19
-wiki/synapses/IO_PSYCHOLOGY_SYNAPSE_2026-07-30.md	의사결정 피로·문화 편향 등 I/O 심리학 논문 4편을 위키 개념에 잇는 시냅스 노드 제안	draft	2026-12-19
-wiki/tools/af-radar.md	Autonomous Factory 전문가 대상 격주 도메인 뉴스 메일링으로, 수집·Claude 채점 후 사람이 세 지점에서 승인	draft	2026-12-19
-wiki/tools/claude-code-skills.md	Claude Code 스킬은 지시·워크플로우를 이식 가능한 폴더로 패키징하며 csp-brain 프로토콜도 스킬이라는 관점	draft	2026-12-19
-wiki/tools/claude-code.md	Claude 기반 CLI 코딩 에이전트로, csp-brain에서 INGEST 등 프로토콜을 실행하는 운영 도구	draft	2026-12-19
-wiki/tools/deepwiki.md	GitHub 저장소를 분석해 위키형 구조 문서와 코드 기반 Q&A를 자동 생성하는 AI 문서화 도구 소개	draft	2026-12-19
-wiki/tools/ms-lists-power-automate-ai-workflow.md	개발 환경 없이 MS Lists·Power Automate·AI Builder로 접수→AI 초안→승인 흐름을 만드는 매뉴얼 정리	draft	2026-12-19
-wiki/tools/notion.md	CSP 이중 뇌 모델에서 완성 산출물과 관계형 DB를 보관하는 Archive Brain 역할의 Notion	draft	2026-12-19
-wiki/tools/obsidian.md	CSP 이중 뇌 모델에서 Claude Code가 직접 읽고 쓰는 Working Brain 역할의 Obsidian Vault	draft	2026-12-19
-wiki/tools/rlm-forge.md	모델이 스스로를 재귀 호출해 긴 컨텍스트를 조각내 처리하는 RLM 패러다임의 실험 저장소	draft	2026-12-19
-projects/ax-internalization/README.md	AI 활용 내재화 프로젝트로, 3단계 내재화 모델과 생산기술원 현장 인력 대상 AX 역량강화 계획을 담음	draft	2026-12-19
-projects/escon/README.md	ESCO 기반 스킬 온톨로지 HR 플랫폼으로, 기존 구조를 건드리지 않고 칼리지·레벨 계층을 얹는 설계	draft	2026-12-19
-projects/ex-intelligence/README.md	구성원 경험 데이터를 3단계 센싱으로 모아 조직 지능으로 전환하는 플랫폼과 경영 보고 로드맵	draft	2026-12-19
-projects/investment/README.md	증권사 리포트 기반 글로벌 투자 가설·약한 신호·목표 포트폴리오와 리포트 자동 파싱 계획	draft	2026-12-19
-projects/lds-360/README.md	360도 다면 진단과 AI 코칭으로 리더 맞춤 개발 계획을 세우는 리더십 개발 플랫폼	draft	2026-12-19
-projects/llm-knowledge-base/README.md	대화 데이터를 샤드와 원자 개념으로 나눠 추적 가능하게 자산화하는 LLM 지식 베이스 프로젝트	draft	2026-12-19
-projects/oka/README.md	OPQ32 등 심리 진단 데이터를 구조화해 채용·배치·육성 자동화에 쓰는 프로젝트	draft	2026-12-19
-projects/physical-ai-talent/README.md	스킬 온톨로지로 Physical AI 사내 인재를 내부 리스킬링해 Tech Leader로 키우는 선발·육성·배치 체계	draft	2026-12-19
-projects/pulse-check/README.md	Supabase 기반 동의형 조직 건강도 실시간 진단 도구로, 내용이 거의 없는 짧은 문서	draft	2026-12-19
-projects/AI-Native-Company-Roadmap.md	맥락 적재·자가 개선 루프·지식 자산화·보안 거버넌스 4층으로 AI 네이티브 회사를 만드는 로드맵	draft	2026-12-19
-projects/HR-OS-Product-Definition.md	HR 실무자의 업무 흐름 중심으로 설계 기준선 10가지를 확정한 HR OS 제품 정의 v0.2	draft	2026-12-19
-decisions/2026-04-28-karpathy-skills-adoption.md	Karpathy 관찰에서 온 코딩 지침 4개를 기존 작업 원칙 뒤에 붙여 8대 원칙으로 통합한 결정	draft	2026-12-19
-decisions/2026-08-28-hr-os-design-gate.md	HR OS v0.2 디자인 게이트에서 실무자 중심·ROI 보류 등 10가지 기준선과 결정 사유를 기록	draft	2026-12-19
+wiki/briefings/HR_TECH_PSYCH_2026-07-31.md	인간-AI 협업의 신뢰와 인지 편향 논문 4편을 묶어 Trust Ladder와 Human Gate 4종을 제안한 브리핑	confirmed	2026-12-19
+wiki/concepts/8-cluster-model.md	분석·창의·영향력 등 8대 심리 역량 클러스터 정의와 면접 질문·인재 배치에 쓰는 에이전틱 활용안	confirmed	2026-12-19
+wiki/concepts/af-skill-taxonomy.md	자율공장 기술전문가 스킬 체계를 PA·AA·DT 3도메인 164개 기준선으로 정리하고 판본 혼재와 ESCO 대응을 짚음	confirmed	2026-12-19
+wiki/concepts/agent-friendly-redesign.md	시스템을 UI 대신 상태 명세·직접 상태 변경 통로·코드 검증 중심으로 재설계하는 원칙과 저장소 내 집행 사례	confirmed	2026-12-19
+wiki/concepts/agentic-engineering.md	에이전틱 엔지니어링을 절차 주입에서 의미 교육으로의 이동, 즉 직무 설계와 같은 교육 설계 과제로 보는 개념	confirmed	2026-12-19
+wiki/concepts/agentic-recruitment-proxy.md	AI 탤런트 에이전트가 채용의 신뢰 주체를 사람 직관에서 검증된 데이터 리포트로 옮기는 판단의 외주화 개념	confirmed	2026-12-19
+wiki/concepts/agentic-roi.md	AI 에이전트 도입 가치를 편리함이 아닌 업무 완결 시간 단축과 인지적 오류율 감소로 측정하는 ROI 프레임	confirmed	2026-12-19
+wiki/concepts/ai-adoption-psychological-contract.md	AI 도입을 심리적 계약의 재협상으로 보고 안전감·알고리즘 불안·직무 crafting·결정 피로 연구를 정리	confirmed	2026-12-19
+wiki/concepts/ai-era-individual-survival.md	AI 시대 개인의 문제를 여섯 층위로 나누고 관점 중심 가치·위임과 수련 구분 등 일곱 생존 전략을 제시	confirmed	2026-12-19
+wiki/concepts/ai-evaluation-system.md	AI 산출물의 품질·안전성을 검증하는 Eval 체계를 품질 나침반·벤더 독립·기업 고유 지적 자산으로 설명	confirmed	2026-12-19
+wiki/concepts/ai-recruitment-behavioral-economics.md	Pymetrics·Arctic Shores·HireVue 등 행동경제학·게임화로 후보자 협업 능력을 측정하는 채용 솔루션 요약	confirmed	2026-12-19
+wiki/concepts/ai-wellbeing-mediated-pathways.md	AI 도입은 웰빙에 직접 효과가 없고 작업 최적화·안전성을 거쳐서만 간접적으로 웰빙을 높인다는 연구 정리	confirmed	2026-12-19
+wiki/concepts/aihr-design-framework-tom-sdm.md	AIHR 설계를 내부 운영 구조인 TOM과 3계층 서비스 전달 구조인 SDM 두 축으로 재정의하는 프레임워크	confirmed	2026-12-19
+wiki/concepts/antigravity-2-0.md	Antigravity 2.0을 코드 작성 도구에서 여러 에이전트를 지휘·검수하는 에이전트 관제 허브로의 진화로 설명	confirmed	2026-12-19
+wiki/concepts/auto-mode-interruption-handling.md	오토모드 끊김을 네 유형으로 진단하고 상태를 파일에 두어 중단돼도 이어지게 하는 Claude Code 운영 처방	confirmed	2026-12-19
+wiki/concepts/automated-ontology-generation.md	비정형 텍스트를 다중 에이전트 LLM으로 온톨로지·지식 그래프로 자동 변환하는 방법과 HR 적용 시나리오	confirmed	2026-12-19
+wiki/concepts/autonomous-factory.md	자율공장을 공정 지식을 명시화해 검증 가능한 행동으로 바꾸고 결과로 교정하는 시스템으로 정의, AF 1기 현황 포함	confirmed	2026-12-19
+wiki/concepts/ax-internalization.md	AI를 동료로 받아들이는 AX 내재화를 도구·에이전트·내재화 3단계와 인프라·역량·거버넌스 3대 기둥으로 정리	confirmed	2026-12-19
+wiki/concepts/bp-signal-intelligence.md	EX Intelligence의 BP 신호를 접수에서 종결까지 흐르게 하는 상태 기계 설계, 상태가 곧 작업 큐이자 라우터	confirmed	2026-12-19
+wiki/concepts/caching-based-compliance-design.md	사내 로컬 모델로 프롬프트 캐싱 기반 법령 컴플라이언스 점검과 사람 승인 케이스 카드 수집을 설계한 안	confirmed	2026-12-19
+wiki/concepts/claude-code-workflow.md	탐색·설계·구현·확정 4단계 Claude Code 워크플로우의 요점을 되돌릴 수 있는 지점을 미리 만드는 데서 찾음	confirmed	2026-12-19
+wiki/concepts/codegraph-efficiency.md	지식을 그래프로 미리 인덱싱해 에이전트 탐색 토큰을 줄이는 인덱스 우선 전략과 csp-brain 적용 원칙	confirmed	2026-12-19
+wiki/concepts/competency-question.md	온톨로지가 도메인 지식에 답할 수 있는지 검증하는 핵심 질문 CQ를 Vibe Check의 표준형으로 설명	confirmed	2026-12-19
+wiki/concepts/constructed-fit.md	적합성을 고정된 일치가 아니라 직원이 매일 상호작용으로 구성해 가는 동적 과정으로 본 JOOP 논문 정리	confirmed	2026-12-19
+wiki/concepts/context-corpus.md	에이전트 사고의 토대인 원천 데이터 총체를 L0 RAW 층으로 두고 고충실도·선별 적재·주기적 환원 원칙을 제시	confirmed	2026-12-19
+wiki/concepts/contextual-ingestion.md	대화·회의록 같은 맥락을 자동으로 마크다운 적재하되 열람 권한 기반 격리를 전제해야 한다는 짧은 노트	confirmed	2026-12-19
+wiki/concepts/csp-brain-system.md	Git 기반으로 대화 간 맥락을 잇는 인간-AI 공유 메모리 시스템과 Compiled Truth·Timeline·Dream Cycle 구성	confirmed	2026-12-19
+wiki/concepts/data-sensing.md	HR 데이터를 선언적 L1·행동 L2·맥락 L3로 계층화해 수집하는 구조와 EX Intelligence 적용 사례	confirmed	2026-12-19
+wiki/concepts/decision-fatigue.md	결정 피로를 개인 의지가 아닌 결정 구조의 문제로 보고 HR이 설계할 시간·순서·결정 차선과 Human Gate를 정리	confirmed	2026-12-19
+wiki/concepts/digital-unconscious.md	명시적 명령 없이 배경에서 자율 작동하며 사용자 목적을 수행하는 AI 프로세스를 무의식에 빗댄 개념	confirmed	2026-12-19
+wiki/concepts/durable-execution.md	실행 상태를 영구 기록해 중단 후 마지막 성공 지점부터 재개하는 내구적 실행 패턴과 에이전트 시대의 의미	confirmed	2026-12-19
+wiki/concepts/economic-freedom.md	CSP의 경제적 자유를 독립적 의사결정권으로 정의하고 부동산·채권ETF·주식 3계층 자산 구조와 리스크 관리를 정리	confirmed	2026-12-19
+wiki/concepts/employee-voice-listening.md	구성원 목소리의 문제를 말하기보다 수신 여부로 보고, 청취 설계의 세 질문을 연구 세 편으로 정리	confirmed	2026-12-19
+wiki/concepts/eval.md	AI 결과물을 비즈니스 기준으로 검증하는 Eval을 모델 독립 보증서이자 기업 핵심 IP로 정의	confirmed	2026-12-19
+wiki/concepts/ex-insight-mining-pipeline.md	신호 인텔리전스의 Triage 모듈로 쓰이는 텍스트 인사이트 엔진, 귀납 클러스터링과 이론 평정을 교차	confirmed	2026-12-19
+wiki/concepts/ex-intelligence.md	월 1회 Pulse Check로 구성원 신호를 조직 성과로 전환하는 AX 기반 상시 진단 체계	confirmed	2026-12-19
+wiki/concepts/execution-surface.md	AI가 사용자가 머무는 인터페이스에 실행 권한을 얻은 상태, 비가시적 기능은 멈춤도 보이지 않는다	confirmed	2026-12-19
+wiki/concepts/failed-pattern-trading.md	기술적 패턴이 실패할 때 생기는 반대 방향의 강한 움직임을 활용하는 투자 전략과 심리적 유추	confirmed	2026-12-19
+wiki/concepts/fde-talent-model.md	AX를 현장 건축으로 보고 고객 현장에 상주하는 FDE 인재상과 PRI 부트캠프 설계를 정리	confirmed	2026-12-19
+wiki/concepts/gbrain-personal-ai-os.md	정보 보관함이 아니라 상태가 변하는 뇌로서의 개인 AI OS 원칙과 csp-brain 적용점	confirmed	2026-12-19
+wiki/concepts/gemini-spark.md	Gemini에서 24시간 백그라운드로 도는 개인 AI 에이전트, 질문에서 작업으로의 이동을 상징	confirmed	2026-12-19
+wiki/concepts/gma-predictive-validity.md	GMA의 직무성과 예측력이 .51에서 약 .20으로 낮아졌다는 메타분석과 선발 설계 함의	confirmed	2026-12-19
+wiki/concepts/graph-rag.md	지식 그래프와 LLM 추론을 결합한 GraphRAG의 메커니즘과 csp-brain에서의 활용 의미	confirmed	2026-12-19
+wiki/concepts/hermes-pi-philosophy.md	하네스의 가치를 모델 지능보다 인지부하 감소와 개인화에 두는 Hermes Pi 철학	confirmed	2026-12-19
+wiki/concepts/hr-conceptual-atoms.md	P-O Fit·SDT·몰입 성과 세 원자를 담은 인용 상위 허브이나 본문이 얇아 보강이 필요한 문서	confirmed	2026-12-19
+wiki/concepts/hr-vertical-workflow.md	HR을 도메인별 워크플로우와 공통 에이전트 엔진으로 구성하고 진단 뒤 인계 구간을 웨지로 보는 구상	confirmed	2026-12-19
+wiki/concepts/k-smart-model.md	독일·미국·일본 벤치마크로 한국형 스마트 제조 기술전문가 육성 아키텍처와 4대 처방을 제안	confirmed	2026-12-19
+wiki/concepts/knowledge-capitalization.md	기록을 AI가 처리할 원자 단위로 나눠 추론 재료로 만드는 지식 자산화의 정의와 원칙	confirmed	2026-12-19
+wiki/concepts/knowledge-graph-as-map.md	지식그래프를 검색 기술이 아닌 에이전트가 따라갈 관계의 길로 보고 경쟁력이 그래프에 남는다고 주장	confirmed	2026-12-19
+wiki/concepts/knowledge-synthesis-steps.md	MEMO 모델이 지식을 개념 구조로 내재화하기 위한 QA 문제집 생성 5단계	confirmed	2026-12-19
+wiki/concepts/leader-member-exchange.md	리더·구성원 관계 질에 초점을 둔 LMX 이론과 공정한 In-Group 확장의 HR 시스템 설계 함의	confirmed	2026-12-19
+wiki/concepts/linkedin-agent-automation-20260525.md	사내 에이전트 가재맨의 어드민 자동화 사례에서 뽑은 5대 성공 원칙과 HR 시사점	confirmed	2026-12-19
+wiki/concepts/maximal-knowledge-exactness.md	범주론의 n-Exact 구조를 빌려 지식 연결은 유사도가 아닌 논리적 완전성을 추구해야 한다는 주장	confirmed	2026-12-19
+wiki/concepts/memo-architecture.md	지식을 소형 모델 가중치에 암기시켜 메인 LLM 옆에 두는 MEMO 방식과 RAG 대비 장점	confirmed	2026-12-19
+wiki/concepts/meta-harnessing.md	에이전트 작업 환경 자체를 AI가 설계·구축하는 메타-하네스 개념과 csp-brain 구현 방향	confirmed	2026-12-19
+wiki/concepts/opq-framework.md	OPQ32 점수로 역량·리더 프로파일을 만들고 성격검사를 판정이 아닌 가설 생산 도구로 바꾸는 설계	confirmed	2026-12-19
+wiki/concepts/poststroke-depression-network.md	뇌졸중 후 우울 회복이 병변 크기보다 신경망 단절성 회복과 동행한다는 연구와 조직 유추	confirmed	2026-12-19
+wiki/concepts/pulse-check.md	EX Intelligence의 1계층인 월 1회 3분 상시 진단 설문, SDT·LMX·POS 기반 5개 영역 측정	confirmed	2026-12-19
+wiki/concepts/self-determination-theory.md	세 기본 욕구 충족이 동기를 매개한다는 SDT와 동기의 양보다 종류가 중요하다는 메타분석	confirmed	2026-12-19
+wiki/concepts/sf-domain-mapping.md	44개 직무역량 소분류를 스마트팩토리 4대 도메인으로 번역해 인재 분포와 공백을 드러낸 매핑	confirmed	2026-12-19
+wiki/concepts/skillopt.md	에이전트 능력을 지침 문서 품질에 두고 실행 궤적으로 반복 수정하는 개념, 계획은 미집행 상태	confirmed	2026-12-19
+wiki/concepts/social-ide.md	에이전트 시대 IDE를 CLI가 아닌 대화가 기록되는 채팅 기반 소셜 공간으로 재정의	confirmed	2026-12-19
+wiki/concepts/talent-development-vertical-workflow.md	경험을 역량으로, 역량을 기회로 잇는 육성 운영체계를 여섯 모듈과 스킬 근거 데이터로 설계한 제안	confirmed	2026-12-19
+wiki/concepts/token-maxing.md	불가능을 예단하지 않고 AI 탐색을 토큰 한계까지 밀어붙이는 끈기 있는 실행 방법론	confirmed	2026-12-19
+wiki/concepts/vibe-coding.md	바이브 코딩을 심리학·HR 경험을 코드로 바꾸는 작업으로 정의하고 일반 특징과 SDT 연결을 정리	confirmed	2026-12-19
+wiki/concepts/weak-signal-theory.md	앤소프 약한 신호를 4단계로 정리하고 조직 EX 붕괴 징후를 L1~L2에서 포착해 선제 개입하자는 개념	confirmed	2026-12-19
+wiki/concepts/work-network-data-governance.md	Work Network 업무 데이터에서 원문·추출·확정값을 분리하고 AI 추론값은 사람 확인 뒤에만 확정하는 원칙	confirmed	2026-12-19
+wiki/decisions/2026-05-10-system-evolution.md	csp-brain을 운영 주체로 바꾼 결정 중 페르소나는 폐기되고 변경 가시성·7계층 원칙만 살아남았음을 정리	confirmed	2026-12-19
+wiki/frameworks/7-layer-architecture.md	csp-brain 지식을 COMPASS부터 COMPOST까지 7계층으로 나누고 각 층을 폴더와 대응시킨 위계 구조	confirmed	2026-12-19
+wiki/frameworks/compiled-truth-timeline.md	덮어쓰는 현재 요약과 append-only 증거 기록을 함께 두는 문서 이중 구조 프레임워크	confirmed	2026-12-19
+wiki/frameworks/hr-ax-case-analysis-2026.md	본부별 HR AX 사례 20건을 업무·판단·조직의 세 연결로 재분류해 기술보다 연결 설계가 핵심이라 본 틀	confirmed	2026-12-19
+wiki/frameworks/kurt-lewin-action-research.md	변화 저항을 개인이 아닌 장의 문제로 보는 레빈 장 이론·변화 3단계와 액션리서치 순환을 정리한 개론	confirmed	2026-12-19
+wiki/frameworks/layer-1-compass.md	csp-brain 최상위 방향층으로 CSP와 에이전트의 정체성, 핵심 가치, 운영 지침 문서를 정의	confirmed	2026-12-19
+wiki/frameworks/protocols.md	INGEST부터 HARNESS까지 csp-brain 프로토콜 목록과 LINT 점검 기준을 표로 정리한 초기 문서	confirmed	2026-12-19
+wiki/frameworks/weak-signal-ansoff.md	앤소프 약한 신호를 5단계 위계로 보고 HR 이탈 예측과 투자 자산배분에 함께 적용하는 틀	confirmed	2026-12-19
+wiki/people/csp.md	17년차 HR 전문가이자 바이브 코더인 사용자 CSP의 역할·관심 영역·관련 프로젝트 프로필	confirmed	2026-12-19
+wiki/people/duckjung-kim.md	HR 도메인 전문가이자 바이브 코더, csp-brain 설계자로 역할만 적힌 짧은 인물 노트	confirmed	2026-12-19
+wiki/projects/escon.md	ESCO 기반 스킬 온톨로지 플랫폼 ESCON을 College·Level 5계층으로 비파괴 확장하는 설계와 데이터 공백	confirmed	2026-12-19
+wiki/projects/olaf-portal.md	AF 기술전문가 32명을 다루는 세 리포를 olaf_portal로 통합하며 시계열 인재 원장과 미결 결정을 정리	confirmed	2026-12-19
+wiki/projects/pri-hr-ax-operating-architecture.md	레지스트리·업무 원장·카드 규율·포털만 직접 만들고 나머지는 빌려 쓰는 PRI HR AX 6계층 운영 아키텍처 제안	confirmed	2026-12-19
+wiki/projects/pri-local-windows-server-hosting.md	PRI 사내 Windows 서버·Azure VM 호스팅 구조와 빌드 환경 사양, 실측 결과와 미결 인프라 결정을 정리	confirmed	2026-12-19
+wiki/protocols/validation-protocol.md	OKA 심리진단 분석 결과를 생성 과정과 격리된 검증 에이전트가 4개 규칙으로 판정하는 절차	confirmed	2026-12-19
+wiki/signals/2026-05-18-ai-boom-labor-distribution.md	AI 반도체 호황이 성과배분·핵심인재 갈등으로 번지는 신호를 AI 시대 심리계약 재협상으로 해석	confirmed	2026-12-19
+wiki/signals/2026-05-20-google-io-sign-of-agentic-shift.md	Google I/O 2026 발표를 AI가 챗봇에서 에이전틱 생태계로 전환한 신호로 읽고 인사이트를 정리	confirmed	2026-12-19
+wiki/signals/2026-05-30-automated-task-packaging.md	세션의 반복 패턴을 4가지 검증을 거쳐 스킬·서브에이전트로 자동 패키징하는 흐름을 다룬 신호	confirmed	2026-12-19
+wiki/signals/2026-05-30-claude-opus-4-8-detailed-harnessing.md	Opus 4.8이 다그치기 스캐폴딩 대신 effort·명시적 범위로 제어된다는 10가지 변화와 적용 전략	confirmed	2026-12-19
+wiki/signals/2026-05-30-claude-opus-4-8-launch-and-prompting-shift.md	Opus 4.8 발표로 프롬프팅이 다그치기에서 effort 파라미터·범위 지정 제어로 바뀐다는 7가지 변화 요약	confirmed	2026-12-19
+wiki/signals/2026-05-30-db-schema-knowledge-automation.md	DB 메타데이터를 마크다운으로 자동 추출해 Git으로 관리하는 td-export 사례를 지식 자산화 신호로 기록	confirmed	2026-12-19
+wiki/signals/2026-05-30-dynamic-workflow-harness.md	에이전트 팀이 구현·검증·수정 루프의 병렬 태스크 파이프라인으로 진화하는 흐름을 다룬 신호	confirmed	2026-12-19
+wiki/signals/2026-05-30-harness-is-not-just-a-leash.md	하네스를 제약이 아닌 실행 구조 전체로 보고 역할·스킬·오케스트레이터 세 요건과 검증 루프 병목을 정리	confirmed	2026-12-19
+wiki/signals/2026-05-30-hs-top-failure-long-strategy.md	헤드앤숄더 패턴이 실패해 저항선을 돌파할 때의 숏 스퀴즈 매수 전략과 진입·익절·손절 지점 정리	confirmed	2026-12-19
+wiki/signals/2026-05-30-josh-kim-ai-native-company-record.md	사내 맥락을 Hermes 에이전트에 적재해 업무 태스크를 역제안하게 한 AI 네이티브 회사 구축 사례 신호	confirmed	2026-12-19
+wiki/signals/2026-05-30-obelisk-sqlite-durable-execution.md	SQLite 단일 바이너리로 상태를 보존해 장애 지점부터 재개하는 Obelisk 내구 실행 엔진과 적용 아이디어	confirmed	2026-12-19
+wiki/signals/2026-06-03-logicrag-lazy-graph-reasoning.md	지식 그래프를 미리 만들지 않고 질문 시점에 논리 DAG를 설계하는 LogicRAG와 리졸버 고도화 시사점	confirmed	2026-12-19
+wiki/signals/2026-06-13-agentic-ta-mainstream-shift.md	자율 채용 에이전트 확산과 인간-AI 혼합팀 관리 역량 공백을 근거로 TA 리더 역할 재정의를 주장하는 신호	confirmed	2026-12-19
+wiki/signals/2026-06-13-hermes-agent-infrastructure-shift.md	AI 에이전트가 개별 작업 도구에서 운영 인프라로 이동한다는 신호와 큐레이션·절차 기억의 중요성	confirmed	2026-12-19
+wiki/signals/2026-06-15-agentic-ta-reset.md	에이전틱 TA 리셋과 슈퍼제너럴리스트 부상, Thinkslop 경고를 묶어 HR의 비판적 검증 루틴 필요성을 제기	confirmed	2026-12-19
+wiki/signals/2026-06-22-agentic-orchestration-shift.md	HR Tech가 기록의 시스템에서 행위의 시스템으로 옮겨가며 AI가 자율 과업 수행 프록시가 된다는 신호	confirmed	2026-12-19
+wiki/signals/2026-06-25-hr-performance-architect-pivot.md	SAP·UKG 인수와 David Green 선언을 근거로 HR이 성과 시스템 설계자로 전환한다는 신호	confirmed	2026-12-19
+wiki/signals/2026-06-27-autonomous-talent-agency-shift.md	연봉 협상까지 맡는 슈퍼에이전트 확산으로 채용 진정성이 시스템 무결성으로 측정된다는 신호	confirmed	2026-12-19
+wiki/signals/2026-07-06-dawn-of-hr-superagents.md	슈퍼에이전트 등장으로 HR 핵심 역량이 직무 분해·재조합과 에이전트 오케스트레이션으로 이동한다는 신호	confirmed	2026-12-19
+wiki/signals/2026-07-11-deepwiki-post.md	정리 안 된 레포를 DeepWiki로 자동 문서화한 사례로 AI가 코드를 다시 설명하는 이해의 자동화를 다룸	confirmed	2026-12-19
+wiki/signals/2026-07-22-autonomous-hiring-paradox.md	자율 채용은 속도를 올리지만 신뢰를 깎는 역설이며 인간 게이트가 공정성의 의식으로 기능한다는 정리	confirmed	2026-12-19
+wiki/signals/2026-07-23-wadi-human-centric-design.md	WADI 프레임워크로 인간 중심성이 도덕이 아닌 경제적 최적화 조건이며 권한 배분 차원이 비어 있다는 정리	confirmed	2026-12-19
+wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md	AI 자동화는 지루함보다 기쁨부터 가져가며 역량은 AI를 치웠을 때 드러난다는 인지적 오프로딩 정리	confirmed	2026-12-19
+wiki/signals/2026-07-26-self-evolving-agents-evolution-gate.md	자기진화 에이전트가 평가 기준을 바꿀 때 승인권을 묻고, 세 시점 인간 승인 Evolution Gate를 제안	confirmed	2026-12-19
+wiki/signals/2026-08-10-capital-flow-market-neutral.md	시장 중립 전략 확대를 자본의 정체성이 수익에서 생존으로 옮겨간 신호로 읽고 HR Tech와 겹쳐 해석	confirmed	2026-12-19
+wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md	AI 도입 평가를 정확도에서 준비도로 바꾸고 LLM 자기선호 편향과 과정 공정성을 다룬 채용 신호	confirmed	2026-12-19
+wiki/signals/2026-09-17-ai-era-human-capacity.md	AI 협업 몰입·결정 피로·신경다양성·AI 기각 권한을 묶어 인간 역량의 심리적 조건을 정리	confirmed	2026-12-19
+wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md	몰입 급락의 원인을 도구 부재가 아닌 일의 질 붕괴와 인지적 부하로 보고 팀 단위 측정 후보를 제시	confirmed	2026-12-19
+wiki/signals/2026-11-23-anthropic-working-with-ai.md	Anthropic 고객 인터뷰 보고서로 가장 가치 큰 AI 활용은 역할 확대 등 조직 재편을 수반한다는 정리	confirmed	2026-12-19
+wiki/signals/2026-11-24-global-skills-report-apac.md	Coursera·Udemy APAC 보고서로 AI 도입이 스킬 습득보다 빠르고 AI·인간 스킬이 함께 자란다는 정리	confirmed	2026-12-19
+wiki/signals/2026-12-18-december-knowledge-activity-review.md	12월 위키 정지 원인을 자동 작업 중단·승인 대기·경보 부재로 진단하고 편입 제안 검토를 우선 과제로 제시	confirmed	2026-12-19
+wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.md	결정 피로·LLM 채용 문화 편향·AI 채용 공정성·AI 채택 심리 격차를 다룬 I/O 심리학 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_2026-08-01.md	자율 채용 상용화·특화 에이전트·편향 감사 의무화·인간 판단 프리미엄을 다룬 HR Tech 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_2026-08-03.md	AI 채용 확산과 편향 감사 의무화 속에 HR 정체성이 감시자에서 정원사·번역자로 진화한다는 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_HR-TECH_2026-09-10.md	수퍼에이전트 전환점·채용자와 지원자의 신뢰 비대칭·알고리즘 단일문화를 다룬 HR Tech 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_HR-TECH_2026-09-13.md	에이전트 주류화·알고리즘 모노컬처·Eightfold 소송·신뢰 비대칭을 다루고 벤더 다양성 감사를 제안	confirmed	2026-12-19
+wiki/signals/BRIEFING_IO-PSYCH_2026-09-10.md	AI Brain Fry·TRUST-AI·AI 불안과 결정 피로·알고리즘 단일문화를 다룬 I/O 심리학 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_IO-PSYCH_2026-09-11.md	AI를 심리적 자원으로, 인지적 구두쇠를 진화적 적응으로 보고 인간 중심성을 조직 설계 함수로 다룬 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_IO-PSYCH_2026-09-13.md	쓰레기 작업은 AI에, 의미 있는 작업은 인간에게 남기는 기준과 심리적 계약 재협상을 다룬 브리핑	confirmed	2026-12-19
+wiki/signals/BRIEFING_MONEY-FLOW_2026-09-10.md	연준 분할 투표·원화 강세와 자본 유출·헤지펀드 중립화·60/40 한계를 신뢰의 벡터로 읽은 머니플로우 브리핑	confirmed	2026-12-19
+wiki/signals/HR_TECH_BRIEFING_2026-07-29.md	에이전틱 AI 운영 정점과 스킬 채용 역설을 다루고 신뢰 사다리와 감시자에서 정원사로의 전환을 제시	confirmed	2026-12-19
+wiki/signals/HR_Tech_Briefing_2026-07-23.md	자율 에이전트 주류화·People Analytics 성숙 격차·스킬 기반 채용을 다룬 자율성의 역설 브리핑	confirmed	2026-12-19
+wiki/signals/HR_Tech_Briefing_2026-07-24.md	자율 채용의 효율과 후보자 불신 사이 역설을 다루고 반박 인터뷰 등 인간 게이트 세 가지를 제안한 브리핑	confirmed	2026-12-19
+wiki/signals/HR_Tech_Briefing_2026-07-26.md	멀티에이전트 오케스트레이션·자기진화 에이전트·설명 가능 AI 심사·스킬 채용을 다룬 HR Tech 브리핑	confirmed	2026-12-19
+wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-23.md	AI와 웰빙의 세대·성별 차이, 인간 중심 설계, Challenge Theory, 넛지, 스트레스를 다룬 I/O 심리학 브리핑	confirmed	2026-12-19
+wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-24.md	성과 압력의 양가 효과·LLM 성격 추론 한계·일의 기쁨 자동화·스킬 디케이를 다룬 I/O 심리학 브리핑	confirmed	2026-12-19
+wiki/signals/REFLECT_2026-08-01_SUMMARY.md	HR Tech 브리핑 요약본으로, AI는 가설·인간은 검증자라는 신뢰 사다리와 Human Gate 설계를 제시	confirmed	2026-12-19
+wiki/signals/hr-tech/2026-07-30-agentic-adoption.md	채용 AI 에이전트 도입은 보편화됐으나 후보자 신뢰는 낮은 신뢰 비대칭을 짚고 Human Gate 실행안을 정리	confirmed	2026-12-19
+wiki/signals/talent-market-disruption.md	AI 에이전트가 구직자와 기업 사이 판단 필터가 되며 잡보드 채용 시장이 흔들린다는 약한 신호	confirmed	2026-12-19
+wiki/signals/transportation-ai-pivot.md	AI 데이터센터 수요와 연동된 물류 섹터 강세를 반도체 대안 투자 신호로 본 관찰 메모	confirmed	2026-12-19
+wiki/skills/context-restore.md	새 대화 시작 시 CLAUDE.md·주간 파일·프로젝트 README·Git log 순으로 이전 상태를 복원하는 절차	confirmed	2026-12-19
+wiki/skills/dream-cycle.md	금요일마다 inbox 정리, Compiled Truth 갱신, 주간 파일 생성으로 기억을 정리하는 루틴 절차	confirmed	2026-12-19
+wiki/skills/memory-save.md	대화 종료 후 핵심 결정을 추출해 프로젝트 Timeline·개념 문서·inbox에 기록하는 절차	confirmed	2026-12-19
+wiki/synapse/HR_TECH_PSYCHOLOGY_2026-07-29.md	HR Tech 심리학 연구를 채용 Human Gate 등 기존 위키 개념에 잇고 HR의 감시자→정원사 전환을 제안	confirmed	2026-12-19
+wiki/synapses/IO_PSYCHOLOGY_SYNAPSE_2026-07-30.md	의사결정 피로·문화 편향 등 I/O 심리학 논문 4편을 위키 개념에 잇는 시냅스 노드 제안	confirmed	2026-12-19
+wiki/tools/af-radar.md	Autonomous Factory 전문가 대상 격주 도메인 뉴스 메일링으로, 수집·Claude 채점 후 사람이 세 지점에서 승인	confirmed	2026-12-19
+wiki/tools/claude-code-skills.md	Claude Code 스킬은 지시·워크플로우를 이식 가능한 폴더로 패키징하며 csp-brain 프로토콜도 스킬이라는 관점	confirmed	2026-12-19
+wiki/tools/claude-code.md	Claude 기반 CLI 코딩 에이전트로, csp-brain에서 INGEST 등 프로토콜을 실행하는 운영 도구	confirmed	2026-12-19
+wiki/tools/deepwiki.md	GitHub 저장소를 분석해 위키형 구조 문서와 코드 기반 Q&A를 자동 생성하는 AI 문서화 도구 소개	confirmed	2026-12-19
+wiki/tools/ms-lists-power-automate-ai-workflow.md	개발 환경 없이 MS Lists·Power Automate·AI Builder로 접수→AI 초안→승인 흐름을 만드는 매뉴얼 정리	confirmed	2026-12-19
+wiki/tools/notion.md	CSP 이중 뇌 모델에서 완성 산출물과 관계형 DB를 보관하는 Archive Brain 역할의 Notion	confirmed	2026-12-19
+wiki/tools/obsidian.md	CSP 이중 뇌 모델에서 Claude Code가 직접 읽고 쓰는 Working Brain 역할의 Obsidian Vault	confirmed	2026-12-19
+wiki/tools/rlm-forge.md	모델이 스스로를 재귀 호출해 긴 컨텍스트를 조각내 처리하는 RLM 패러다임의 실험 저장소	confirmed	2026-12-19
+projects/ax-internalization/README.md	AI 활용 내재화 프로젝트로, 3단계 내재화 모델과 생산기술원 현장 인력 대상 AX 역량강화 계획을 담음	confirmed	2026-12-19
+projects/escon/README.md	ESCO 기반 스킬 온톨로지 HR 플랫폼으로, 기존 구조를 건드리지 않고 칼리지·레벨 계층을 얹는 설계	confirmed	2026-12-19
+projects/ex-intelligence/README.md	구성원 경험 데이터를 3단계 센싱으로 모아 조직 지능으로 전환하는 플랫폼과 경영 보고 로드맵	confirmed	2026-12-19
+projects/investment/README.md	증권사 리포트 기반 글로벌 투자 가설·약한 신호·목표 포트폴리오와 리포트 자동 파싱 계획	confirmed	2026-12-19
+projects/lds-360/README.md	360도 다면 진단과 AI 코칭으로 리더 맞춤 개발 계획을 세우는 리더십 개발 플랫폼	confirmed	2026-12-19
+projects/llm-knowledge-base/README.md	대화 데이터를 샤드와 원자 개념으로 나눠 추적 가능하게 자산화하는 LLM 지식 베이스 프로젝트	confirmed	2026-12-19
+projects/oka/README.md	OPQ32 등 심리 진단 데이터를 구조화해 채용·배치·육성 자동화에 쓰는 프로젝트	confirmed	2026-12-19
+projects/physical-ai-talent/README.md	스킬 온톨로지로 Physical AI 사내 인재를 내부 리스킬링해 Tech Leader로 키우는 선발·육성·배치 체계	confirmed	2026-12-19
+projects/pulse-check/README.md	Supabase 기반 동의형 조직 건강도 실시간 진단 도구로, 내용이 거의 없는 짧은 문서	confirmed	2026-12-19
+projects/AI-Native-Company-Roadmap.md	맥락 적재·자가 개선 루프·지식 자산화·보안 거버넌스 4층으로 AI 네이티브 회사를 만드는 로드맵	confirmed	2026-12-19
+projects/HR-OS-Product-Definition.md	HR 실무자의 업무 흐름 중심으로 설계 기준선 10가지를 확정한 HR OS 제품 정의 v0.2	confirmed	2026-12-19
+decisions/2026-04-28-karpathy-skills-adoption.md	Karpathy 관찰에서 온 코딩 지침 4개를 기존 작업 원칙 뒤에 붙여 8대 원칙으로 통합한 결정	confirmed	2026-12-19
+decisions/2026-08-28-hr-os-design-gate.md	HR OS v0.2 디자인 게이트에서 실무자 중심·ROI 보류 등 10가지 기준선과 결정 사유를 기록	confirmed	2026-12-19
