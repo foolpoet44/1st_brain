@@ -142,7 +142,8 @@ def wiki_docs(events, added_now, modified_now):
             path=rel, name=p.stem, folder=rel.split("/")[1] if rel.count("/") > 1 else "(root)",
             title=title.strip(), theme=theme, born=born, touched=touched,
             touches=touches.get(rel, 0) + (1 if rel in modified_now else 0),
-            links=[l.strip().lower() for l in re.findall(r"\[\[([^\]|#]+)", text)],
+            # 경로가 붙은 링크([[wiki/concepts/x]])도 이름(x)으로 센다 — update_dashboard 와 같은 기준
+            links=[l.strip().lower().rsplit("/", 1)[-1] for l in re.findall(r"\[\[([^\]|#]+)", text)],
             is_index=rel.endswith("_index.md"), text_lower=text.lower(),
         ))
     return docs
