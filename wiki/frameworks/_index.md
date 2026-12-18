@@ -24,3 +24,5 @@ tags: [index, wiki]
 - [[protocols|Protocols]] — 6 개 운영 프로토콜
 - [[compiled-truth-timeline|Compiled Truth + Timeline]] — 문서 작성 이중 구조
 - [[weak-signal-ansoff|Ansoff Weak Signal Framework]] — 약한 신호 감지 프레임워크
+- [[kurt-lewin-action-research|레빈의 장 이론과 액션리서치]] — 변화 3단계, 계획-실행-관찰-성찰 사이클
+- [[hr-ax-case-analysis-2026|본부별 HR AX 사례 분석 2026]] — 사례 20건을 업무·판단·조직 세 연결 원리로 읽는 틀
