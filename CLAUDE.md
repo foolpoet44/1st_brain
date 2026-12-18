@@ -260,6 +260,7 @@ Google Drive(내 드라이브)는 원본 창고이고, Vault에는 마크다운 
    cursor 가 없으면 전수 점검(bootstrap): 내 드라이브 전체를 훑는다
 2. 후보 조회: search_files
    owner = 'me' and trashed = false and mimeType != 'application/vnd.google-apps.folder'
+   and modifiedTime >= '<scope_since>'
    [and modifiedTime >= '<cursor 에서 1시간 뺀 시각>']   ← 새 파일도 수정 시각을 가지므로 한 번에 잡힌다
 3. 원장 대조 — 키는 gdrive_id
    a) 원장에 없음 → 신규 후보 → 4번 판단
@@ -280,6 +281,8 @@ Google Drive(내 드라이브)는 원본 창고이고, Vault에는 마크다운 
    _ops/gdrive-watch.md · _ops/ingest-log.md · _ops/change-log.md 기록
 7. 커밋 분리: inbox/drive + 원장 = archive: / wiki·projects 편입 = knowledge:·project: / 상태·로그·규칙 = ops:
 ```
+
+**점검 범위 시작일 (2026-12-17 CSP 지시)**: `_ops/gdrive-state.json` 의 `scope_since`(현재 2026-11-01) 이후 생성·수정된 문서만 점검한다. 그 이전에 만들어진 문서는 수정만 되었더라도 범위 밖이며, 시작일을 앞당기는 것은 CSP만 결정한다.
 
 **조용한 실패 방지**: 마지막 실행(`last_run`)이 3일을 넘으면 `status` 와 저녁 성찰이 맨 위에 경고한다. 이 경고는 수집을 막는 조건이 아니라 멈춤을 알리는 신호다.
 
