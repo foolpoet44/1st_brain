@@ -1,0 +1,60 @@
+{"id": "Q01", "type": "fact", "q": "결정 피로 체계적 문헌고찰은 최종적으로 몇 편의 논문을 분석했나", "gold": ["wiki/concepts/decision-fatigue"], "status": "draft"}
+{"id": "Q02", "type": "fact", "q": "LLM으로 직원 의견을 요약하면 한 번만 언급된 우려가 얼마나 사라지나", "gold": ["wiki/concepts/employee-voice-listening"], "status": "draft"}
+{"id": "Q03", "type": "fact", "q": "스킵레벨 회의에서 빠지는 1차 관리자들은 그 자리를 어떻게 느꼈나", "gold": ["wiki/concepts/employee-voice-listening"], "status": "draft"}
+{"id": "Q04", "type": "fact", "q": "자기결정이론의 세 가지 기본 심리 욕구는 무엇인가", "gold": ["wiki/concepts/self-determination-theory"], "status": "draft"}
+{"id": "Q05", "type": "fact", "q": "LMX 이론에서 리더와 구성원의 관계 질은 어떻게 나뉘나", "gold": ["wiki/concepts/leader-member-exchange"], "status": "draft"}
+{"id": "Q06", "type": "fact", "q": "Ansoff가 말한 약한 신호란 무엇이고 어떻게 대응하나", "gold": ["wiki/concepts/weak-signal-theory", "wiki/frameworks/weak-signal-ansoff"], "status": "draft"}
+{"id": "Q07", "type": "fact", "q": "Compiled Truth와 Timeline 구조에서 Timeline은 왜 수정하면 안 되나", "gold": ["wiki/frameworks/compiled-truth-timeline"], "status": "draft"}
+{"id": "Q08", "type": "fact", "q": "OPQ32 성격검사는 무엇을 측정하는가", "gold": ["wiki/concepts/opq-framework"], "status": "draft"}
+{"id": "Q09", "type": "fact", "q": "FDE 인재 모델에서 현장 해결사에게 필요한 역량은", "gold": ["wiki/concepts/fde-talent-model"], "status": "draft"}
+{"id": "Q10", "type": "fact", "q": "내구적 실행(Durable Execution)이란 무엇인가", "gold": ["wiki/concepts/durable-execution"], "status": "draft"}
+{"id": "Q11", "type": "fact", "q": "Obelisk는 어떤 저장소를 기반으로 한 워크플로 엔진인가", "gold": ["wiki/signals/2026-05-30-obelisk-sqlite-durable-execution"], "status": "draft"}
+{"id": "Q12", "type": "fact", "q": "GMA 일반 지능의 직무성과 예측력이 낮아졌다는 근거는", "gold": ["wiki/concepts/gma-predictive-validity"], "status": "draft"}
+{"id": "Q13", "type": "fact", "q": "8-Cluster 심리 역량 모델의 구성은", "gold": ["wiki/concepts/8-cluster-model"], "status": "draft"}
+{"id": "Q14", "type": "fact", "q": "AF 스킬 체계는 몇 개의 SSOT 스킬로 되어 있고 ESCO와 어떻게 대응하나", "gold": ["wiki/concepts/af-skill-taxonomy"], "status": "draft"}
+{"id": "Q15", "type": "fact", "q": "K-SMART 모델은 무엇을 육성하기 위한 아키텍처인가", "gold": ["wiki/concepts/k-smart-model"], "status": "draft"}
+{"id": "Q16", "type": "fact", "q": "스마트팩토리 4대 도메인과 직무역량 매핑", "gold": ["wiki/concepts/sf-domain-mapping"], "status": "draft"}
+{"id": "Q17", "type": "fact", "q": "Pulse Check 프로젝트는 무엇을 측정하나", "gold": ["wiki/concepts/pulse-check"], "status": "draft"}
+{"id": "Q18", "type": "fact", "q": "토큰 맥싱이란 무슨 뜻인가", "gold": ["wiki/concepts/token-maxing"], "status": "draft"}
+{"id": "Q19", "type": "fact", "q": "MEMO 학습법의 지식 합성 5단계", "gold": ["wiki/concepts/knowledge-synthesis-steps", "wiki/concepts/memo-architecture"], "status": "draft"}
+{"id": "Q20", "type": "fact", "q": "Competency Question으로 지식을 어떻게 검증하나", "gold": ["wiki/concepts/competency-question"], "status": "draft"}
+{"id": "Q21", "type": "fact", "q": "Work Network 데이터를 원문·추출·확정으로 분리하는 이유", "gold": ["wiki/concepts/work-network-data-governance"], "status": "draft"}
+{"id": "Q22", "type": "fact", "q": "OLAF 포털은 무엇을 통합하나", "gold": ["wiki/projects/olaf-portal"], "status": "draft"}
+{"id": "Q23", "type": "fact", "q": "PRI 로컬 윈도우 서버에서 빌드와 배포는 어떻게 하나", "gold": ["wiki/projects/pri-local-windows-server-hosting"], "status": "draft"}
+{"id": "Q24", "type": "fact", "q": "AF Radar 메일링은 얼마나 자주 나가나", "gold": ["wiki/tools/af-radar"], "status": "draft"}
+{"id": "Q25", "type": "fact", "q": "RLM-Forge는 어떤 실험을 하는 저장소인가", "gold": ["wiki/tools/rlm-forge"], "status": "draft"}
+{"id": "Q26", "type": "fact", "q": "Anthropic Working with AI 보고서의 핵심 결론", "gold": ["wiki/signals/2026-11-23-anthropic-working-with-ai"], "status": "draft"}
+{"id": "Q27", "type": "fact", "q": "Coursera Udemy 글로벌 스킬 보고서 APAC 결과", "gold": ["wiki/signals/2026-11-24-global-skills-report-apac"], "status": "draft"}
+{"id": "Q28", "type": "fact", "q": "12월 지식 활동 리뷰에서 소화가 멈췄다는 판단의 근거", "gold": ["wiki/signals/2026-12-18-december-knowledge-activity-review"], "status": "draft"}
+{"id": "Q29", "type": "fact", "q": "알고리즘 자기선호 편향이란 무엇인가", "gold": ["wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing"], "status": "draft"}
+{"id": "Q30", "type": "fact", "q": "WADI 프레임워크가 인간 중심성은 경제라고 말하는 이유", "gold": ["wiki/signals/2026-07-23-wadi-human-centric-design"], "status": "draft"}
+{"id": "Q31", "type": "link", "q": "목소리·청취와 Human Gate 설계는 어떻게 이어지나", "gold": ["wiki/concepts/employee-voice-listening", "wiki/concepts/decision-fatigue"], "status": "draft"}
+{"id": "Q32", "type": "link", "q": "AI 도입이 심리적 계약과 결정 피로에 미치는 영향", "gold": ["wiki/concepts/ai-adoption-psychological-contract", "wiki/concepts/decision-fatigue"], "status": "draft"}
+{"id": "Q33", "type": "link", "q": "인지적 오프로딩과 스킬 디케이가 몰입 붕괴와 어떻게 연결되나", "gold": ["wiki/signals/2026-07-24-cognitive-offloading-skill-decay", "wiki/signals/2026-09-21-engagement-collapse-cognitive-load"], "status": "draft"}
+{"id": "Q34", "type": "link", "q": "AI 웰빙이 직접 효과가 아니라 간접 경로로만 나타난다는 것과 인간 역량의 심리 조건", "gold": ["wiki/concepts/ai-wellbeing-mediated-pathways", "wiki/signals/2026-09-17-ai-era-human-capacity"], "status": "draft"}
+{"id": "Q35", "type": "link", "q": "GraphRAG와 지식그래프를 에이전트의 지도로 보는 관점", "gold": ["wiki/concepts/graph-rag", "wiki/concepts/knowledge-graph-as-map"], "status": "draft"}
+{"id": "Q36", "type": "link", "q": "LogicRAG의 레이지 추론과 GraphRAG의 차이", "gold": ["wiki/signals/2026-06-03-logicrag-lazy-graph-reasoning", "wiki/concepts/graph-rag"], "status": "draft"}
+{"id": "Q37", "type": "link", "q": "Eval을 지능의 보증서로 보는 관점과 AI 평가 시스템", "gold": ["wiki/concepts/eval", "wiki/concepts/ai-evaluation-system"], "status": "draft"}
+{"id": "Q38", "type": "link", "q": "하네스는 목줄이 아니라는 주장과 메타 하네싱", "gold": ["wiki/signals/2026-05-30-harness-is-not-just-a-leash", "wiki/concepts/meta-harnessing"], "status": "draft"}
+{"id": "Q39", "type": "link", "q": "Hermes 에이전트 인프라 전환과 Hermes Pi 인지부하 감소", "gold": ["wiki/signals/2026-06-13-hermes-agent-infrastructure-shift", "wiki/concepts/hermes-pi-philosophy"], "status": "draft"}
+{"id": "Q40", "type": "link", "q": "에이전틱 채용 대리인과 자율 채용의 역설", "gold": ["wiki/concepts/agentic-recruitment-proxy", "wiki/signals/2026-07-22-autonomous-hiring-paradox"], "status": "draft"}
+{"id": "Q41", "type": "link", "q": "에이전틱 TA 주류화와 슈퍼제너럴리스트의 부상", "gold": ["wiki/signals/2026-06-13-agentic-ta-mainstream-shift", "wiki/signals/2026-06-15-agentic-ta-reset"], "status": "draft"}
+{"id": "Q42", "type": "link", "q": "HR 성과 시스템 설계자로의 전환과 HR 슈퍼에이전트", "gold": ["wiki/signals/2026-06-25-hr-performance-architect-pivot", "wiki/signals/2026-07-06-dawn-of-hr-superagents"], "status": "draft"}
+{"id": "Q43", "type": "link", "q": "자기진화 에이전트의 Evolution Gate와 SkillOpt", "gold": ["wiki/signals/2026-07-26-self-evolving-agents-evolution-gate", "wiki/concepts/skillopt"], "status": "draft"}
+{"id": "Q44", "type": "link", "q": "EX Intelligence와 EX 인사이트 마이닝 파이프라인", "gold": ["wiki/concepts/ex-intelligence", "wiki/concepts/ex-insight-mining-pipeline"], "status": "draft"}
+{"id": "Q45", "type": "link", "q": "AX 내재화와 바이브 코딩 교육", "gold": ["wiki/concepts/ax-internalization", "wiki/concepts/vibe-coding"], "status": "draft"}
+{"id": "Q46", "type": "link", "q": "지식의 자산화와 Context Corpus", "gold": ["wiki/concepts/knowledge-capitalization", "wiki/concepts/context-corpus"], "status": "draft"}
+{"id": "Q47", "type": "link", "q": "HR 버티컬 워크플로우와 육성 버티컬 워크플로우", "gold": ["wiki/concepts/hr-vertical-workflow", "wiki/concepts/talent-development-vertical-workflow"], "status": "draft"}
+{"id": "Q48", "type": "link", "q": "Claude Code 워크플로우와 Claude Code 스킬", "gold": ["wiki/concepts/claude-code-workflow", "wiki/tools/claude-code-skills"], "status": "draft"}
+{"id": "Q49", "type": "link", "q": "약한 신호 이론과 BP 신호 생애주기 상태 기계", "gold": ["wiki/concepts/weak-signal-theory", "wiki/concepts/bp-signal-intelligence"], "status": "draft"}
+{"id": "Q50", "type": "link", "q": "레빈의 액션리서치와 본부별 HR AX 사례 분석 틀", "gold": ["wiki/frameworks/kurt-lewin-action-research", "wiki/frameworks/hr-ax-case-analysis-2026"], "status": "draft"}
+{"id": "Q51", "type": "global", "q": "12월 HR-TECH 브리핑에서 반복된 주제는", "gold": ["outputs/briefings/BRIEFING_HR-TECH_2026-12-13", "outputs/briefings/BRIEFING_HR-TECH_2026-12-16", "outputs/briefings/BRIEFING_HR-TECH_2026-12-17", "outputs/briefings/BRIEFING_HR-TECH_2026-12-18"], "status": "draft"}
+{"id": "Q52", "type": "global", "q": "12월 I/O 심리학 브리핑의 흐름", "gold": ["outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11", "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-13", "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16", "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17", "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-18"], "status": "draft"}
+{"id": "Q53", "type": "global", "q": "12월 머니플로우 브리핑은 시장을 어떻게 봤나", "gold": ["outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-13", "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-17", "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-18"], "status": "draft"}
+{"id": "Q54", "type": "global", "q": "에이전틱 채용은 6~7월 동안 어떻게 진화했나", "gold": ["wiki/signals/2026-06-13-agentic-ta-mainstream-shift", "wiki/signals/2026-06-15-agentic-ta-reset", "wiki/signals/2026-06-27-autonomous-talent-agency-shift", "wiki/signals/2026-07-22-autonomous-hiring-paradox", "wiki/signals/talent-market-disruption"], "status": "draft"}
+{"id": "Q55", "type": "global", "q": "Claude Opus 4.8 발표 무렵 프롬프팅과 하네싱에 대한 관점 변화", "gold": ["wiki/signals/2026-05-30-claude-opus-4-8-launch-and-prompting-shift", "wiki/signals/2026-05-30-claude-opus-4-8-detailed-harnessing", "wiki/signals/2026-05-30-dynamic-workflow-harness"], "status": "draft"}
+{"id": "Q56", "type": "global", "q": "AI가 일하는 사람의 심리에 주는 부담을 다룬 문서들", "gold": ["wiki/concepts/decision-fatigue", "wiki/signals/2026-09-21-engagement-collapse-cognitive-load", "wiki/signals/2026-07-24-cognitive-offloading-skill-decay", "wiki/concepts/ai-adoption-psychological-contract"], "status": "draft"}
+{"id": "Q57", "type": "global", "q": "csp-brain 지식 시스템의 구조와 운영 원칙", "gold": ["wiki/concepts/csp-brain-system", "wiki/frameworks/protocols", "wiki/frameworks/compiled-truth-timeline", "wiki/frameworks/7-layer-architecture"], "status": "draft"}
+{"id": "Q58", "type": "global", "q": "9월 브리핑에서 신뢰의 비대칭성은 어떻게 다뤄졌나", "gold": ["wiki/signals/BRIEFING_HR-TECH_2026-09-10", "wiki/signals/BRIEFING_HR-TECH_2026-09-13", "wiki/signals/hr-tech/2026-07-30-agentic-adoption"], "status": "draft"}
+{"id": "Q59", "type": "global", "q": "에이전트 오케스트레이션으로의 전환을 다룬 신호들", "gold": ["wiki/signals/2026-06-22-agentic-orchestration-shift", "wiki/signals/2026-07-06-dawn-of-hr-superagents", "wiki/signals/2026-05-30-dynamic-workflow-harness"], "status": "draft"}
+{"id": "Q60", "type": "global", "q": "투자와 자본 흐름에 관한 기록", "gold": ["wiki/signals/2026-08-10-capital-flow-market-neutral", "wiki/signals/2026-05-30-hs-top-failure-long-strategy", "wiki/concepts/failed-pattern-trading", "wiki/concepts/economic-freedom"], "status": "draft"}
