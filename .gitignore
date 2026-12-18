@@ -80,3 +80,7 @@ projects/worldmonitor/
 # 텔레그램 수집 offset (daily-brain.yml collect-analyze 가 커밋해야 다음 실행이 이어진다)
 # 위의 "*.json" 규칙이 이 파일을 막아 두었으므로 이 파일 하나만 예외로 푼다.
 !_ops/state/telegram_offset.json
+
+# 지식 관제탑 공개 자료 (2026-12-18). atlas-local.json 은 비공개라 *.json 규칙으로 막아 둔다
+!/atlas.json
+!_ops/web/atlas.json

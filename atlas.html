@@ -1,0 +1,1943 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>CSP 지식 관제탑</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    />
+    <style>
+      /* 지식 관제탑: 상단 = 세 줄 + 신호등 4개(한눈 판단), 아래 = 흐름·내용·행동 탭(자세히 보기).
+   자료는 knowledge_atlas.py 가 만든 atlas.json(공개)·atlas-local.json(내 컴퓨터 전용)을 5분마다 다시 읽는다. */
+      :root {
+        --bg: #f4f4f1;
+        --surface: #fcfcfb;
+        --ink: #0b0b0b;
+        --ink-2: #52514e;
+        --muted: #7c7a74;
+        --grid: #e1e0d9;
+        --axis: #c3c2b7;
+        --line: #d6d5ce;
+        --warn: #b3540f;
+        --wiki: #2a78d6;
+        --prod: #eb6834;
+        --t1: #2a78d6;
+        --t2: #eb6834;
+        --t3: #1baf7a;
+        --t4: #eda100;
+        --t5: #e87ba4;
+        --t6: #008300;
+        --t7: #6250d6;
+        --h0: #f0efec;
+        --h1: #cde2fb;
+        --h2: #9ec5f4;
+        --h3: #6da7ec;
+        --h4: #3987e5;
+        --h5: #1c5cab;
+        --h6: #0d366b;
+        --seq-1: #86b6ef;
+        --seq-2: #5598e7;
+        --seq-3: #256abf;
+        --seq-4: #104281;
+        --st-a: #ebeae4;
+        --st-b: #e2e1da;
+        --good: #0ca30c;
+        --good-ink: #1f5a1f;
+        --good-bg: #e3efe3;
+        --mid: #fab219;
+        --mid-ink: #7a5200;
+        --mid-bg: #f6ecd9;
+        --bad: #d03b3b;
+        --bad-ink: #8f2f14;
+        --bad-bg: #f7e2dc;
+        --off-bg: #ebeae4;
+        --off-ink: #7c7a74;
+        --f-body:
+          "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui,
+          sans-serif;
+        --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #0d0d0d;
+          --surface: #1a1a19;
+          --ink: #f0efec;
+          --ink-2: #c3c2b7;
+          --muted: #9a988f;
+          --grid: #2c2c2a;
+          --axis: #383835;
+          --line: #383835;
+          --warn: #ec835a;
+          --wiki: #3987e5;
+          --prod: #d95926;
+          --t1: #3987e5;
+          --t2: #d95926;
+          --t3: #199e70;
+          --t4: #c98500;
+          --t5: #d55181;
+          --t6: #008300;
+          --t7: #9085e9;
+          --h0: #232321;
+          --h1: #10294a;
+          --h2: #163d6e;
+          --h3: #1c5cab;
+          --h4: #2a78d6;
+          --h5: #5598e7;
+          --h6: #9ec5f4;
+          --seq-1: #184f95;
+          --seq-2: #256abf;
+          --seq-3: #3987e5;
+          --seq-4: #86b6ef;
+          --st-a: #22221f;
+          --st-b: #2a2a27;
+          --good-ink: #8fd08f;
+          --good-bg: #1c2e1c;
+          --mid-ink: #e8c27a;
+          --mid-bg: #33291a;
+          --bad-ink: #f0a58c;
+          --bad-bg: #3a2019;
+          --off-bg: #262624;
+          --off-ink: #9a988f;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #0d0d0d;
+        --surface: #1a1a19;
+        --ink: #f0efec;
+        --ink-2: #c3c2b7;
+        --muted: #9a988f;
+        --grid: #2c2c2a;
+        --axis: #383835;
+        --line: #383835;
+        --warn: #ec835a;
+        --wiki: #3987e5;
+        --prod: #d95926;
+        --t1: #3987e5;
+        --t2: #d95926;
+        --t3: #199e70;
+        --t4: #c98500;
+        --t5: #d55181;
+        --t6: #008300;
+        --t7: #9085e9;
+        --h0: #232321;
+        --h1: #10294a;
+        --h2: #163d6e;
+        --h3: #1c5cab;
+        --h4: #2a78d6;
+        --h5: #5598e7;
+        --h6: #9ec5f4;
+        --seq-1: #184f95;
+        --seq-2: #256abf;
+        --seq-3: #3987e5;
+        --seq-4: #86b6ef;
+        --st-a: #22221f;
+        --st-b: #2a2a27;
+        --good-ink: #8fd08f;
+        --good-bg: #1c2e1c;
+        --mid-ink: #e8c27a;
+        --mid-bg: #33291a;
+        --bad-ink: #f0a58c;
+        --bad-bg: #3a2019;
+        --off-bg: #262624;
+        --off-ink: #9a988f;
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--f-body);
+        font-size: 15px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding-block: 28px 56px;
+        padding-left: max(16px, env(safe-area-inset-left, 0px));
+        padding-right: max(16px, env(safe-area-inset-right, 0px));
+        display: grid;
+        gap: 22px;
+      }
+      header.top {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        align-items: baseline;
+        justify-content: space-between;
+      }
+      h1 {
+        font-size: clamp(24px, 4vw, 32px);
+        margin: 0;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .meta {
+        font-family: var(--f-mono);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .meta b {
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .three {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 16px 18px;
+        display: grid;
+        gap: 6px;
+      }
+      .three .lbl {
+        font-size: 12px;
+        color: var(--muted);
+        letter-spacing: 0.06em;
+      }
+      .three p {
+        margin: 0;
+        font-size: 15.5px;
+      }
+      .lamps {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+      }
+      @media (max-width: 720px) {
+        .lamps {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      .lamp {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 12px 14px;
+        display: grid;
+        gap: 4px;
+        min-width: 0;
+      }
+      .lamp .head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        flex: none;
+      }
+      .lamp .state {
+        font-size: 12px;
+        font-weight: 600;
+        padding: 1px 8px;
+        border-radius: 999px;
+        margin-left: auto;
+      }
+      .lamp .detail {
+        font-size: 13px;
+        color: var(--ink-2);
+        min-width: 0;
+      }
+      .green .dot {
+        background: var(--good);
+      }
+      .green .state {
+        background: var(--good-bg);
+        color: var(--good-ink);
+      }
+      .yellow .dot {
+        background: var(--mid);
+      }
+      .yellow .state {
+        background: var(--mid-bg);
+        color: var(--mid-ink);
+      }
+      .red .dot {
+        background: var(--bad);
+      }
+      .red .state {
+        background: var(--bad-bg);
+        color: var(--bad-ink);
+      }
+      .gray .dot {
+        background: var(--axis);
+      }
+      .gray .state {
+        background: var(--off-bg);
+        color: var(--off-ink);
+      }
+      nav.tabs {
+        display: flex;
+        gap: 4px;
+        border-bottom: 1px solid var(--line);
+      }
+      nav.tabs button {
+        font: inherit;
+        font-weight: 500;
+        background: none;
+        border: 0;
+        border-bottom: 2px solid transparent;
+        padding: 8px 14px;
+        color: var(--ink-2);
+        cursor: pointer;
+      }
+      nav.tabs button[aria-selected="true"] {
+        color: var(--ink);
+        border-bottom-color: var(--wiki);
+      }
+      nav.tabs button:focus-visible {
+        outline: 2px solid var(--wiki);
+        outline-offset: 2px;
+      }
+      .panel {
+        display: grid;
+        gap: 18px;
+      }
+      .grid2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      @media (max-width: 760px) {
+        .grid2 {
+          grid-template-columns: 1fr;
+        }
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 14px 14px 10px;
+        min-width: 0;
+        display: grid;
+        gap: 8px;
+        align-content: start;
+      }
+      .card h2 {
+        font-size: 15.5px;
+        margin: 0;
+        font-weight: 600;
+      }
+      .card .take {
+        font-size: 13px;
+        color: var(--ink-2);
+        margin: 0;
+      }
+      .card .cap {
+        font-size: 12px;
+        color: var(--muted);
+        margin: 0;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+      }
+      svg text {
+        font-family: var(--f-body);
+        font-size: 11px;
+        fill: var(--muted);
+      }
+      svg .lbl {
+        fill: var(--ink-2);
+        font-size: 11.5px;
+      }
+      svg .val {
+        fill: var(--ink);
+        font-family: var(--f-mono);
+        font-size: 11px;
+        font-weight: 500;
+      }
+      svg .gridl {
+        stroke: var(--grid);
+        stroke-width: 1;
+      }
+      svg .base {
+        stroke: var(--axis);
+        stroke-width: 1;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        font-size: 12px;
+        color: var(--ink-2);
+      }
+      .legend i {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 2px;
+        margin-right: 5px;
+        vertical-align: -1px;
+      }
+      .heatwrap {
+        overflow-x: auto;
+      }
+      table.heat {
+        border-collapse: separate;
+        border-spacing: 2px;
+        font-size: 12px;
+        width: 100%;
+        min-width: 600px;
+      }
+      table.heat th {
+        font-weight: 500;
+        color: var(--muted);
+        text-align: center;
+        padding: 3px;
+      }
+      table.heat th.kw {
+        text-align: left;
+        color: var(--ink-2);
+        white-space: nowrap;
+        padding-right: 8px;
+      }
+      table.heat td.c {
+        text-align: center;
+        font-family: var(--f-mono);
+        border-radius: 3px;
+        padding: 5px 3px;
+        min-width: 44px;
+      }
+      table.heat td.w {
+        padding-left: 8px;
+        white-space: nowrap;
+      }
+      table.heat tr.group td {
+        padding-top: 8px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .chip {
+        display: inline-block;
+        font-size: 11px;
+        padding: 1px 8px;
+        border-radius: 999px;
+        font-weight: 500;
+      }
+      .chip.ok {
+        background: var(--good-bg);
+        color: var(--good-ink);
+      }
+      .chip.mid {
+        background: var(--mid-bg);
+        color: var(--mid-ink);
+      }
+      .chip.no {
+        background: var(--bad-bg);
+        color: var(--bad-ink);
+      }
+      .list {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .list li {
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 9px 12px;
+        font-size: 13.5px;
+        display: grid;
+        gap: 2px;
+      }
+      .list .sub {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .list .num {
+        font-family: var(--f-mono);
+      }
+      .empty {
+        font-size: 13px;
+        color: var(--muted);
+        padding: 6px 0;
+      }
+      .hub {
+        display: grid;
+        grid-template-columns: minmax(0, 230px) 1fr 34px;
+        gap: 8px;
+        align-items: center;
+        font-size: 13px;
+      }
+      .hub .nm {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .hub .nm i {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 2px;
+        margin-right: 6px;
+      }
+      .hub .bar {
+        height: 10px;
+        border-radius: 0 3px 3px 0;
+      }
+      .hub .n {
+        font-family: var(--f-mono);
+        font-size: 12px;
+        color: var(--ink-2);
+        text-align: right;
+      }
+      table.jobs {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 12.5px;
+      }
+      table.jobs td {
+        padding: 5px 6px;
+        border-bottom: 1px solid var(--grid);
+        vertical-align: top;
+      }
+      table.jobs td.s {
+        white-space: nowrap;
+      }
+      .tablewrap {
+        overflow-x: auto;
+      }
+      .notice {
+        font-size: 13px;
+        color: var(--ink-2);
+        background: var(--off-bg);
+        border-radius: 5px;
+        padding: 9px 12px;
+      }
+      .err {
+        font-size: 13.5px;
+        color: var(--bad-ink);
+        background: var(--bad-bg);
+        border-radius: 5px;
+        padding: 10px 12px;
+      }
+      footer {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      #tip {
+        position: fixed;
+        pointer-events: none;
+        background: var(--ink);
+        color: var(--surface);
+        font-size: 12px;
+        line-height: 1.45;
+        padding: 6px 9px;
+        border-radius: 5px;
+        max-width: 260px;
+        z-index: 9;
+        opacity: 0;
+        transition: opacity 0.08s;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #tip {
+          transition: none;
+        }
+      }
+      .hit {
+        fill: transparent;
+      }
+      [hidden] {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <h1>CSP 지식 관제탑</h1>
+        <div class="meta">
+          자료 계산 <b id="m-gen">—</b> · 화면 확인 <b id="m-check">—</b> ·
+          5분마다 다시 읽음
+        </div>
+      </header>
+      <div id="err" class="err" hidden></div>
+
+      <section class="three" aria-label="오늘의 세 줄">
+        <div class="lbl">오늘의 세 줄</div>
+        <div id="lines"><p>자료를 불러오는 중이다.</p></div>
+      </section>
+
+      <section class="lamps" aria-label="신호등">
+        <div class="lamp gray" id="l-collect">
+          <div class="head">
+            <span class="dot"></span>수집<span class="state">—</span>
+          </div>
+          <div class="detail">오늘 재료가 다 들어왔나</div>
+        </div>
+        <div class="lamp gray" id="l-digest">
+          <div class="head">
+            <span class="dot"></span>소화<span class="state">—</span>
+          </div>
+          <div class="detail">위키가 움직이고 있나</div>
+        </div>
+        <div class="lamp gray" id="l-approval">
+          <div class="head">
+            <span class="dot"></span>결재<span class="state">—</span>
+          </div>
+          <div class="detail">결재할 것이 쌓였나</div>
+        </div>
+        <div class="lamp gray" id="l-health">
+          <div class="head">
+            <span class="dot"></span>건강<span class="state">—</span>
+          </div>
+          <div class="detail">위키가 늙어 가고 있나</div>
+        </div>
+      </section>
+
+      <nav class="tabs" role="tablist">
+        <button
+          role="tab"
+          id="tab-flow"
+          aria-controls="p-flow"
+          aria-selected="true"
+        >
+          흐름
+        </button>
+        <button
+          role="tab"
+          id="tab-content"
+          aria-controls="p-content"
+          aria-selected="false"
+        >
+          내용
+        </button>
+        <button
+          role="tab"
+          id="tab-action"
+          aria-controls="p-action"
+          aria-selected="false"
+        >
+          행동
+        </button>
+      </nav>
+
+      <section
+        class="panel"
+        id="p-flow"
+        role="tabpanel"
+        aria-labelledby="tab-flow"
+      >
+        <div class="card">
+          <h2>위키 누적 문서 수</h2>
+          <p class="take">월말 기준. 배경 띠는 위키의 시기(지층)다.</p>
+          <svg id="c-cum" viewBox="0 0 900 260"></svg>
+        </div>
+        <div class="card">
+          <h2>재료와 소화</h2>
+          <div class="legend">
+            <span
+              ><i style="background: var(--wiki)"></i>위키 변경 (새로 쓰기 +
+              고쳐 쓰기)</span
+            ><span><i style="background: var(--prod)"></i>새 브리핑·성찰</span>
+          </div>
+          <svg id="c-gap" viewBox="0 0 900 250"></svg>
+          <p class="cap">
+            브리핑·성찰은 파일 이름의 작성일 기준. 이번 달은 오늘까지.
+          </p>
+        </div>
+        <div class="card">
+          <h2>주별 위키 활동</h2>
+          <p class="take">
+            세 주 이상 연속으로 0건인 구간은 주황 선으로 표시한다.
+          </p>
+          <svg id="c-week" viewBox="0 0 900 230"></svg>
+        </div>
+        <div class="grid2">
+          <div class="card">
+            <h2>마지막 손질 이후 경과</h2>
+            <svg id="c-age" viewBox="0 0 440 200"></svg>
+            <p class="cap" id="cap-age"></p>
+          </div>
+          <div class="card">
+            <h2>건강 점수 · 오래된 문서 수 (최근 60일)</h2>
+            <svg id="h-health" viewBox="0 0 440 120"></svg
+            ><svg id="h-stale" viewBox="0 0 440 120"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="panel"
+        id="p-content"
+        role="tabpanel"
+        aria-labelledby="tab-content"
+        hidden
+      >
+        <div class="card">
+          <h2>지층마다 주인공 테마</h2>
+          <div class="legend" id="lg-theme"></div>
+          <svg id="c-strata" viewBox="0 0 900 300"></svg>
+        </div>
+        <div class="card">
+          <h2>재료가 말하는 것 대 위키에 남은 것</h2>
+          <div class="legend">
+            <span
+              ><svg
+                width="12"
+                height="12"
+                style="
+                  width: 12px;
+                  display: inline;
+                  vertical-align: -1px;
+                  margin-right: 5px;
+                "
+              >
+                <circle
+                  cx="6"
+                  cy="6"
+                  r="4.5"
+                  fill="var(--surface)"
+                  stroke="var(--ink-2)"
+                  stroke-width="2"
+                /></svg
+              >브리핑 본문 비중</span
+            ><span
+              ><svg
+                width="12"
+                height="12"
+                style="
+                  width: 12px;
+                  display: inline;
+                  vertical-align: -1px;
+                  margin-right: 5px;
+                "
+              >
+                <circle cx="6" cy="6" r="5" fill="var(--ink-2)" /></svg
+              >위키 새 문서 비중 (브리핑 시작 이후)</span
+            >
+          </div>
+          <svg id="c-dumb" viewBox="0 0 900 290"></svg>
+        </div>
+        <div class="card">
+          <h2>어휘 흐름 (브리핑 한 편당 평균 등장 횟수)</h2>
+          <div class="heatwrap">
+            <table class="heat" id="heat">
+              <thead>
+                <tr>
+                  <th class="kw">어휘</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="cap">
+            위키 반영: <span class="chip ok">개념 문서 있음</span> ·
+            <span class="chip mid">언급만</span> 본문에만 등장 ·
+            <span class="chip no">거의 없음</span> 두 편 이하
+          </p>
+        </div>
+        <div class="grid2">
+          <div class="card">
+            <h2>테마 연결 지도</h2>
+            <svg id="c-net" viewBox="-70 0 580 400"></svg>
+            <p class="cap">
+              원 크기 = 문서 수, 선 굵기 = 두 테마 사이 링크 수(15건 미만 생략).
+            </p>
+          </div>
+          <div class="card">
+            <h2>중심 개념 (링크를 많이 받는 문서)</h2>
+            <div id="hubs" style="display: grid; gap: 6px"></div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="panel"
+        id="p-action"
+        role="tabpanel"
+        aria-labelledby="tab-action"
+        hidden
+      >
+        <div class="grid2">
+          <div class="card">
+            <h2>개념 후보</h2>
+            <p class="take">
+              최근 4주 브리핑에서 급등했는데 위키에 개념 문서가 없는 어휘다.
+              금요일 결재 때 개념 문서 초안 후보로 본다.
+            </p>
+            <ul class="list" id="cands"></ul>
+          </div>
+          <div class="card">
+            <h2>재소화 큐</h2>
+            <p class="take">
+              많이 기대는 중심 문서인데 6주 넘게 손대지 않은 것. 위에서부터 다시
+              손본다.
+            </p>
+            <ul class="list" id="reheat"></ul>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="card">
+            <h2>결재 대기</h2>
+            <div id="approvals"></div>
+          </div>
+          <div class="card">
+            <h2>예약 작업 상태</h2>
+            <div id="jobs"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        공개 화면에는 지식의 흐름과 테마만 보인다. 수집·결재 신호등과 예약 작업
+        상태는 내 컴퓨터(localhost:8080/atlas.html)에서만 보인다. 계산:
+        _ops/scripts/knowledge_atlas.py · 기준: _ops/scripts/atlas_themes.py
+      </footer>
+    </div>
+    <div id="tip" role="status" aria-live="polite"></div>
+
+    <script>
+      (function () {
+        "use strict";
+        const NS = "http://www.w3.org/2000/svg";
+        const REFRESH_MS = 5 * 60 * 1000;
+        const STATE_TXT = {
+          green: "양호",
+          yellow: "주의",
+          red: "경보",
+          gray: "로컬 전용",
+        };
+        const esc = (s) =>
+          String(s == null ? "" : s).replace(
+            /[&<>"']/g,
+            (c) =>
+              ({
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#39;",
+              })[c],
+          );
+        const el = (t, a, p, x) => {
+          const e = document.createElementNS(NS, t);
+          for (const k in a) e.setAttribute(k, a[k]);
+          if (x != null) e.textContent = x;
+          if (p) p.appendChild(e);
+          return e;
+        };
+        const clear = (id) => {
+          const s = document.getElementById(id);
+          while (s.firstChild) s.removeChild(s.firstChild);
+          return s;
+        };
+        const tip = document.getElementById("tip");
+        const bind = (n, h) => {
+          n.addEventListener("pointermove", (e) => {
+            tip.innerHTML = h;
+            tip.style.opacity = 1;
+            const w = tip.offsetWidth;
+            let x = e.clientX + 14;
+            if (x + w > innerWidth - 8) x = e.clientX - w - 14;
+            tip.style.left = x + "px";
+            tip.style.top = e.clientY + 14 + "px";
+          });
+          n.addEventListener("pointerleave", () => (tip.style.opacity = 0));
+        };
+        const mlabel = (m) => +m.slice(5) + "월";
+        const bar = (p, x, y, w, h, fill) => {
+          if (h <= 0) return null;
+          const r = Math.min(3, w / 2, h);
+          return el(
+            "path",
+            {
+              d: `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`,
+              fill,
+            },
+            p,
+          );
+        };
+        const niceMax = (v) => {
+          const s = [
+            10, 20, 30, 40, 50, 60, 80, 100, 120, 150, 200, 300, 400, 500,
+          ];
+          return s.find((x) => x >= v) || Math.ceil(v / 100) * 100;
+        };
+        function yAxis(s, L, R, T, B, max, ticks) {
+          // 최대값을 딱 떨어지게 나누는 눈금 수(3~5칸)를 고른다 — 67, 113 같은 어색한 눈금을 피한다
+          ticks = [4, 3, 5].find((t) => Number.isInteger(max / t) && (max / t) % 5 === 0) || ticks;
+          for (let i = 0; i <= ticks; i++) {
+            const v = (max * i) / ticks,
+              y = B - ((B - T) * i) / ticks;
+            el(
+              "line",
+              { x1: L, x2: R, y1: y, y2: y, class: i ? "gridl" : "base" },
+              s,
+            );
+            el(
+              "text",
+              { x: L - 7, y: y + 4, "text-anchor": "end" },
+              s,
+              Math.round(v),
+            );
+          }
+        }
+
+        // 탭
+        const tabs = [
+          ["tab-flow", "p-flow"],
+          ["tab-content", "p-content"],
+          ["tab-action", "p-action"],
+        ];
+        function show(i) {
+          tabs.forEach(([t, p], k) => {
+            document.getElementById(t).setAttribute("aria-selected", k === i);
+            document.getElementById(p).hidden = k !== i;
+          });
+          try {
+            localStorage.setItem("atlas-tab", i);
+          } catch (e) {}
+        }
+        tabs.forEach(([t], i) =>
+          document.getElementById(t).addEventListener("click", () => show(i)),
+        );
+        let start = 0;
+        try {
+          start = +(localStorage.getItem("atlas-tab") || 0);
+        } catch (e) {}
+        if (location.hash === "#content") start = 1;
+        if (location.hash === "#action") start = 2;
+        show(start);
+
+        function setLamp(id, state, detail) {
+          const n = document.getElementById(id);
+          n.className = "lamp " + state;
+          n.querySelector(".state").textContent = STATE_TXT[state] || state;
+          n.querySelector(".detail").textContent = detail;
+        }
+
+        // ---------------- 흐름 ----------------
+        function drawFlow(F) {
+          const months = F.months;
+          // 누적 + 지층 띠
+          (function () {
+            const s = clear("c-cum"),
+              L = 44,
+              R = 880,
+              T = 24,
+              B = 226,
+              max = niceMax(Math.max(...F.cum) * 1.1);
+            const n = months.length,
+              slot = (R - L) / n,
+              xs = (i) => L + slot * (i + 0.5),
+              ys = (v) => B - ((B - T) * v) / max;
+            const pos = (d) => {
+              const i = months.indexOf(d.slice(0, 7));
+              if (i < 0) return d < months[0] + "-01" ? 0 : n;
+              const dim = new Date(+d.slice(0, 4), +d.slice(5, 7), 0).getDate();
+              return i + (+d.slice(8, 10) - 1) / dim;
+            };
+            F.strata.forEach((st, k) => {
+              const a = Math.max(0, pos(st[1])),
+                b = st[2] ? Math.min(n, pos(st[2]) + 1 / 30) : n;
+              if (b <= a) return;
+              const x0 = L + slot * a,
+                x1 = L + slot * b;
+              el(
+                "rect",
+                {
+                  x: x0,
+                  y: T - 18,
+                  width: x1 - x0,
+                  height: B - T + 18,
+                  fill: k % 2 ? "var(--st-b)" : "var(--st-a)",
+                  opacity: 0.75,
+                },
+                s,
+              );
+              const lab = el(
+                "text",
+                { x: x0 + 4, y: T - 5, class: "lbl" },
+                s,
+                st[0].split(" ")[0],
+              );
+              bind(
+                el(
+                  "rect",
+                  {
+                    x: x0,
+                    y: T - 18,
+                    width: x1 - x0,
+                    height: 16,
+                    class: "hit",
+                  },
+                  s,
+                ),
+                esc(st[0]) + "<br>" + esc(st[1]) + " ~ " + esc(st[2] || "지금"),
+              );
+            });
+            yAxis(s, L, R, T, B, max, 3);
+            months.forEach((m, i) =>
+              el(
+                "text",
+                { x: xs(i), y: B + 16, "text-anchor": "middle" },
+                s,
+                mlabel(m),
+              ),
+            );
+            let d = "";
+            F.cum.forEach(
+              (v, i) => (d += (i ? "L" : "M") + xs(i) + "," + ys(v)),
+            );
+            el(
+              "path",
+              {
+                d: d + `L${xs(n - 1)},${B}L${xs(0)},${B}Z`,
+                fill: "var(--wiki)",
+                opacity: 0.12,
+              },
+              s,
+            );
+            el(
+              "path",
+              { d, fill: "none", stroke: "var(--wiki)", "stroke-width": 2 },
+              s,
+            );
+            F.cum.forEach((v, i) => {
+              const last = i === n - 1;
+              el(
+                "circle",
+                {
+                  cx: xs(i),
+                  cy: ys(v),
+                  r: last ? 5 : 3.2,
+                  fill: "var(--wiki)",
+                  stroke: "var(--surface)",
+                  "stroke-width": 2,
+                },
+                s,
+              );
+              if (last)
+                el(
+                  "text",
+                  {
+                    x: xs(i),
+                    y: ys(v) - 11,
+                    "text-anchor": "middle",
+                    class: "val",
+                  },
+                  s,
+                  v + "편",
+                );
+              bind(
+                el(
+                  "rect",
+                  {
+                    x: xs(i) - slot / 2,
+                    y: T,
+                    width: slot,
+                    height: B - T,
+                    class: "hit",
+                  },
+                  s,
+                ),
+                `<b>${mlabel(months[i])} 말</b><br>누적 ${v}편 · 새 문서 ${F.wiki_add[i]}편`,
+              );
+            });
+          })();
+          // 재료와 소화
+          (function () {
+            const s = clear("c-gap"),
+              L = 44,
+              R = 880,
+              T = 14,
+              B = 216;
+            const w = F.wiki_add.map((v, i) => v + F.wiki_mod[i]),
+              p = F.briefing.map((v, i) => v + F.reflect[i]);
+            const max = niceMax(Math.max(...w, ...p) * 1.08);
+            yAxis(s, L, R, T, B, max, 4);
+            const n = months.length,
+              slot = (R - L) / n,
+              bw = Math.min(24, slot * 0.32);
+            months.forEach((m, i) => {
+              const cx = L + slot * (i + 0.5),
+                hw = ((B - T) * w[i]) / max,
+                hp = ((B - T) * p[i]) / max;
+              bar(s, cx - bw - 1, B - hw, bw, hw, "var(--wiki)");
+              bar(s, cx + 1, B - hp, bw, hp, "var(--prod)");
+              el(
+                "text",
+                { x: cx, y: B + 16, "text-anchor": "middle" },
+                s,
+                mlabel(m),
+              );
+              if (i >= n - 4) {
+                el(
+                  "text",
+                  {
+                    x: cx - bw / 2 - 1,
+                    y: B - hw - 5,
+                    "text-anchor": "middle",
+                    class: "val",
+                  },
+                  s,
+                  w[i],
+                );
+                el(
+                  "text",
+                  {
+                    x: cx + bw / 2 + 1,
+                    y: B - hp - 5,
+                    "text-anchor": "middle",
+                    class: "val",
+                  },
+                  s,
+                  p[i],
+                );
+              }
+              bind(
+                el(
+                  "rect",
+                  {
+                    x: cx - slot / 2,
+                    y: T,
+                    width: slot,
+                    height: B - T,
+                    class: "hit",
+                  },
+                  s,
+                ),
+                `<b>${mlabel(m)}</b><br>위키 변경 ${w[i]}건 (새 ${F.wiki_add[i]} · 고침 ${F.wiki_mod[i]})<br>새 브리핑 ${F.briefing[i]}편 · 새 성찰 ${F.reflect[i]}편`,
+              );
+            });
+          })();
+          // 주별
+          (function () {
+            const s = clear("c-week"),
+              L = 40,
+              R = 884,
+              T = 14,
+              B = 196;
+            const W = F.weeks,
+              tot = W.map((w) => w[1] + w[2]);
+            const max = niceMax(Math.max(...tot, 10) * 1.05);
+            yAxis(s, L, R, T, B, max, 4);
+            const slot = (R - L) / W.length,
+              bw = Math.max(3, slot - 3);
+            W.forEach((w, i) => {
+              const x = L + slot * i + (slot - bw) / 2,
+                h = ((B - T) * tot[i]) / max;
+              bar(s, x, B - h, bw, h, "var(--wiki)");
+              if (w[0].slice(8, 10) <= "07")
+                el(
+                  "text",
+                  { x: x + bw / 2, y: B + 16, "text-anchor": "middle" },
+                  s,
+                  mlabel(w[0].slice(0, 7)),
+                );
+              bind(
+                el(
+                  "rect",
+                  {
+                    x: L + slot * i,
+                    y: T,
+                    width: slot,
+                    height: B - T,
+                    class: "hit",
+                  },
+                  s,
+                ),
+                `<b>${w[0].slice(5).replace("-", "/")} 주</b><br>위키 변경 ${tot[i]}건 (새 ${w[1]} · 고침 ${w[2]})`,
+              );
+            });
+            let i = 0;
+            while (i < W.length) {
+              if (tot[i] === 0) {
+                let j = i;
+                while (j < W.length && tot[j] === 0) j++;
+                if (j - i >= 3) {
+                  const x0 = L + slot * i,
+                    x1 = L + slot * j;
+                  el(
+                    "line",
+                    {
+                      x1: x0 + 2,
+                      x2: x1 - 2,
+                      y1: B - 6,
+                      y2: B - 6,
+                      stroke: "var(--warn)",
+                      "stroke-width": 2,
+                    },
+                    s,
+                  );
+                  el(
+                    "text",
+                    {
+                      x: (x0 + x1) / 2,
+                      y: B - 11,
+                      "text-anchor": "middle",
+                      style: "fill:var(--warn)",
+                    },
+                    s,
+                    j - i + "주 0건",
+                  );
+                }
+                i = j;
+              } else i++;
+            }
+          })();
+          // 노화
+          (function () {
+            const s = clear("c-age"),
+              L = 86,
+              R = 380,
+              T = 6,
+              rh = 28,
+              g = 8;
+            const cols = [
+              "var(--seq-1)",
+              "var(--seq-1)",
+              "var(--seq-2)",
+              "var(--seq-3)",
+              "var(--seq-4)",
+            ];
+            const max = Math.max(...F.aging.map((a) => a[1]), 1);
+            F.aging.forEach((a, i) => {
+              const y = T + i * (rh + g),
+                w = ((R - L) * a[1]) / max;
+              el(
+                "text",
+                {
+                  x: L - 8,
+                  y: y + rh / 2 + 4,
+                  "text-anchor": "end",
+                  class: "lbl",
+                },
+                s,
+                a[0],
+              );
+              if (w > 0)
+                el(
+                  "path",
+                  {
+                    d: `M${L},${y}H${L + w - 3}Q${L + w},${y} ${L + w},${y + 3}V${y + rh - 3}Q${L + w},${y + rh} ${L + w - 3},${y + rh}H${L}Z`,
+                    fill: cols[i],
+                  },
+                  s,
+                );
+              el(
+                "text",
+                { x: L + w + 6, y: y + rh / 2 + 4, class: "val" },
+                s,
+                a[1] + "편",
+              );
+              bind(
+                el(
+                  "rect",
+                  { x: L, y, width: R - L, height: rh, class: "hit" },
+                  s,
+                ),
+                `마지막 손질 후 ${esc(a[0])}: ${a[1]}편`,
+              );
+            });
+            document.getElementById("cap-age").textContent =
+              `목차 문서 제외. 만들어진 뒤 한 번도 고쳐지지 않은 문서 ${F.never_edited}편.`;
+          })();
+          // 건강
+          function hline(id, idx, label) {
+            const s = clear(id),
+              L = 30,
+              R = 420,
+              T = 16,
+              B = 96,
+              H = F.hist;
+            if (!H.length) return;
+            const vals = H.map((h) => h[idx]);
+            let lo = Math.min(...vals),
+              hi = Math.max(...vals);
+            lo = Math.floor(lo - 2);
+            hi = Math.ceil(hi + 2);
+            const xs = (i) => L + ((R - L) * i) / Math.max(H.length - 1, 1),
+              ys = (v) => B - ((B - T) * (v - lo)) / (hi - lo);
+            el("line", { x1: L, x2: R, y1: B, y2: B, class: "base" }, s);
+            el("line", { x1: L, x2: R, y1: T, y2: T, class: "gridl" }, s);
+            el("text", { x: L - 6, y: B + 4, "text-anchor": "end" }, s, lo);
+            el("text", { x: L - 6, y: T + 4, "text-anchor": "end" }, s, hi);
+            el("text", { x: L, y: T - 5, class: "lbl" }, s, label);
+            let d = "";
+            H.forEach(
+              (h, i) => (d += (i ? "L" : "M") + xs(i) + "," + ys(h[idx])),
+            );
+            el(
+              "path",
+              { d, fill: "none", stroke: "var(--wiki)", "stroke-width": 2 },
+              s,
+            );
+            const n = H.length - 1;
+            el(
+              "circle",
+              {
+                cx: xs(n),
+                cy: ys(H[n][idx]),
+                r: 4,
+                fill: "var(--wiki)",
+                stroke: "var(--surface)",
+                "stroke-width": 2,
+              },
+              s,
+            );
+            el(
+              "text",
+              {
+                x: xs(n) - 6,
+                y: ys(H[n][idx]) - 8,
+                "text-anchor": "end",
+                class: "val",
+              },
+              s,
+              H[n][idx],
+            );
+            el(
+              "text",
+              { x: L, y: B + 14 },
+              s,
+              H[0][0].slice(5).replace("-", "/"),
+            );
+            el(
+              "text",
+              { x: R, y: B + 14, "text-anchor": "end" },
+              s,
+              H[n][0].slice(5).replace("-", "/"),
+            );
+            H.forEach((h, i) =>
+              bind(
+                el(
+                  "rect",
+                  {
+                    x: xs(i) - (R - L) / H.length / 2,
+                    y: T,
+                    width: (R - L) / H.length,
+                    height: B - T,
+                    class: "hit",
+                  },
+                  s,
+                ),
+                `${esc(h[0])} · ${label} ${h[idx]}`,
+              ),
+            );
+          }
+          hline("h-health", 1, "건강 점수");
+          hline("h-stale", 2, "6주 넘게 손대지 않은 문서 수");
+        }
+
+        // ---------------- 내용 ----------------
+        function drawContent(C) {
+          const TH = C.themes,
+            COL = TH.map((_, i) => `var(--t${i + 1})`);
+          const lg = document.getElementById("lg-theme");
+          lg.textContent = "";
+          TH.forEach((t, i) => {
+            const sp = document.createElement("span");
+            const ic = document.createElement("i");
+            ic.style.background = COL[i];
+            sp.appendChild(ic);
+            sp.appendChild(document.createTextNode(t));
+            lg.appendChild(sp);
+          });
+          (function () {
+            const s = clear("c-strata"),
+              L = 120,
+              R = 860,
+              T = 6,
+              rh = 34,
+              g = 12;
+            const tots = C.strata.map((k) =>
+              Object.values(C.wiki_st[k] || {}).reduce((a, b) => a + b, 0),
+            );
+            const sc = (R - L - 50) / Math.max(...tots, 1);
+            s.setAttribute(
+              "viewBox",
+              `0 0 900 ${T + C.strata.length * (rh + g)}`,
+            );
+            C.strata.forEach((k, r) => {
+              const y = T + r * (rh + g);
+              el(
+                "text",
+                {
+                  x: L - 10,
+                  y: y + rh / 2 + 4,
+                  "text-anchor": "end",
+                  class: "lbl",
+                },
+                s,
+                k,
+              );
+              let x = L;
+              TH.forEach((t, i) => {
+                const v = (C.wiki_st[k] || {})[t] || 0;
+                if (!v) return;
+                const w = v * sc;
+                bind(
+                  el(
+                    "rect",
+                    {
+                      x,
+                      y,
+                      width: Math.max(w - 2, 1),
+                      height: rh,
+                      fill: COL[i],
+                      rx: 1,
+                    },
+                    s,
+                  ),
+                  `<b>${esc(k)}</b><br>${esc(t)}: ${v}편`,
+                );
+                if (w > 22)
+                  el(
+                    "text",
+                    {
+                      x: x + w / 2 - 1,
+                      y: y + rh / 2 + 4,
+                      "text-anchor": "middle",
+                      style:
+                        "fill:#fff;font-family:var(--f-mono);font-size:11px",
+                    },
+                    s,
+                    v,
+                  );
+                x += w;
+              });
+              el(
+                "text",
+                { x: x + 6, y: y + rh / 2 + 4, class: "val" },
+                s,
+                tots[r] ? tots[r] + "편" : "0편",
+              );
+            });
+          })();
+          (function () {
+            const s = clear("c-dumb"),
+              L = 190,
+              R = 860,
+              T = 22,
+              rh = 36;
+            const rows = TH.map((t, i) => ({
+              t,
+              i,
+              b: C.brief_share[t] || 0,
+              w: C.wiki_share[t] || 0,
+            })).sort((a, b) => b.b - a.b);
+            const max = niceMax(
+                Math.max(...rows.map((r) => Math.max(r.b, r.w))) * 1.1,
+              ),
+              xs = (v) => L + ((R - L) * v) / max;
+            for (let k = 0; k <= 4; k++) {
+              const v = (max * k) / 4;
+              el(
+                "line",
+                {
+                  x1: xs(v),
+                  x2: xs(v),
+                  y1: T - 10,
+                  y2: T + rows.length * rh - 10,
+                  class: k ? "gridl" : "base",
+                },
+                s,
+              );
+              el(
+                "text",
+                {
+                  x: xs(v),
+                  y: T + rows.length * rh + 6,
+                  "text-anchor": "middle",
+                },
+                s,
+                Math.round(v) + "%",
+              );
+            }
+            rows.forEach((r, k) => {
+              const y = T + k * rh + 6;
+              el(
+                "text",
+                { x: L - 12, y: y + 4, "text-anchor": "end", class: "lbl" },
+                s,
+                r.t,
+              );
+              el(
+                "line",
+                {
+                  x1: xs(Math.min(r.b, r.w)),
+                  x2: xs(Math.max(r.b, r.w)),
+                  y1: y,
+                  y2: y,
+                  stroke: COL[r.i],
+                  "stroke-width": 3,
+                  opacity: 0.45,
+                },
+                s,
+              );
+              el(
+                "circle",
+                {
+                  cx: xs(r.b),
+                  cy: y,
+                  r: 6,
+                  fill: "var(--surface)",
+                  stroke: COL[r.i],
+                  "stroke-width": 2.5,
+                },
+                s,
+              );
+              el(
+                "circle",
+                {
+                  cx: xs(r.w),
+                  cy: y,
+                  r: 6.5,
+                  fill: COL[r.i],
+                  stroke: "var(--surface)",
+                  "stroke-width": 2,
+                },
+                s,
+              );
+              el(
+                "text",
+                { x: xs(Math.max(r.b, r.w)) + 12, y: y + 4, class: "val" },
+                s,
+                `${Math.round(r.b)}% → ${Math.round(r.w)}%`,
+              );
+              bind(
+                el(
+                  "rect",
+                  {
+                    x: L,
+                    y: y - rh / 2,
+                    width: R - L,
+                    height: rh,
+                    class: "hit",
+                  },
+                  s,
+                ),
+                `<b>${esc(r.t)}</b><br>브리핑 본문 비중 ${r.b}%<br>위키 새 문서 비중 ${r.w}% (${(C.wiki_new || {})[r.t] || 0}편)`,
+              );
+            });
+          })();
+          (function () {
+            const table = document.getElementById("heat"),
+              hr = table.querySelector("thead tr"),
+              tb = table.querySelector("tbody");
+            while (hr.children.length > 1) hr.removeChild(hr.lastChild);
+            tb.textContent = "";
+            C.heat_months.forEach((m) => {
+              const th = document.createElement("th");
+              th.textContent = mlabel(m);
+              hr.appendChild(th);
+            });
+            const thw = document.createElement("th");
+            thw.textContent = "위키 반영";
+            thw.style.textAlign = "left";
+            hr.appendChild(thw);
+            const steps = [0.05, 1, 2.5, 5, 8, 12],
+              shade = (v) => {
+                let i = 0;
+                while (i < steps.length && v >= steps[i]) i++;
+                return `var(--h${i})`;
+              };
+            C.kw_groups.forEach(([g, kws]) => {
+              const gr = document.createElement("tr");
+              gr.className = "group";
+              const gd = document.createElement("td");
+              gd.colSpan = C.heat_months.length + 2;
+              gd.textContent = g;
+              gr.appendChild(gd);
+              tb.appendChild(gr);
+              kws.forEach((k) => {
+                const tr = document.createElement("tr");
+                const th = document.createElement("th");
+                th.className = "kw";
+                th.textContent = k;
+                tr.appendChild(th);
+                (C.heat[k] || []).forEach((v, i) => {
+                  const td = document.createElement("td");
+                  td.className = "c";
+                  td.textContent = v ? v.toFixed(1) : "·";
+                  td.style.background = shade(v);
+                  td.style.color = v >= 5 ? "#fff" : "var(--ink)";
+                  bind(
+                    td,
+                    `<b>${esc(k)}</b> · ${mlabel(C.heat_months[i])}<br>브리핑 한 편당 ${v}회`,
+                  );
+                  tr.appendChild(td);
+                });
+                const w = C.wiki_kw[k] || { concept: false, mentions: 0 },
+                  td = document.createElement("td");
+                td.className = "w";
+                const sp = document.createElement("span");
+                sp.className =
+                  "chip " + (w.concept ? "ok" : w.mentions > 2 ? "mid" : "no");
+                sp.textContent = w.concept
+                  ? "개념 문서 있음"
+                  : w.mentions > 2
+                    ? `언급만 ${w.mentions}편`
+                    : `거의 없음 (${w.mentions}편)`;
+                td.appendChild(sp);
+                tr.appendChild(td);
+                tb.appendChild(tr);
+              });
+            });
+          })();
+          (function () {
+            const s = clear("c-net"),
+              cx = 220,
+              cy = 196,
+              R = 140,
+              pos = {};
+            TH.forEach((t, i) => {
+              const a = -Math.PI / 2 + (i * 2 * Math.PI) / TH.length;
+              pos[t] = [cx + R * Math.cos(a), cy + R * Math.sin(a)];
+            });
+            C.links
+              .filter(
+                (l) => l[0] !== l[1] && l[2] >= 15 && pos[l[0]] && pos[l[1]],
+              )
+              .sort((a, b) => a[2] - b[2])
+              .forEach(([a, b, c]) => {
+                el(
+                  "line",
+                  {
+                    x1: pos[a][0],
+                    y1: pos[a][1],
+                    x2: pos[b][0],
+                    y2: pos[b][1],
+                    stroke: "var(--axis)",
+                    "stroke-width": 1 + c / 7,
+                    "stroke-linecap": "round",
+                  },
+                  s,
+                );
+                bind(
+                  el(
+                    "line",
+                    {
+                      x1: pos[a][0],
+                      y1: pos[a][1],
+                      x2: pos[b][0],
+                      y2: pos[b][1],
+                      stroke: "transparent",
+                      "stroke-width": 14,
+                    },
+                    s,
+                  ),
+                  `${esc(a)} ↔ ${esc(b)}<br>링크 ${c}건`,
+                );
+                if (c >= 40)
+                  el(
+                    "text",
+                    {
+                      x: (pos[a][0] + pos[b][0]) / 2,
+                      y: (pos[a][1] + pos[b][1]) / 2 - 4,
+                      "text-anchor": "middle",
+                      class: "val",
+                      style:
+                        "paint-order:stroke;stroke:var(--surface);stroke-width:3px",
+                    },
+                    s,
+                    c,
+                  );
+              });
+            TH.forEach((t, i) => {
+              const [x, y] = pos[t],
+                n = C.doc_count[t] || 0,
+                r = 7 + Math.sqrt(n || 1) * 3.2;
+              bind(
+                el(
+                  "circle",
+                  {
+                    cx: x,
+                    cy: y,
+                    r,
+                    fill: COL[i],
+                    stroke: "var(--surface)",
+                    "stroke-width": 2,
+                  },
+                  s,
+                ),
+                `<b>${esc(t)}</b><br>문서 ${n}편`,
+              );
+              const dx = x - cx,
+                side = Math.abs(dx) < 20 ? 0 : dx > 0 ? 1 : -1;
+              el(
+                "text",
+                {
+                  x: side === 0 ? x : x + side * (r + 8),
+                  y: side === 0 ? (y < cy ? y - r - 8 : y + r + 15) : y + 4,
+                  "text-anchor":
+                    side === 0 ? "middle" : side > 0 ? "start" : "end",
+                  class: "lbl",
+                  style:
+                    "paint-order:stroke;stroke:var(--surface);stroke-width:3px",
+                },
+                s,
+                t,
+              );
+              el(
+                "text",
+                {
+                  x,
+                  y: y + 4,
+                  "text-anchor": "middle",
+                  style: "fill:#fff;font-family:var(--f-mono);font-size:11px",
+                },
+                s,
+                n,
+              );
+            });
+          })();
+          (function () {
+            const box = document.getElementById("hubs");
+            box.textContent = "";
+            const max = (C.hubs[0] || [1])[0];
+            C.hubs.forEach(([n, title, theme, born]) => {
+              const i = TH.indexOf(theme);
+              const d = document.createElement("div");
+              d.className = "hub";
+              const nm = document.createElement("div");
+              nm.className = "nm";
+              const ic = document.createElement("i");
+              ic.style.background = COL[i] || "var(--axis)";
+              nm.appendChild(ic);
+              nm.appendChild(document.createTextNode(title));
+              const b = document.createElement("div");
+              b.className = "bar";
+              b.style.width = ((n / max) * 100).toFixed(1) + "%";
+              b.style.background = COL[i] || "var(--axis)";
+              const nn = document.createElement("div");
+              nn.className = "n";
+              nn.textContent = n;
+              d.append(nm, b, nn);
+              bind(
+                d,
+                `<b>${esc(title)}</b><br>${esc(theme)} · 처음 저장 ${esc(born)}<br>링크를 건 문서 ${n}편`,
+              );
+              box.appendChild(d);
+            });
+          })();
+        }
+
+        // ---------------- 행동 ----------------
+        function li(main, sub) {
+          const l = document.createElement("li");
+          const a = document.createElement("div");
+          a.textContent = main;
+          const b = document.createElement("div");
+          b.className = "sub";
+          b.textContent = sub;
+          l.append(a, b);
+          return l;
+        }
+        function drawActions(A, local) {
+          const c = document.getElementById("cands");
+          c.textContent = "";
+          if (!A.candidates.length)
+            c.appendChild(
+              Object.assign(document.createElement("div"), {
+                className: "empty",
+                textContent: "지금은 급등했는데 정의가 빠진 어휘가 없다.",
+              }),
+            );
+          A.candidates.forEach((x) =>
+            c.appendChild(
+              li(
+                x.kw,
+                `최근 4주 브리핑 한 편당 ${x.recent}회 · 앞선 8주 ${x.prior}회 · 위키 언급 ${x.mentions}편, 개념 문서 없음`,
+              ),
+            ),
+          );
+          const r = document.getElementById("reheat");
+          r.textContent = "";
+          if (!A.reheat.length)
+            r.appendChild(
+              Object.assign(document.createElement("div"), {
+                className: "empty",
+                textContent: "6주 넘게 묵은 중심 문서가 없다.",
+              }),
+            );
+          A.reheat.forEach((x) =>
+            r.appendChild(
+              li(
+                x.title,
+                `${x.days}일째 그대로 · 이 문서로 링크를 건 문서 ${x.inbound}편 · ${x.theme}`,
+              ),
+            ),
+          );
+          const ap = document.getElementById("approvals"),
+            jb = document.getElementById("jobs");
+          ap.textContent = "";
+          jb.textContent = "";
+          if (!local) {
+            const n1 = document.createElement("div");
+            n1.className = "notice";
+            n1.textContent =
+              "결재 대기는 내 컴퓨터 화면(localhost:8080/atlas.html)에서만 보인다.";
+            ap.appendChild(n1);
+            const n2 = n1.cloneNode();
+            n2.textContent = "예약 작업 상태는 내 컴퓨터 화면에서만 보인다.";
+            jb.appendChild(n2);
+            return;
+          }
+          if (!local.waiting.length)
+            ap.appendChild(
+              Object.assign(document.createElement("div"), {
+                className: "empty",
+                textContent: "결재를 기다리는 초안이 없다.",
+              }),
+            );
+          else {
+            const ul = document.createElement("ul");
+            ul.className = "list";
+            local.waiting.forEach((w) =>
+              ul.appendChild(
+                li(
+                  `${w.day} 초안 · 적용 가능 ${w.applicable}건`,
+                  `${w.age}일째 대기 · 금요일 결재 시간에 처리`,
+                ),
+              ),
+            );
+            ap.appendChild(ul);
+          }
+          const wrap = document.createElement("div");
+          wrap.className = "tablewrap";
+          const t = document.createElement("table");
+          t.className = "jobs";
+          local.jobs.forEach((j) => {
+            const tr = document.createElement("tr");
+            const st = j.status && j.status !== "ok" ? "red" : "green";
+            const a = document.createElement("td");
+            a.className = "s";
+            a.innerHTML = `<span class="chip ${st === "red" ? "no" : "ok"}">${st === "red" ? "실패" : "정상"}</span>`;
+            const b = document.createElement("td");
+            b.textContent = j.name;
+            const c2 = document.createElement("td");
+            c2.className = "s";
+            c2.textContent = j.last_run;
+            tr.append(a, b, c2);
+            if (j.error) bind(tr, esc(j.error));
+            t.appendChild(tr);
+          });
+          wrap.appendChild(t);
+          jb.appendChild(wrap);
+        }
+
+        // ---------------- 조립 ----------------
+        async function getJSON(url) {
+          const r = await fetch(url + "?t=" + Date.now(), {
+            cache: "no-store",
+          });
+          if (!r.ok) throw new Error(url + " " + r.status);
+          return r.json();
+        }
+        let lastGen = null;
+        async function refresh() {
+          const errBox = document.getElementById("err");
+          try {
+            const pub = await getJSON("atlas.json");
+            let local = null;
+            try {
+              local = await getJSON("atlas-local.json");
+            } catch (e) {
+              local = null;
+            }
+            errBox.hidden = true;
+            document.getElementById("m-check").textContent =
+              new Date().toLocaleTimeString("ko-KR", {
+                hour: "2-digit",
+                minute: "2-digit",
+              });
+            document.getElementById("m-gen").textContent =
+              pub.generated_at +
+              (local ? " (로컬 " + local.generated_at.slice(11) + ")" : "");
+            const lines = document.getElementById("lines");
+            lines.textContent = "";
+            ((local && local.three_lines) || pub.three_lines).forEach((t) => {
+              const p = document.createElement("p");
+              p.textContent = t;
+              lines.appendChild(p);
+            });
+            const S = pub.summary;
+            setLamp(
+              "l-digest",
+              pub.signals.digest,
+              S.days_since_wiki_change == null
+                ? "위키 변경 기록 없음"
+                : S.days_since_wiki_change === 0
+                  ? "오늘 위키가 바뀌었다"
+                  : `마지막 위키 변경 ${S.days_since_wiki_change}일 전`,
+            );
+            setLamp(
+              "l-health",
+              pub.signals.health,
+              S.health == null
+                ? "건강 기록 없음"
+                : `${S.health}점 · 지난주 대비 ${S.health_delta > 0 ? "+" : ""}${S.health_delta ?? "-"}`,
+            );
+            if (local) {
+              const m = local.missing_briefings;
+              setLamp(
+                "l-collect",
+                local.signals.collect,
+                !local.briefings_due
+                  ? "오늘 브리핑 작성 시간 전"
+                  : (m.length ? `없음: ${m.join(", ")}` : "브리핑 3편 도착") +
+                      (local.reflect_yesterday ? "" : " · 어제 성찰 없음") +
+                      (local.failed.length
+                        ? ` · 실패 작업 ${local.failed.length}개`
+                        : ""),
+              );
+              const w = local.waiting;
+              setLamp(
+                "l-approval",
+                local.signals.approval,
+                w.length
+                  ? `초안 ${w.length}개 · 가장 오래된 것 ${w[0].age}일째`
+                  : "대기 없음",
+              );
+            } else {
+              setLamp("l-collect", "gray", "내 컴퓨터 화면에서만 보인다");
+              setLamp("l-approval", "gray", "내 컴퓨터 화면에서만 보인다");
+            }
+            if (pub.generated_at !== lastGen || local) {
+              drawFlow(pub.flow);
+              drawContent(pub.content);
+              lastGen = pub.generated_at;
+            }
+            drawActions(pub.actions, local);
+          } catch (e) {
+            errBox.hidden = false;
+            errBox.textContent =
+              "자료를 읽지 못했다. atlas.json 이 아직 만들어지지 않았거나 서버가 꺼져 있다. (" +
+              e.message +
+              ")";
+          }
+        }
+        refresh();
+        setInterval(refresh, REFRESH_MS);
+        document.addEventListener("visibilitychange", () => {
+          if (!document.hidden) refresh();
+        });
+      })();
+    </script>
+  </body>
+</html>
