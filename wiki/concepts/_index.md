@@ -79,3 +79,8 @@ tags: [index, wiki, concepts]
 - [[failed-pattern-trading]] — 실패 패턴 트레이딩
 - [[ai-adoption-psychological-contract]]
 - [[gma-predictive-validity]]
+- [[af-skill-taxonomy|AF 스킬 체계]] — PA 79·AA 60·DT 25=164 SSOT, 신설 6 포함 170, ESCO 직접 대응, 164·170·172 판본 혼재
+- [[ai-era-individual-survival|AI 시대 개인의 생존]] — 개인에게 오는 여섯 층위 문제와 일곱 가지 생존 전략
+- [[hr-vertical-workflow|HR 버티컬 워크플로우]] — 도메인별 버티컬 + 공통 Agent 실행 엔진, AI 래퍼 판별 질문
+- [[talent-development-vertical-workflow|육성 버티컬 워크플로우]] — 육성 6개 모듈, Skill Evidence·Ontology 구조
+- [[auto-mode-interruption-handling|오토모드 끊김 대응]] — 끊김 4유형과 처방(분할 쓰기, 진행 기록, 훅, 래퍼 루프)

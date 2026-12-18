@@ -43,6 +43,10 @@ aliases: [AI 내재화, AI Transformation]
 
 ## Timeline
 
+### 2026-12-17 — Drive 편입: 개인 차원의 AI 시대 생존 전략
+
+- 조직 차원의 내재화를 개인 쪽에서 본 관점을 [[ai-era-individual-survival]]로 편입했다(AI 대화 산출물, [inferred]). HR 영역의 에이전트 실행 자산화는 [[hr-vertical-workflow]]에 정리했다.
+
 ### 2026-07-18 — Drive 설계문서 편입: AX 내지화 아키텍처 에세이
 
 - 도입(Introduction)과 내지화(Internalization)의 구분: 도구 배포가 아니라 조직 DNA 변환.
