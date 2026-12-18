@@ -1,5 +1,474 @@
 [
  {
+  "path": "CLAUDE.md",
+  "url": "/CLAUDE.html",
+  "title": "CSP-Brain — Agent Operating Manual",
+  "dir": "root",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "KNOWLEDGE_PULSE.md",
+  "url": "/KNOWLEDGE_PULSE.html",
+  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
+  "dir": "root",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-17.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-17.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-17",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-08-30.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-08-30.html",
+  "title": "I/O 심리학 브리핑 — 2026-08-30 — AI 시대의 일과 의미, 그리고 인간 웰빙의 이질성",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-08-31.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-08-31.html",
+  "title": "I/O 심리학 브리핑 — 2026-08-31 — AI 의사결정의 준비도, 그리고 알고리즘 자기선호 편향",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-17 | 안전은 설계이고, 선택은 이해다",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-17.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-17.html",
+  "title": "🌊 2026년 12월 4주 — 파는 자와 사는 자, 그리고 1,350원의 경계",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-17_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-17_hermes.html",
+  "title": "저녁 성찰 — 2026-12-17 (설계는 판단을 돕는가, 우회하는가)",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-18.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-18.html",
+  "title": "저녁 성찰 — 2026-12-18 (말한 것은 어디서 사라지는가)",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-12-17.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-12-17.html",
+  "title": "🌙 저녁 성찰 요약 — 2026-12-17",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/drafts/2026-12-18_knowledge-atlas-design.md",
+  "url": "/outputs/drafts/2026-12-18_knowledge-atlas-design.html",
+  "title": "지식 관제탑(Knowledge Atlas) 설계안 — 지층도와 테마 지형도를 실시간 대시보드로",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/briefings/HR_TECH_PSYCH_2026-07-31.md",
+  "url": "/wiki/briefings/HR_TECH_PSYCH_2026-07-31.html",
+  "title": "HR Tech 심리학 브리핑: 인간-AI 협업의 신뢰와 인지 편향",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/_index.md",
+  "url": "/wiki/concepts/_index.html",
+  "title": "Concepts Index",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/af-skill-taxonomy.md",
+  "url": "/wiki/concepts/af-skill-taxonomy.html",
+  "title": "AF 스킬 체계 — 164 SSOT·170·ESCO 대응",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/agentic-roi.md",
+  "url": "/wiki/concepts/agentic-roi.html",
+  "title": "Agentic ROI (에이전틱 투자 수익률)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/ai-adoption-psychological-contract.md",
+  "url": "/wiki/concepts/ai-adoption-psychological-contract.html",
+  "title": "AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/ai-era-individual-survival.md",
+  "url": "/wiki/concepts/ai-era-individual-survival.html",
+  "title": "AI 시대 개인의 문제와 생존 전략",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/ai-wellbeing-mediated-pathways.md",
+  "url": "/wiki/concepts/ai-wellbeing-mediated-pathways.html",
+  "title": "AI 웰빙의 간접 경로 — 작업 최적화·안전성을 통해서만",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/aihr-design-framework-tom-sdm.md",
+  "url": "/wiki/concepts/aihr-design-framework-tom-sdm.html",
+  "title": "AIHR 설계 프레임워크: TOM과 SDM의 재정의",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/auto-mode-interruption-handling.md",
+  "url": "/wiki/concepts/auto-mode-interruption-handling.html",
+  "title": "오토모드 끊김 대응",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/autonomous-factory.md",
+  "url": "/wiki/concepts/autonomous-factory.html",
+  "title": "Autonomous Factory (자율공장)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/ax-internalization.md",
+  "url": "/wiki/concepts/ax-internalization.html",
+  "title": "AX Internalization (AI Transformation)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/decision-fatigue.md",
+  "url": "/wiki/concepts/decision-fatigue.html",
+  "title": "결정 피로 — 개인의 의지가 아니라 결정 구조의 문제",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/employee-voice-listening.md",
+  "url": "/wiki/concepts/employee-voice-listening.html",
+  "title": "목소리·청취 — 말한 것이 수신되는가",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/gma-predictive-validity.md",
+  "url": "/wiki/concepts/gma-predictive-validity.html",
+  "title": "일반 지능(GMA)의 직무성과 예측력 하락",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/hr-vertical-workflow.md",
+  "url": "/wiki/concepts/hr-vertical-workflow.html",
+  "title": "HR 버티컬 워크플로우",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/concepts/talent-development-vertical-workflow.md",
+  "url": "/wiki/concepts/talent-development-vertical-workflow.html",
+  "title": "육성 버티컬 워크플로우 (Talent & Capability Intelligence)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/decisions/_index.md",
+  "url": "/wiki/decisions/_index.html",
+  "title": "Decisions",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/frameworks/_index.md",
+  "url": "/wiki/frameworks/_index.html",
+  "title": "Frameworks",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/frameworks/hr-ax-case-analysis-2026.md",
+  "url": "/wiki/frameworks/hr-ax-case-analysis-2026.html",
+  "title": "본부별 HR AX 사례 분석 틀 (2026) — 업무·판단·조직의 세 연결",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/frameworks/kurt-lewin-action-research.md",
+  "url": "/wiki/frameworks/kurt-lewin-action-research.html",
+  "title": "쿠르트 레빈의 장 이론과 액션리서치",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/people/_index.md",
+  "url": "/wiki/people/_index.html",
+  "title": "People",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/people/duckjung-kim.md",
+  "url": "/wiki/people/duckjung-kim.html",
+  "title": "김덕중 (Duckjung Kim)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/projects/_index.md",
+  "url": "/wiki/projects/_index.html",
+  "title": "Projects",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/projects/olaf-portal.md",
+  "url": "/wiki/projects/olaf-portal.html",
+  "title": "OLAF Portal — 참여자 커뮤니티와 인재 원장의 통합",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/projects/pri-hr-ax-operating-architecture.md",
+  "url": "/wiki/projects/pri-hr-ax-operating-architecture.html",
+  "title": "PRI HR AX 운영 아키텍처",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/projects/pri-local-windows-server-hosting.md",
+  "url": "/wiki/projects/pri-local-windows-server-hosting.html",
+  "title": "PRI 로컬 Windows 서버 호스팅과 빌드·배포 환경",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-07-11-deepwiki-post.md",
+  "url": "/wiki/signals/2026-07-11-deepwiki-post.html",
+  "title": "돈키호테 레포 정리를 위한 DeepWiki 활용",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md",
+  "url": "/wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.html",
+  "title": "AI 의사결정의 준비도와 알고리즘 자기선호 편향",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-09-17-ai-era-human-capacity.md",
+  "url": "/wiki/signals/2026-09-17-ai-era-human-capacity.html",
+  "title": "AI 시대 인간 역량의 심리 조건 — 협업 몰입·결정 피로·신경다양성·기각 권한",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md",
+  "url": "/wiki/signals/2026-09-21-engagement-collapse-cognitive-load.html",
+  "title": "몰입의 붕괴와 인지적 부하 — 도구가 아니라 일의 질",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-11-23-anthropic-working-with-ai.md",
+  "url": "/wiki/signals/2026-11-23-anthropic-working-with-ai.html",
+  "title": "Anthropic 「Working with AI」 — 가장 가치 큰 AI 활용은 조직 재편을 수반한다",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-11-24-global-skills-report-apac.md",
+  "url": "/wiki/signals/2026-11-24-global-skills-report-apac.html",
+  "title": "Coursera·Udemy 2026 글로벌 스킬 보고서(APAC) — AI 스킬과 인간 스킬이 함께 자란다",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/2026-12-18-december-knowledge-activity-review.md",
+  "url": "/wiki/signals/2026-12-18-december-knowledge-activity-review.html",
+  "title": "2026년 12월 지식 활동 종합 리뷰 — 감각은 돌아왔고, 소화는 멈춰 있다",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.md",
+  "url": "/wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.html",
+  "title": "HR Tech Psychology Daily Briefing",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_2026-08-01.md",
+  "url": "/wiki/signals/BRIEFING_2026-08-01.html",
+  "title": "HR Tech Briefing: 2026 년 8 월 1 일",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_2026-08-03.md",
+  "url": "/wiki/signals/BRIEFING_2026-08-03.html",
+  "title": "HR Tech — 신뢰의 사다리, 그리고 정원사의 다짐 (2026-08-03)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_HR-TECH_2026-09-10.md",
+  "url": "/wiki/signals/BRIEFING_HR-TECH_2026-09-10.html",
+  "title": "HR Tech 브리핑 2026-09-10 — AI 수퍼에이전트의 전환점과 신뢰의 비대칭성",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_HR-TECH_2026-09-13.md",
+  "url": "/wiki/signals/BRIEFING_HR-TECH_2026-09-13.html",
+  "title": "HR Tech 브리핑 2026-09-13 — 에이전트 조직의 등장과 신뢰의 비대칭성",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_IO-PSYCH_2026-09-10.md",
+  "url": "/wiki/signals/BRIEFING_IO-PSYCH_2026-09-10.html",
+  "title": "I/O 심리학 브리핑 2026-09-10 — AI 피로도, 알고리즘적 신뢰, 그리고 인간 자율성의 재협상",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_IO-PSYCH_2026-09-11.md",
+  "url": "/wiki/signals/BRIEFING_IO-PSYCH_2026-09-11.html",
+  "title": "I/O 심리학 브리핑 2026-09-11 — AI 는 심리적 자원이다, 인지적 구두쇠는 진화적 적응이다",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_IO-PSYCH_2026-09-13.md",
+  "url": "/wiki/signals/BRIEFING_IO-PSYCH_2026-09-13.html",
+  "title": "I/O 심리학 브리핑 — 2026-09-13 | 의미 있는 작업의 심리학",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/BRIEFING_MONEY-FLOW_2026-09-10.md",
+  "url": "/wiki/signals/BRIEFING_MONEY-FLOW_2026-09-10.html",
+  "title": "2026-09-10 머니플로우 브리핑 — 신뢰의 벡터와 자본의 도피",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/HR_TECH_BRIEFING_2026-07-29.md",
+  "url": "/wiki/signals/HR_TECH_BRIEFING_2026-07-29.html",
+  "title": "HR Tech 브리핑 — 2026 년 7 월 29 일",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/HR_Tech_Briefing_2026-07-24.md",
+  "url": "/wiki/signals/HR_Tech_Briefing_2026-07-24.html",
+  "title": "HR Tech Briefing: 2026-07-24",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/HR_Tech_Briefing_2026-07-26.md",
+  "url": "/wiki/signals/HR_Tech_Briefing_2026-07-26.html",
+  "title": "HR Tech Morning Briefing: 2026-07-26 (일)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-23.md",
+  "url": "/wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-23.html",
+  "title": "I/O 심리학 일일 브리핑 — AI 시대, 인간 중심성의 재발견",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/REFLECT_2026-08-01_SUMMARY.md",
+  "url": "/wiki/signals/REFLECT_2026-08-01_SUMMARY.html",
+  "title": "HR Tech Briefing Summary — 2026 년 8 월 1 일",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/_index.md",
+  "url": "/wiki/signals/_index.html",
+  "title": "Signals",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/signals/hr-tech/2026-07-30-agentic-adoption.md",
+  "url": "/wiki/signals/hr-tech/2026-07-30-agentic-adoption.html",
+  "title": "Agentic AI Adoption & Trust Asymmetry — 2026-07-30",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/skills/_index.md",
+  "url": "/wiki/skills/_index.html",
+  "title": "Skills 목차",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/synapse/HR_TECH_PSYCHOLOGY_2026-07-29.md",
+  "url": "/wiki/synapse/HR_TECH_PSYCHOLOGY_2026-07-29.html",
+  "title": "Knowledge Synapse — HR Tech Psychology 2026-07-29",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/synapses/IO_PSYCHOLOGY_SYNAPSE_2026-07-30.md",
+  "url": "/wiki/synapses/IO_PSYCHOLOGY_SYNAPSE_2026-07-30.html",
+  "title": "시냅스 제안: I/O Psychology 4 편 논문 연결 (2026-07-30)",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/tools/_index.md",
+  "url": "/wiki/tools/_index.html",
+  "title": "Tools Index",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/tools/af-radar.md",
+  "url": "/wiki/tools/af-radar.html",
+  "title": "AF Radar — 도메인 인텔리전스 격주 메일링",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/tools/deepwiki.md",
+  "url": "/wiki/tools/deepwiki.html",
+  "title": "DeepWiki",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "wiki/tools/ms-lists-power-automate-ai-workflow.md",
+  "url": "/wiki/tools/ms-lists-power-automate-ai-workflow.html",
+  "title": "Microsoft Lists + Power Automate + AI Builder 워크플로우",
+  "dir": "wiki",
+  "date": "2026-12-18"
+ },
+ {
   "path": "outputs/daily-reflect/REFLECT_2026-12-17.md",
   "url": "/outputs/daily-reflect/REFLECT_2026-12-17.html",
   "title": "저녁 성찰 — 2026-12-17 (아낀 시간은 어디로 갔는가)",
@@ -7,11 +476,18 @@
   "date": "2026-12-17"
  },
  {
-  "path": "KNOWLEDGE_PULSE.md",
-  "url": "/KNOWLEDGE_PULSE.html",
-  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
-  "dir": "root",
-  "date": "2026-12-16"
+  "path": "outputs/drafts/drive-periodic-ingest-proposal.md",
+  "url": "/outputs/drafts/drive-periodic-ingest-proposal.html",
+  "title": "Drive 주기 수집 설계 제안",
+  "dir": "outputs",
+  "date": "2026-12-17"
+ },
+ {
+  "path": "wiki/concepts/caching-based-compliance-design.md",
+  "url": "/wiki/concepts/caching-based-compliance-design.html",
+  "title": "캐싱 기반 컴플라이언스 설계 (사내 로컬 모델)",
+  "dir": "wiki",
+  "date": "2026-12-17"
  },
  {
   "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_HR-TECH_2026-11-04.md",
@@ -840,13 +1316,6 @@
   "date": "2026-12-12"
  },
  {
-  "path": "CLAUDE.md",
-  "url": "/CLAUDE.html",
-  "title": "CSP-Brain — Agent Operating Manual",
-  "dir": "root",
-  "date": "2026-12-12"
- },
- {
   "path": "Type/Signal.md",
   "url": "/Type/Signal.html",
   "title": "Signal",
@@ -1417,27 +1886,6 @@
   "path": "wiki/concepts/eval.md",
   "url": "/wiki/concepts/eval.html",
   "title": "Eval (Evaluation): 지능의 독립 보증서이자 기업의 핵심 IP",
-  "dir": "wiki",
-  "date": "2026-11-06"
- },
- {
-  "path": "wiki/signals/BRIEFING_2026-08-03.md",
-  "url": "/wiki/signals/BRIEFING_2026-08-03.html",
-  "title": "HR Tech — 신뢰의 사다리, 그리고 정원사의 다짐 (2026-08-03)",
-  "dir": "wiki",
-  "date": "2026-11-06"
- },
- {
-  "path": "wiki/signals/BRIEFING_MONEY-FLOW_2026-09-10.md",
-  "url": "/wiki/signals/BRIEFING_MONEY-FLOW_2026-09-10.html",
-  "title": "2026-09-10 머니플로우 브리핑 — 신뢰의 벡터와 자본의 도피",
-  "dir": "wiki",
-  "date": "2026-11-06"
- },
- {
-  "path": "wiki/synapse/HR_TECH_PSYCHOLOGY_2026-07-29.md",
-  "url": "/wiki/synapse/HR_TECH_PSYCHOLOGY_2026-07-29.html",
-  "title": "Knowledge Synapse — HR Tech Psychology 2026-07-29",
   "dir": "wiki",
   "date": "2026-11-06"
  },
@@ -2233,13 +2681,6 @@
   "date": "2026-10-13"
  },
  {
-  "path": "wiki/concepts/_index.md",
-  "url": "/wiki/concepts/_index.html",
-  "title": "Concepts Index",
-  "dir": "wiki",
-  "date": "2026-10-13"
- },
- {
   "path": "wiki/concepts/ai-evaluation-system.md",
   "url": "/wiki/concepts/ai-evaluation-system.html",
   "title": "AI Evaluation System (Eval)",
@@ -2250,13 +2691,6 @@
   "path": "wiki/concepts/automated-ontology-generation.md",
   "url": "/wiki/concepts/automated-ontology-generation.html",
   "title": "Automated Ontology Generation (AOG)",
-  "dir": "wiki",
-  "date": "2026-10-13"
- },
- {
-  "path": "wiki/concepts/autonomous-factory.md",
-  "url": "/wiki/concepts/autonomous-factory.html",
-  "title": "Autonomous Factory (자율공장)",
   "dir": "wiki",
   "date": "2026-10-13"
  },
@@ -2334,20 +2768,6 @@
   "path": "wiki/frameworks/protocols.md",
   "url": "/wiki/frameworks/protocols.html",
   "title": "CSP-Brain Protocols",
-  "dir": "wiki",
-  "date": "2026-10-13"
- },
- {
-  "path": "wiki/people/duckjung-kim.md",
-  "url": "/wiki/people/duckjung-kim.html",
-  "title": "김덕중 (Duckjung Kim)",
-  "dir": "wiki",
-  "date": "2026-10-13"
- },
- {
-  "path": "wiki/projects/_index.md",
-  "url": "/wiki/projects/_index.html",
-  "title": "Projects",
   "dir": "wiki",
   "date": "2026-10-13"
  },
@@ -2527,20 +2947,6 @@
   "date": "2026-10-08"
  },
  {
-  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-08-30.md",
-  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-08-30.html",
-  "title": "I/O 심리학 브리핑 — 2026-08-30 — AI 시대의 일과 의미, 그리고 인간 웰빙의 이질성",
-  "dir": "outputs",
-  "date": "2026-10-08"
- },
- {
-  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-08-31.md",
-  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-08-31.html",
-  "title": "I/O 심리학 브리핑 — 2026-08-31 — AI 의사결정의 준비도, 그리고 알고리즘 자기선호 편향",
-  "dir": "outputs",
-  "date": "2026-10-08"
- },
- {
   "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-09-04.md",
   "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-09-04.html",
   "title": "I/O 심리학 브리핑 2026-09-04 — 하이브리드 채용의 역설과 AI 네이티브 조직",
@@ -2650,41 +3056,6 @@
   "url": "/outputs/telegram/TELEGRAM_SEND_LOG_2026-09-25.html",
   "title": "Telegram 전송 로그 — 2026-09-25 저녁 성찰 요약",
   "dir": "outputs",
-  "date": "2026-10-08"
- },
- {
-  "path": "wiki/concepts/ai-adoption-psychological-contract.md",
-  "url": "/wiki/concepts/ai-adoption-psychological-contract.html",
-  "title": "AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로",
-  "dir": "wiki",
-  "date": "2026-10-08"
- },
- {
-  "path": "wiki/concepts/gma-predictive-validity.md",
-  "url": "/wiki/concepts/gma-predictive-validity.html",
-  "title": "일반 지능(GMA)의 직무성과 예측력 하락",
-  "dir": "wiki",
-  "date": "2026-10-08"
- },
- {
-  "path": "wiki/signals/2026-09-17-ai-era-human-capacity.md",
-  "url": "/wiki/signals/2026-09-17-ai-era-human-capacity.html",
-  "title": "AI 시대 인간 역량의 심리 조건 — 협업 몰입·결정 피로·신경다양성·기각 권한",
-  "dir": "wiki",
-  "date": "2026-10-08"
- },
- {
-  "path": "wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md",
-  "url": "/wiki/signals/2026-09-21-engagement-collapse-cognitive-load.html",
-  "title": "몰입의 붕괴와 인지적 부하 — 도구가 아니라 일의 질",
-  "dir": "wiki",
-  "date": "2026-10-08"
- },
- {
-  "path": "wiki/signals/_index.md",
-  "url": "/wiki/signals/_index.html",
-  "title": "Signals",
-  "dir": "wiki",
   "date": "2026-10-08"
  },
  {
@@ -3091,41 +3462,6 @@
   "url": "/outputs/classification_result_20260914_1611.html",
   "title": "csp-brain Type 자동 분류 결과 보고서",
   "dir": "outputs",
-  "date": "2026-09-14"
- },
- {
-  "path": "wiki/signals/BRIEFING_HR-TECH_2026-09-10.md",
-  "url": "/wiki/signals/BRIEFING_HR-TECH_2026-09-10.html",
-  "title": "HR Tech 브리핑 2026-09-10 — AI 수퍼에이전트의 전환점과 신뢰의 비대칭성",
-  "dir": "wiki",
-  "date": "2026-09-14"
- },
- {
-  "path": "wiki/signals/BRIEFING_HR-TECH_2026-09-13.md",
-  "url": "/wiki/signals/BRIEFING_HR-TECH_2026-09-13.html",
-  "title": "HR Tech 브리핑 2026-09-13 — 에이전트 조직의 등장과 신뢰의 비대칭성",
-  "dir": "wiki",
-  "date": "2026-09-14"
- },
- {
-  "path": "wiki/signals/BRIEFING_IO-PSYCH_2026-09-10.md",
-  "url": "/wiki/signals/BRIEFING_IO-PSYCH_2026-09-10.html",
-  "title": "I/O 심리학 브리핑 2026-09-10 — AI 피로도, 알고리즘적 신뢰, 그리고 인간 자율성의 재협상",
-  "dir": "wiki",
-  "date": "2026-09-14"
- },
- {
-  "path": "wiki/signals/BRIEFING_IO-PSYCH_2026-09-11.md",
-  "url": "/wiki/signals/BRIEFING_IO-PSYCH_2026-09-11.html",
-  "title": "I/O 심리학 브리핑 2026-09-11 — AI 는 심리적 자원이다, 인지적 구두쇠는 진화적 적응이다",
-  "dir": "wiki",
-  "date": "2026-09-14"
- },
- {
-  "path": "wiki/signals/BRIEFING_IO-PSYCH_2026-09-13.md",
-  "url": "/wiki/signals/BRIEFING_IO-PSYCH_2026-09-13.html",
-  "title": "I/O 심리학 브리핑 — 2026-09-13 | 의미 있는 작업의 심리학",
-  "dir": "wiki",
   "date": "2026-09-14"
  },
  {
@@ -3609,34 +3945,6 @@
   "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-08-26.html",
   "title": "🧠 csp-brain 일일 기억 공고화 리포트",
   "dir": "outputs",
-  "date": "2026-08-31"
- },
- {
-  "path": "wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.md",
-  "url": "/wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.html",
-  "title": "HR Tech Psychology Daily Briefing",
-  "dir": "wiki",
-  "date": "2026-08-31"
- },
- {
-  "path": "wiki/signals/BRIEFING_2026-08-01.md",
-  "url": "/wiki/signals/BRIEFING_2026-08-01.html",
-  "title": "HR Tech Briefing: 2026 년 8 월 1 일",
-  "dir": "wiki",
-  "date": "2026-08-31"
- },
- {
-  "path": "wiki/signals/HR_TECH_BRIEFING_2026-07-29.md",
-  "url": "/wiki/signals/HR_TECH_BRIEFING_2026-07-29.html",
-  "title": "HR Tech 브리핑 — 2026 년 7 월 29 일",
-  "dir": "wiki",
-  "date": "2026-08-31"
- },
- {
-  "path": "wiki/signals/HR_Tech_Briefing_2026-07-24.md",
-  "url": "/wiki/signals/HR_Tech_Briefing_2026-07-24.html",
-  "title": "📡 HR Tech Briefing: 2026-07-24",
-  "dir": "wiki",
   "date": "2026-08-31"
  },
  {
@@ -4760,30 +5068,9 @@
   "date": "2026-08-05"
  },
  {
-  "path": "wiki/briefings/HR_TECH_PSYCH_2026-07-31.md",
-  "url": "/wiki/briefings/HR_TECH_PSYCH_2026-07-31.html",
-  "title": "HR Tech 심리학 브리핑: 인간-AI 협업의 신뢰와 인지 편향",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/concepts/agentic-roi.md",
-  "url": "/wiki/concepts/agentic-roi.html",
-  "title": "Agentic ROI (에이전틱 투자 수익률)",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
   "path": "wiki/concepts/ai-recruitment-behavioral-economics.md",
   "url": "/wiki/concepts/ai-recruitment-behavioral-economics.html",
   "title": "AI Recruitment Solutions: Collaboration & Behavioral Economics",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/concepts/aihr-design-framework-tom-sdm.md",
-  "url": "/wiki/concepts/aihr-design-framework-tom-sdm.html",
-  "title": "AIHR 설계 프레임워크: TOM과 SDM의 재정의",
   "dir": "wiki",
   "date": "2026-08-05"
  },
@@ -4914,30 +5201,9 @@
   "date": "2026-08-05"
  },
  {
-  "path": "wiki/signals/2026-07-11-deepwiki-post.md",
-  "url": "/wiki/signals/2026-07-11-deepwiki-post.html",
-  "title": "돈키호테 레포 정리를 위한 DeepWiki 활용",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
   "path": "wiki/signals/HR_Tech_Briefing_2026-07-23.md",
   "url": "/wiki/signals/HR_Tech_Briefing_2026-07-23.html",
   "title": "[HR Tech Briefing] 2026-07-23: 자율성의 역설과 신뢰의 재설계",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/signals/HR_Tech_Briefing_2026-07-26.md",
-  "url": "/wiki/signals/HR_Tech_Briefing_2026-07-26.html",
-  "title": "HR Tech Morning Briefing: 2026-07-26 (일)",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-23.md",
-  "url": "/wiki/signals/IO_PSYCHOLOGY_BRIEFING_2026-07-23.html",
-  "title": "I/O 심리학 일일 브리핑 — AI 시대, 인간 중심성의 재발견",
   "dir": "wiki",
   "date": "2026-08-05"
  },
@@ -4949,30 +5215,9 @@
   "date": "2026-08-05"
  },
  {
-  "path": "wiki/signals/REFLECT_2026-08-01_SUMMARY.md",
-  "url": "/wiki/signals/REFLECT_2026-08-01_SUMMARY.html",
-  "title": "HR Tech Briefing Summary — 2026 년 8 월 1 일",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/signals/hr-tech/2026-07-30-agentic-adoption.md",
-  "url": "/wiki/signals/hr-tech/2026-07-30-agentic-adoption.html",
-  "title": "Agentic AI Adoption & Trust Asymmetry — 2026-07-30",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
   "path": "wiki/signals/transportation-ai-pivot.md",
   "url": "/wiki/signals/transportation-ai-pivot.html",
   "title": "[SIGNAL] AI 인프라의 실핏줄, 물류 섹터의 브레이크아웃",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/skills/_index.md",
-  "url": "/wiki/skills/_index.html",
-  "title": "_index",
   "dir": "wiki",
   "date": "2026-08-05"
  },
@@ -4987,20 +5232,6 @@
   "path": "wiki/skills/memory-save.md",
   "url": "/wiki/skills/memory-save.html",
   "title": "Memory Save (대화 종료 기록)",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/synapses/IO_PSYCHOLOGY_SYNAPSE_2026-07-30.md",
-  "url": "/wiki/synapses/IO_PSYCHOLOGY_SYNAPSE_2026-07-30.html",
-  "title": "시냅스 제안: I/O Psychology 4 편 논문 연결 (2026-07-30)",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/tools/deepwiki.md",
-  "url": "/wiki/tools/deepwiki.html",
-  "title": "DeepWiki",
   "dir": "wiki",
   "date": "2026-08-05"
  },
@@ -5579,13 +5810,6 @@
   "date": "2026-07-18"
  },
  {
-  "path": "wiki/concepts/ax-internalization.md",
-  "url": "/wiki/concepts/ax-internalization.html",
-  "title": "AX Internalization (AI Transformation)",
-  "dir": "wiki",
-  "date": "2026-07-18"
- },
- {
   "path": "wiki/concepts/ex-insight-mining-pipeline.md",
   "url": "/wiki/concepts/ex-insight-mining-pipeline.html",
   "title": "EX Insight Mining Pipeline (귀납 × 연역 교차 분석 엔진)",
@@ -5659,13 +5883,6 @@
   "path": "wiki/signals/2026-05-18-ai-boom-labor-distribution.md",
   "url": "/wiki/signals/2026-05-18-ai-boom-labor-distribution.html",
   "title": "AI Boom and Labor Distribution",
-  "dir": "wiki",
-  "date": "2026-07-02"
- },
- {
-  "path": "wiki/tools/_index.md",
-  "url": "/wiki/tools/_index.html",
-  "title": "Tools Index",
   "dir": "wiki",
   "date": "2026-07-02"
  },
@@ -5754,13 +5971,6 @@
   "date": "2026-06-27"
  },
  {
-  "path": "wiki/frameworks/_index.md",
-  "url": "/wiki/frameworks/_index.html",
-  "title": "Frameworks",
-  "dir": "wiki",
-  "date": "2026-06-27"
- },
- {
   "path": "wiki/frameworks/weak-signal-ansoff.md",
   "url": "/wiki/frameworks/weak-signal-ansoff.html",
   "title": "Ansoff's Weak Signal Framework: 비즈니스 안테나",
@@ -5842,20 +6052,6 @@
   "url": "/outputs/daily-reflect/REFLECT_2026-05-23.html",
   "title": "저녁 성찰 (Evening Reflect): 2026-05-23",
   "dir": "outputs",
-  "date": "2026-05-25"
- },
- {
-  "path": "wiki/decisions/_index.md",
-  "url": "/wiki/decisions/_index.html",
-  "title": "Decisions",
-  "dir": "wiki",
-  "date": "2026-05-25"
- },
- {
-  "path": "wiki/people/_index.md",
-  "url": "/wiki/people/_index.html",
-  "title": "People",
-  "dir": "wiki",
   "date": "2026-05-25"
  },
  {
