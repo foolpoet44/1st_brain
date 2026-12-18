@@ -76,3 +76,5 @@ tags: [index, wiki]
 - [[BRIEFING_2026-08-03|Briefing_2026 08 03]]
 - [[2026-09-17-ai-era-human-capacity]]
 - [[2026-09-21-engagement-collapse-cognitive-load]]
+- [[2026-11-23-anthropic-working-with-ai]] — Anthropic 기업 인터뷰 66건: 고가치 AI 활용은 조직 재편을 수반
+- [[2026-11-24-global-skills-report-apac]] — Coursera·Udemy 보고서: AI 스킬과 인간 스킬 동반 성장, 한국 수치
