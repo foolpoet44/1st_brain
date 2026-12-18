@@ -21,3 +21,5 @@ tags: [index, wiki, tools]
 - [[google-io-2026|Google I/O 2026]] — 기술 트렌드 소스
 - [[claude-code-skills|Claude Code Skills]] — 재사용 가능한 에이전트 역량 패키지
 - [[rlm-forge|RLM-Forge]] — 재귀적 언어모델(RLM) 실험 리포지토리
+- [[af-radar|AF Radar]] — AF 전문가 대상 도메인 뉴스 메일링, 사람 개입 3곳
+- [[ms-lists-power-automate-ai-workflow|MS Lists + Power Automate AI 워크플로우]] — 접수→AI 초안→승인→알림 매뉴얼
