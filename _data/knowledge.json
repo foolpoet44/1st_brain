@@ -1,5 +1,61 @@
 [
  {
+  "path": "KNOWLEDGE_PULSE.md",
+  "url": "/KNOWLEDGE_PULSE.html",
+  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
+  "dir": "root",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-18.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-18.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-18",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-18.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-18.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-18 | 측정의 종점이 아니라 경로의 목소리",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-18.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-18.html",
+  "title": "🌊 2026년 12월 5주 — 5,153선의 회복, 1,344원의 환율, 그리고 추론값이 무너진 자리의 임대료",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-18_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-18_hermes.html",
+  "title": "저녁 성찰 — 2026-12-18 (숫자는 결론이고, 측정은 경로다)",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-19.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-19.html",
+  "title": "저녁 성찰 — 2026-12-19 (자기가 낸 시험지)",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SUMMARY_2026-12-18.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SUMMARY_2026-12-18.html",
+  "title": "🌙 저녁 성찰 요약 — 2026-12-18",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
+  "path": "outputs/drafts/2026-12-19_rag-graphrag-plan.md",
+  "url": "/outputs/drafts/2026-12-19_rag-graphrag-plan.html",
+  "title": "csp-brain AutoRAG · GraphRAG 구현 기획",
+  "dir": "outputs",
+  "date": "2026-12-19"
+ },
+ {
   "path": "CLAUDE.md",
   "url": "/CLAUDE.html",
   "title": "CSP-Brain — Agent Operating Manual",
@@ -7,10 +63,10 @@
   "date": "2026-12-18"
  },
  {
-  "path": "KNOWLEDGE_PULSE.md",
-  "url": "/KNOWLEDGE_PULSE.html",
-  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
-  "dir": "root",
+  "path": "decisions/2026-12-19-context-layering.md",
+  "url": "/decisions/2026-12-19-context-layering.html",
+  "title": "컨텍스트 층 나누기 — 저장소를 LLM에게 건네는 방식",
+  "dir": "decisions",
   "date": "2026-12-18"
  },
  {
@@ -73,6 +129,13 @@
   "path": "outputs/drafts/2026-12-18_knowledge-atlas-design.md",
   "url": "/outputs/drafts/2026-12-18_knowledge-atlas-design.html",
   "title": "지식 관제탑(Knowledge Atlas) 설계안 — 지층도와 테마 지형도를 실시간 대시보드로",
+  "dir": "outputs",
+  "date": "2026-12-18"
+ },
+ {
+  "path": "outputs/drafts/2026-12-19_context-window-strategy.md",
+  "url": "/outputs/drafts/2026-12-19_context-window-strategy.html",
+  "title": "csp-brain 컨텍스트 윈도우 반영 전략 — LLM 협업 최적화 제안",
   "dir": "outputs",
   "date": "2026-12-18"
  },
