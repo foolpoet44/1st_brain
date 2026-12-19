@@ -124,21 +124,21 @@ Vault 연결 제안: [[hr-conceptual-atoms]], [[OKA Project]]. [[ai-agency-and-o
 
 아래는 제안일 뿐이며, 이 브리핑은 wiki/를 수정하지 않는다. 실제 생성 여부와 기존 문서와의 중복 판정은 INGEST job이 수행한다.
 
-| 제안 노드 | 유형 | 연결할 논문 | 제안 이유 |
-|---|---|---|---|
-| [[skip-level-meeting-design]] | Concept | Blacher (2026) | 스킵레벨의 보편적 모범 가정을 비판하고, 맥락·후속 조치·배제 경험을 설계 변수로 만든다 |
-| [[bypassed-manager-experience]] | Signal | Blacher (2026) | 우회 관리인의 권위·정체성·소외 경험을 포착하는 질적 신호 |
-| [[bounded-disclosure-model]] | Concept | Tamme et al. (2026) | 표현 속의 침묵, 보호적 표현, 청취 구조의 정당성 모델 |
-| [[ai-listening-legitimacy]] | Concept | Tamme et al. (2026) | AI 청취에서 목적·열람자·사용 범위·비밀보장이 공개 방식에 미치는 조건 |
-| [[positive-rating-hidden-concern]] | Signal | Tamme et al. (2026) | 호의적 평가와 실질적 우려가 함께 나타나는 패턴 |
-| [[quiet-quitting-margins]] | Concept | Braut et al. (2026) | 거리두기와 수동적 비참여를 구분하는 조용한 퇴사의 다차원 분석 |
-| [[moral-framing-work]] | Concept | Braut et al. (2026) | 도덕적 프레이밍이 행동 여백을 이동시키는 메커니즘 |
-| [[workplace-involution]] | Concept | Huang (2026) | AI 의존, 성과 기대, 불안, 과도한 경쟁으로 이어지는 인볼루션 경로 |
-| [[ai-reliance-anxiety]] | Concept | Huang (2026) | AI 의존이 평가 압력과 불안을 통해 과로 경쟁으로 변환되는 경로 |
-| [[performance-baseline]] | Concept | Huang (2026) | 효율 향상이 높은 성과를 기준선으로 재조율하는 조직적 메커니즘 |
-| [[ai-agency-and-ownership]] | Concept | Ghosh et al. (2026) | AI의 역량·적극성이 인간의 소유감과 직무 정체성에 미치는 영향 |
-| [[social-image-ai-teaming]] | Concept | Ghosh et al. (2026) | 자기 지각과 동료 지각의 차이, 사회적 이미지와 팀 역학 |
-| [[competence-proactivity-tradeoff]] | Concept | Ghosh et al. (2026) | AI 역량·적극성의 높낮이가 소유감·의미·만족에 미치는 비선형적 효과 |
+| 제안 노드                               | 유형      | 연결할 논문              | 제안 이유                                             |
+| ----------------------------------- | ------- | ------------------- | ------------------------------------------------- |
+| [[skip-level-meeting-design]]       | Concept | Blacher (2026)      | 스킵레벨의 보편적 모범 가정을 비판하고, 맥락·후속 조치·배제 경험을 설계 변수로 만든다 |
+| [[bypassed-manager-experience]]     | Signal  | Blacher (2026)      | 우회 관리인의 권위·정체성·소외 경험을 포착하는 질적 신호                  |
+| [[bounded-disclosure-model]]        | Concept | Tamme et al. (2026) | 표현 속의 침묵, 보호적 표현, 청취 구조의 정당성 모델                   |
+| [[ai-listening-legitimacy]]         | Concept | Tamme et al. (2026) | AI 청취에서 목적·열람자·사용 범위·비밀보장이 공개 방식에 미치는 조건          |
+| [[positive-rating-hidden-concern]]  | Signal  | Tamme et al. (2026) | 호의적 평가와 실질적 우려가 함께 나타나는 패턴                        |
+| [[quiet-quitting-margins]]          | Concept | Braut et al. (2026) | 거리두기와 수동적 비참여를 구분하는 조용한 퇴사의 다차원 분석                |
+| [[moral-framing-work]]              | Concept | Braut et al. (2026) | 도덕적 프레이밍이 행동 여백을 이동시키는 메커니즘                       |
+| [[workplace-involution]]            | Concept | Huang (2026)        | AI 의존, 성과 기대, 불안, 과도한 경쟁으로 이어지는 인볼루션 경로           |
+| [[ai-reliance-anxiety]]             | Concept | Huang (2026)        | AI 의존이 평가 압력과 불안을 통해 과로 경쟁으로 변환되는 경로              |
+| [[performance-baseline]]            | Concept | Huang (2026)        | 효율 향상이 높은 성과를 기준선으로 재조율하는 조직적 메커니즘                |
+| [[ai-agency-and-ownership]]         | Concept | Ghosh et al. (2026) | AI의 역량·적극성이 인간의 소유감과 직무 정체성에 미치는 영향               |
+| [[social-image-ai-teaming]]         | Concept | Ghosh et al. (2026) | 자기 지각과 동료 지각의 차이, 사회적 이미지와 팀 역학                   |
+| [[competence-proactivity-tradeoff]] | Concept | Ghosh et al. (2026) | AI 역량·적극성의 높낮이가 소유감·의미·만족에 미치는 비선형적 효과            |
 
 특히 Ghosh et al.의 두 논문(2605.28680과 2606.00182)과 Tamme et al.의 두 논문(2609.38818과 2609.38788)은 같은 저자·같은 연구 프로그램의 연속선상에 있다. 따라서 INGEST는 이 브리핑의 관련 제안을 신규로 만들기보다, 기존 문서와 MERGE하거나 DUPLICATE로 처리할 가능성이 높다. Blacher와 Braut은 새로운 저자군이므로 NEW 후보가 될 수 있다. 이 구분을 미리 적어두는 이유는, 신규 노드 수가 지식화의 진척을 대표하지 않기 때문이다.
 
