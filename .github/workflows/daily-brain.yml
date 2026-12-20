@@ -18,10 +18,10 @@ name: Daily Brain
 on:
   schedule:
     - cron: "0 14 * * 1-5" # 평일 23:00 KST — M1 단상 수집+분석 (collect-analyze)
-    - cron: "0 15 * * *"   # 매일 00:00 KST — M4 지식 인덱스 재생성 (index-refresh)
-    - cron: "0 5 * * *"    # 매일 14:00 KST — 클라우드 싱크, 대시보드 데이터 갱신 (cloud-sync)
-    - cron: "0 0 * * 1"    # 월 09:00 KST — M3 BP 신호 인사이트 (insight-weekly)
-    - cron: "0 14 * * 0"   # 일 23:00 KST — 주간 digest (weekly-digest)
+    - cron: "0 15 * * *" # 매일 00:00 KST — M4 지식 인덱스 재생성 (index-refresh)
+    - cron: "0 5 * * *" # 매일 14:00 KST — 클라우드 싱크, 대시보드 데이터 갱신 (cloud-sync)
+    - cron: "0 0 * * 1" # 월 09:00 KST — M3 BP 신호 인사이트 (insight-weekly)
+    - cron: "0 14 * * 0" # 일 23:00 KST — 주간 digest (weekly-digest)
   workflow_dispatch:
     inputs:
       job:
@@ -252,6 +252,13 @@ jobs:
         run: |
           cd _ops/scripts && python3 weekly_digest.py
 
+      # Dream Cycle LINT 단계: 고아 노트·깨진 링크·구조 채택률·미처리 inbox 를 재서
+      # _ops/vault-health.jsonl(주 1줄)과 _ops/lint-log.md 에 append 한다. 표준 라이브러리만 쓴다.
+      # 검진이 실패해도 다이제스트 커밋은 막지 않는다 — 실패는 이 단계의 빨간 표시로만 남긴다.
+      - name: Weekly vault health check (LINT)
+        continue-on-error: true
+        run: python3 _ops/scripts/vault_health.py
+
       - name: Refresh dashboard data
         run: python3 _ops/scripts/update_dashboard.py
 
@@ -260,6 +267,8 @@ jobs:
           git config --global user.name "Hermes Cloud Agent"
           git config --global user.email "hermes@agentic.engineering"
           git add outputs/weekly/ data.json _ops/web/data.json _ops/web/history.jsonl
+          # 검진 단계가 실패해 파일이 없어도 다이제스트 커밋은 계속되도록 따로 더한다
+          git add _ops/vault-health.jsonl _ops/lint-log.md 2>/dev/null || true
           git commit -m "content: 주간 다이제스트 자동 생성 [Dream Cycle]" || echo "No changes"
           git pull --rebase --autostash origin main && git push origin main || {
             echo "push 실패 — 5초 후 1회 재시도"
