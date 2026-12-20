@@ -1,0 +1,27 @@
+filters:
+  and:
+    - or:
+        - file.inFolder("wiki")
+        - file.inFolder("projects")
+        - file.inFolder("outputs/drafts")
+    - or:
+        - 'created >= date("2026-12-14")'
+        - 'updated >= date("2026-12-14")'
+formulas:
+  변화: 'if(created >= date("2026-12-14"), "신규", "갱신")'
+  백링크수: 'file.backlinks.length'
+  작성주체: 'generated.by'
+views:
+  - type: table
+    name: 2026-W51 노트
+    order:
+      - file.name
+      - formula.변화
+      - type
+      - file.folder
+      - status
+      - evidence
+      - formula.작성주체
+      - formula.백링크수
+      - created
+      - updated

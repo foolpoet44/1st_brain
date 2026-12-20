@@ -1,3 +1,14 @@
+## [2026-12-20] 지침 파일 점검 — 깨진 설정·낡은 사실·자동으로 읽히던 보관 문서 정리 [OPS]
+
+### Claude 가 매 세션 읽는 지침에서 지킬 수 없거나 사실과 다른 줄을 걷어냈다
+
+- 무엇이 바뀌었나: (1) 루트 `CLAUDE.md` 의 구성도에서 GitHub 를 "Private" → "Public" 으로 고쳤다(저장소는 공개, Pages 발행). (2) `AGENTS.md` 의 타입 문서 위치를 실제 위치 `Type/` 으로 고쳤다. (3) `.claude/CLAUDE.md`(다른 폴더의 ex-analyzer 파이프라인 지침, 이 저장소에 없는 명령·경로 포함)를 `docs/archive/ex-analyzer/HUB.md` 로 옮겼다. (4) 보관 헌법 두 편 `docs/archive/{csp-brain,bp_signal}/CLAUDE.md` 를 `CONSTITUTION.md` 로 이름을 바꿨다 — 이름이 CLAUDE.md 라 그 폴더를 만질 때 Windows·Conventional Commits 같은 폐기 규칙이 다시 지침으로 읽혔다. (5) `tomd` 스킬에서 Windows 시절 설치 설명을 걷어냈다. 저장소 밖(모든 프로젝트 공통)도 고쳤다: `~/.claude/CLAUDE.md` 의 짝 없는 코드 블록 기호 삭제(이 때문에 `@RTK.md` 불러오기가 작동하지 않았다), Output Contract 를 갭 분석 프로젝트 한정으로 좁힘, `RTK.md` 의 없는 참조 삭제, `slide-generator` 스킬의 없는 명령·상대 경로·겹치는 호출 문구 정리, `~/AGENTS.md` 의 남은 기호 삭제.
+- 왜 중요한가: 지금 모델은 지침을 글자 그대로 따른다. 존재하지 않는 검증기를 "모든 응답이 통과해야 한다"고 적어 두거나, 공개 저장소를 비공개라고 적어 두면 판단이 그 틀린 전제 위에서 이뤄진다.
+- 영향 범위: 지침 문서만. 위키 내용·스크립트 동작은 바뀌지 않았다. 옮긴 세 문서는 내용 그대로이며 `docs/archive/` 는 원래 발행 제외라 공개 범위도 같다. `~/.claude/` 쪽 변경은 이 저장소에 기록되지 않는다(사용자 설정).
+- 다음 확인: (1) CSP 결정 필요 — `AGENTS.md:16`(새 노트에 `title:` 넣지 말 것, Tolaria 관례)과 `CLAUDE.md` 머리말 표준(`title:` 필수)이 충돌한다. (2) 밤 11시 자동 동기화(Hermes)가 `.claude/CLAUDE.md` 를 다시 만들어 넣는지 본다 — 처음 이 파일은 자동 동기화 커밋으로 들어왔다. (3) `experiments/` 폴더 규칙, `get-tsconfig` 스킬(이 저장소에 TypeScript 없음), `my-day1` 스킬 크기는 표시만 해 두었다.
+
+---
+
 ## [2026-12-19] 저녁 성찰 작성 — 「자기가 낸 시험지」 [CONTENT]
 
 ### 오늘의 네 변화를 하나의 주제(자기를 재는 일의 함정)로 묶음
