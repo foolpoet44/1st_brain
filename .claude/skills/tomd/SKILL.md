@@ -78,7 +78,7 @@ python "<이 스킬 폴더>/scripts/convert.py" "<찾은 파일 경로>"
 
 ## 의존성 (최초 1회)
 
-이 PC에는 이미 설치 확인됨: `markitdown[all]`, `python-docx`, `openpyxl`, `python-pptx`, `PyMuPDF`, `pyhwp`, `pywin32`.
+필요한 패키지: `markitdown[all]`, `pyhwp`.
 누락 시:
 
 ```bash
@@ -89,4 +89,4 @@ pip install "markitdown[all]" pyhwp
 
 - 경로에 공백·`[]`·한글이 흔하므로 셸 인자는 항상 따옴표로 감싼다.
 - 이미지 위주 PDF/HWP는 텍스트가 거의 안 나올 수 있다(OCR 미적용). 그 경우 경고를 그대로 전달한다.
-- 한컴오피스 COM 자동 변환은 이 PC에서 불가(설치 껍데기만 존재) → `.hwp`는 pyhwp 경로만 사용.
+- `.hwp`는 pyhwp 경로만 사용한다.

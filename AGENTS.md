@@ -15,7 +15,7 @@ Keep edits compatible with this starter vault's current conventions. Prefer smal
 - One Markdown note per file.
 - The first H1 in the body is the preferred display title. Legacy `title:` frontmatter is still read as a fallback when a note has no H1, but do not add it to new notes.
 - Store note type in the `type:` frontmatter field.
-- In this starter vault, type definitions currently live at the vault root, for example `project.md`, `person.md`, `note.md`, and `type.md`. Keep new type files at the vault root unless the user explicitly asks to reorganize them.
+- Type definitions live in `Type/` (for example `Type/Signal.md`, `Type/Task.md`). Keep new type files there unless the user explicitly asks to reorganize them.
 - Saved views live in `views/*.yml`.
 - Files in `attachments/` are assets, not notes. Reference them from notes, but do not treat them as notes or types.
 - Frontmatter properties that start with `_` are usually Tolaria-managed state. Leave them alone unless the user explicitly asks for them to change.
