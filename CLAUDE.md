@@ -306,3 +306,4 @@ csp-brain 등 여섯 저장소를 이 허브로 합치며 생긴 규칙이다. �
 - **이름·코드.** 프로젝트 폴더 kebab-case, Python snake_case, JS 변수 camelCase·컴포넌트 PascalCase. 테스트 없이 merge 금지, 스키마 변경 전 migration plan, Secret 은 `.env` 에만. 파괴적 명령(rm, mv, overwrite)은 실행 전 확인을 받고, 파일을 바꾸기 전에는 무엇을 왜 하는지 1~2문장으로 설명한다.
 - **경로 주의.** `Atoms/concepts/extracted-*.md` 는 발행·지식 인덱스 제외. `weekly/`(사람이 쓰는 주간노트)와 `outputs/weekly/`(자동 digest)는 다르다. `decisions/`·`people/` 에서 파일명이 겹치면 `csp-` 접두어.
 - **불변식.** ① 허브 기존 기능(Type 11종, Atoms, `_ops`, 웹 대시보드)은 재작성하지 않는다. ② 파일을 덮어쓰지 않는다, 충돌하면 `csp-` 접두어로 둘 다 살린다. ③ 수동 주간노트와 자동 digest 는 이름만 바꿔 합치지 않는다. ④ 자격파일(`.credentials.json`)은 어떤 커밋에도 두지 않는다.
+- **동시 작업 확인.** 이 저장소에는 여러 세션(Claude·Hermes·밤 11시 자동 저장)이 함께 쓴다. 커밋·pull·rebase 직전에 `.git/rebase-merge`·`.git/rebase-apply`·`.git/MERGE_HEAD`·`.git/index.lock` 이 있는지 보고, 하나라도 있으면 다른 작업이 끝날 때까지 기다린다. 커밋에는 내가 바꾼 파일만 골라 담고(`git add -A` 금지), 남의 미저장 변경이 있는 작업 폴더에서 `pull --autostash` 를 쓰지 않는다(2026-12-20 저장 충돌 사건).
