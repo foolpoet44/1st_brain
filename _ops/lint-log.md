@@ -166,3 +166,31 @@ status: Active
 - **의도적으로 남긴 것.** 손상을 *설명하는* 기록(`_ops/bridge-log.md` 675 행, `_ops/change-log.md`, `scripts/fix_wikilinks.py` 주석, 저녁 성찰 인용)은 원문 그대로 두었다. `templates/wiki-note.md` 는 PR #28 에서 새로 쓰므로 제외했다.
 - **원문을 알 수 없어 추정한 곳 (3 곳).** `inbox/notes/2026-07-14.md` 제목은 처음부터 손상된 채 만들어져 "README 생성 SKILL"로, `무제.md` 의 URL 은 `claude.ai` 로, `변재민 등.md` 711 행의 `SKILLii` 는 대소문자를 알 수 없어 그대로 두었다.
 - **덤으로 확인한 것.** 첫 시도의 보조 스크립트가 `git ls-files` 를 그대로 읽어 한글 이름 파일을 전부 건너뛰었다. 10-11 저녁 성찰이 지적한 것과 같은 함정이다. `-z` 옵션으로 고쳤다.
+
+## 2026-12-21 주간 볼트 검진 (자동, vault_health.py)
+
+### 연결 상태
+- 지식 문서 444편 중 다른 문서가 한 번도 가리키지 않는 고아 노트는 290편.
+- 고아가 가장 많은 곳: `Atoms` 230/237, `projects/ex-intelligence` 44/45, `projects/ax-internalization` 7/7
+- 깨진 링크는 309곳을 가리키며 모두 835번 나온다.
+- 가장 많이 깨진 링크: `[[Economic Freedom]]` 210번, `[[OKA Project]]` 84번, `[[human-gate-design-patterns]]` 22번, `[[hr-tech-evidence-bank]]` 12번, `[[trust-ladder-framework]]` 12번
+
+### 문서 구조 (Compiled Truth / Timeline / 머리말 / 인식 상태 표시)
+| 영역 | 문서 | Compiled Truth | Timeline | 머리말 | 인식 표시 |
+| :-- | --: | --: | --: | --: | --: |
+| wiki | 145 | 76 | 81 | 145 | 45 |
+| projects | 62 | 7 | 7 | 62 | 0 |
+| Atoms | 237 | 2 | 6 | 3 | 0 |
+
+### 미처리 inbox
+- 처리 표시가 없는 inbox 문서 6편.
+  - `inbox/notes/2026-12-13.md`
+  - `inbox/notes/CEO-2025-신년사.md`
+  - `inbox/notes/DX-Transformation.md`
+  - `inbox/notes/Dashboard-2025.md`
+  - `inbox/notes/SO-001-스마트팩토리-자동화.md`
+  - `inbox/raw/inbox.md`
+
+### 다음 확인
+- 깨진 링크 상위 항목은 대상 문서 이름을 맞추거나 머리말 aliases 로 이어 준다.
+- 고아가 많은 영역은 금요일 결재 항목으로 올려 위키 문서와 잇는다.
