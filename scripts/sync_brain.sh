@@ -106,9 +106,39 @@ if [ "$AHEAD" -eq 0 ]; then
     exit 0
 fi
 echo "Unpushed commits: $AHEAD"
+# v4 (2026-12-23): 생성물 충돌은 스스로 정리한다.
+#   12-20~22 사흘 연속, 매번 같은 생성물(지식 지도 atlas*.json)과 변경 기록장 충돌로 멈췄다.
+#   기록장은 .gitattributes 의 union 규칙이 양쪽 항목을 모두 남겨 합친다.
+#   지도 파일은 양쪽이 매일 다시 만드는 생성물이라 GitHub 판을 택한다.
+#   rebase 도중에는 「ours」가 GitHub 쪽(우리 커밋을 얹을 바탕)이다.
+#   그 밖의 파일이 충돌하면 지금처럼 되돌리고 멈춘다 — 사람이 쓴 내용은 기계가 고르지 않는다.
+GENERATED_FILES="atlas.json _ops/web/atlas.json atlas-search.json"
+is_generated() { case " $GENERATED_FILES " in *" $1 "*) return 0 ;; esac; return 1; }
+
 if ! git pull -q --rebase origin main; then
-    git rebase --abort >/dev/null 2>&1
-    fail "rebase-conflict — 로컬 커밋 ${AHEAD}개 보존됨, 수동 병합 필요"
+    ROUND=0
+    while [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; do
+        ROUND=$((ROUND + 1))
+        CONFLICTED=$(git diff --name-only --diff-filter=U)
+        if [ -z "$CONFLICTED" ] || [ "$ROUND" -gt 50 ]; then
+            git rebase --abort >/dev/null 2>&1
+            fail "rebase-stuck — 로컬 커밋 ${AHEAD}개 보존됨, 수동 병합 필요"
+        fi
+        for f in $CONFLICTED; do
+            if ! is_generated "$f"; then
+                git rebase --abort >/dev/null 2>&1
+                fail "rebase-conflict file=$f — 로컬 커밋 ${AHEAD}개 보존됨, 수동 병합 필요"
+            fi
+            git checkout --ours -- "$f" && git add -- "$f"
+            echo "  ↺ 생성물 충돌 정리(GitHub 판 채택): $f"
+        done
+        if ! GIT_EDITOR=true git rebase --continue >/dev/null 2>&1; then
+            # 정리한 결과 커밋이 비게 되면 continue 가 실패한다 — 그 커밋은 건너뛴다.
+            if [ -z "$(git diff --name-only --diff-filter=U)" ] && git diff --cached --quiet; then
+                git rebase --skip >/dev/null 2>&1 || true
+            fi
+        fi
+    done
 fi
 git push -q origin main || fail "push-rejected"
 git fetch -q origin main || fail "verify-fetch-failed"
