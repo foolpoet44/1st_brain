@@ -1,6 +1,6 @@
 # 지도 — 위키·프로젝트·결정 문서 한 줄 목록
 
-> 자동 생성 2026-12-22 · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.
+> 자동 생성 2026-12-23 · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.
 > 문서 159편 · 확인된 요약 159편 · ✎ AI 초안(확인 전) 0편 · ≈ 자동 발췌 0편.
 > 쓰는 법: 여기서 읽을 문서를 고르고, 그 문서의 Compiled Truth 부터 읽는다.
 
