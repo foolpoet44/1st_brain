@@ -215,7 +215,9 @@ jobs:
         run: |
           git config --global user.name "Hermes Cloud Agent"
           git config --global user.email "hermes@agentic.engineering"
-          git add Atoms/signals/
+          # 신호 원천이 없어 분석을 건너뛴 주에는 Atoms/signals/ 가 아직 없을 수 있다.
+          # 없는 경로를 `git add` 하면 fatal(exit 128)로 죽으므로 있을 때만 add 한다.
+          if [ -d Atoms/signals ]; then git add Atoms/signals/; fi
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
