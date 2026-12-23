@@ -1,7 +1,7 @@
 ---
 title: AX Internalization (AI Transformation)
 created: 2026-04-14
-updated: 2026-07-18
+updated: 2026-12-18
 type: concept
 status: growing
 tags: [ax, transformation, ai, internalization]

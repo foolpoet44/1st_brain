@@ -1,3 +1,10 @@
 #!/bin/sh
-# 모든 커밋 직전에 비밀키 문지기를 부른다 (2026-12-19). 오탐이 확실할 때만 git commit --no-verify.
-exec python3 "$(git rev-parse --show-toplevel)/_ops/scripts/secret_guard.py"
+# 모든 커밋 직전에 두 문지기를 부른다. 밤 11시 자동 저장(scripts/sync_brain.sh)의 커밋도 여기를 지난다.
+ROOT="$(git rev-parse --show-toplevel)"
+
+# ① 머리말 날짜 (2026-12-23): 본문이 바뀐 노트의 updated 를 오늘(KST)로 맞추고 다시 스테이징한다.
+#    날짜를 먼저 고쳐야 아래 비밀키 검사가 최종 커밋 내용을 본다. 이 단계는 커밋을 막지 않는다.
+python3 "$ROOT/_ops/scripts/frontmatter_dates.py"
+
+# ② 비밀키 문지기 (2026-12-19): 의심이 있으면 커밋을 막는다. 오탐이 확실할 때만 git commit --no-verify.
+exec python3 "$ROOT/_ops/scripts/secret_guard.py"
