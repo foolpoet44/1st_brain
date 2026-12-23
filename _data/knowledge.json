@@ -1,5 +1,229 @@
 [
  {
+  "path": "KNOWLEDGE_PULSE.md",
+  "url": "/KNOWLEDGE_PULSE.html",
+  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
+  "dir": "root",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/analyses/REPORT_IO-PSYCH_2026-12-19-20.md",
+  "url": "/outputs/analyses/REPORT_IO-PSYCH_2026-12-19-20.html",
+  "title": "심리학·행동연구 통합 리포트 — 계기 앞의 두 층",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-11-04.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-11-04.html",
+  "title": "🌅 HR Tech Morning Briefing — 2026.11.04",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-20.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-20.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-20",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-21.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-21.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-21",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-22.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-22.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-22",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-23.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-23.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-23",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.html",
+  "title": "I/O Psychology Daily Briefing — 2026-12-12",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-20.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-20.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-20 | 사람을 어디에 둘 것인가",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-21.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-21.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-21 | 넘긴 일은 어디로 돌아오는가",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-22.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-22.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-22 | 압력은 어디에 걸리는가",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-23.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-23.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-23 | 판단을 만드는 조건 — 지시·연습·대기·침묵·문화",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-20.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-20.html",
+  "title": "🌊 파는 사람과 사는 사람 — 외국인 5조3,704억 순매도, 코스피는 +1.70%",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-21.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-21.html",
+  "title": "🌊 만기가 끝난 뒤 — 사상 최대 계약 만료일 다음의 시장",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-22.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-22.html",
+  "title": "🌊 하루의 1조3천억, 7주의 20조 — 오늘의 매수자는 내일도 매수자인가",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-23.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-23.html",
+  "title": "🌊 331대 0 — 의회는 하나였고, 시장은 갈렸다",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-20.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-20.html",
+  "title": "🧠 지식 대사 리포트 — 2026-12-19 (회로를 놓은 날, 소화는 멈춘 날)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-21.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-21.html",
+  "title": "🧠 지식 대사 리포트 — 2026-12-20 (검진기를 들여온 날, 위키는 그대로인 날)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-22.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-22.html",
+  "title": "🧠 지식 대사 리포트 — 2026-12-21 (판정은 나왔고, 서명은 아직 없다)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-23.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-23.html",
+  "title": "🧠 지식 대사 리포트 — 2026-12-22 (판정은 8건, 서명은 0건)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-10-25_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-10-25_hermes.html",
+  "title": "🌙 저녁 성찰 (Evening Reflect) — 2026-10-25",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-20_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-20_hermes.html",
+  "title": "저녁 성찰 — 2026-12-20 (지도는 영토가 아니다. 그런데 지도로 걷는 사람에게는 영토다)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-20_hermes_evening.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-20_hermes_evening.html",
+  "title": "저녁 성찰 — 2026-12-20 저녁 (성공했다고 적힌 작업, 늘지 않은 숫자)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-21_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-21_hermes.html",
+  "title": "저녁 성찰 — 2026-12-21 저녁 (판정은 나왔고, 서명은 아직 없다)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-22_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-22_hermes.html",
+  "title": "저녁 성찰 — 2026-12-22 저녁 (초안은 두 번 나왔고, 적용은 아직 없다)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-23.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-23.html",
+  "title": "저녁 성찰 — 2026-12-23 (고치는 손이 처음 움직인 날)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-23_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-23_hermes.html",
+  "title": "저녁 성찰 — 2026-12-23 저녁 (판정 여덟 건은 사건이 아니라 상태였다)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/daily-reflect/TELEGRAM_SEND_LOG_2026-10-25.md",
+  "url": "/outputs/daily-reflect/TELEGRAM_SEND_LOG_2026-10-25.html",
+  "title": "📤 텔레그램 전송 로그 — 2026-10-25",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/telegram-reports/STAGE_A_DECISIONS_2026-12-21.md",
+  "url": "/outputs/telegram-reports/STAGE_A_DECISIONS_2026-12-21.html",
+  "title": "위키 편입 판정 초안 — 2026-12-21 (적용 전 검토용)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/telegram-reports/STAGE_A_DECISIONS_2026-12-22.md",
+  "url": "/outputs/telegram-reports/STAGE_A_DECISIONS_2026-12-22.html",
+  "title": "위키 편입 판정 초안 — 2026-12-22 (적용 전 검토용)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "outputs/telegram/LATEST.md",
+  "url": "/outputs/telegram/LATEST.html",
+  "title": "텔레그램 카드 인덱스 (최신이 위)",
+  "dir": "outputs",
+  "date": "2026-12-23"
+ },
+ {
+  "path": "wiki/concepts/ax-internalization.md",
+  "url": "/wiki/concepts/ax-internalization.html",
+  "title": "AX Internalization (AI Transformation)",
+  "dir": "wiki",
+  "date": "2026-12-23"
+ },
+ {
   "path": "outputs/daily-reflect/REFLECT_2026-12-22.md",
   "url": "/outputs/daily-reflect/REFLECT_2026-12-22.html",
   "title": "저녁 성찰 — 2026-12-22 (재는 손과 고치는 손)",
@@ -24,13 +248,6 @@
   "path": "CLAUDE.md",
   "url": "/CLAUDE.html",
   "title": "CSP-Brain — Agent Operating Manual",
-  "dir": "root",
-  "date": "2026-12-20"
- },
- {
-  "path": "KNOWLEDGE_PULSE.md",
-  "url": "/KNOWLEDGE_PULSE.html",
-  "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
   "dir": "root",
   "date": "2026-12-20"
  },
@@ -311,13 +528,6 @@
   "path": "wiki/concepts/autonomous-factory.md",
   "url": "/wiki/concepts/autonomous-factory.html",
   "title": "Autonomous Factory (자율공장)",
-  "dir": "wiki",
-  "date": "2026-12-18"
- },
- {
-  "path": "wiki/concepts/ax-internalization.md",
-  "url": "/wiki/concepts/ax-internalization.html",
-  "title": "AX Internalization (AI Transformation)",
   "dir": "wiki",
   "date": "2026-12-18"
  },
@@ -658,37 +868,9 @@
   "date": "2026-12-17"
  },
  {
-  "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_HR-TECH_2026-11-04.md",
-  "url": "/Users/dkmac/csp-brain/outputs/briefings/BRIEFING_HR-TECH_2026-11-04.html",
-  "title": "🌅 HR Tech Morning Briefing — 2026.11.04",
-  "dir": "Users",
-  "date": "2026-12-16"
- },
- {
   "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.md",
   "url": "/Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.html",
   "title": "🧠 I/O 심리학 브리핑 — 2026-10-22",
-  "dir": "Users",
-  "date": "2026-12-16"
- },
- {
-  "path": "Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md",
-  "url": "/Users/dkmac/csp-brain/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.html",
-  "title": "I/O Psychology Daily Briefing — 2026-12-12",
-  "dir": "Users",
-  "date": "2026-12-16"
- },
- {
-  "path": "Users/dkmac/csp-brain/outputs/daily-reflect/REFLECT_2026-10-25_hermes.md",
-  "url": "/Users/dkmac/csp-brain/outputs/daily-reflect/REFLECT_2026-10-25_hermes.html",
-  "title": "🌙 저녁 성찰 (Evening Reflect) — 2026-10-25",
-  "dir": "Users",
-  "date": "2026-12-16"
- },
- {
-  "path": "Users/dkmac/csp-brain/outputs/daily-reflect/TELEGRAM_SEND_LOG_2026-10-25.md",
-  "url": "/Users/dkmac/csp-brain/outputs/daily-reflect/TELEGRAM_SEND_LOG_2026-10-25.html",
-  "title": "📤 텔레그램 전송 로그 — 2026-10-25",
   "dir": "Users",
   "date": "2026-12-16"
  },
