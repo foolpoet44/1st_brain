@@ -4,7 +4,63 @@
   "url": "/KNOWLEDGE_PULSE.html",
   "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
   "dir": "root",
-  "date": "2026-12-23"
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-24.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-24.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-24",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-24.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-24.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-24 | 판단을 넘긴 자리 — 부하·형식·측정·정서·역량",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-24.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-24.html",
+  "title": "🌊 3.4%를 받고 웃은 시장 — 물가를 읽은 채권, 전쟁을 뺀 주식",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-24.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-24.html",
+  "title": "🧠 지식 대사 리포트 — 2026-12-23 (성공은 보고됐고, 산출은 없었다)",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-24.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-24.html",
+  "title": "저녁 성찰 — 2026-12-24 (쓴 날, 접수된 날, 찾을 수 있게 된 날)",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-24_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-24_hermes.html",
+  "title": "저녁 성찰 — 2026-12-24 저녁 (판정은 돌아왔고, 사람 자리는 비어 있었다)",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/stage-a-ops/STAGE-A_DRAFT_2026-12-24.md",
+  "url": "/outputs/stage-a-ops/STAGE-A_DRAFT_2026-12-24.html",
+  "title": "위키 편입 판정 초안 — 2026-12-24",
+  "dir": "outputs",
+  "date": "2026-12-24"
+ },
+ {
+  "path": "outputs/telegram/LATEST.md",
+  "url": "/outputs/telegram/LATEST.html",
+  "title": "텔레그램 카드 인덱스 (최신이 위)",
+  "dir": "outputs",
+  "date": "2026-12-24"
  },
  {
   "path": "outputs/analyses/REPORT_IO-PSYCH_2026-12-19-20.md",
@@ -206,13 +262,6 @@
   "path": "outputs/telegram-reports/STAGE_A_DECISIONS_2026-12-22.md",
   "url": "/outputs/telegram-reports/STAGE_A_DECISIONS_2026-12-22.html",
   "title": "위키 편입 판정 초안 — 2026-12-22 (적용 전 검토용)",
-  "dir": "outputs",
-  "date": "2026-12-23"
- },
- {
-  "path": "outputs/telegram/LATEST.md",
-  "url": "/outputs/telegram/LATEST.html",
-  "title": "텔레그램 카드 인덱스 (최신이 위)",
   "dir": "outputs",
   "date": "2026-12-23"
  },
