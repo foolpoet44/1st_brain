@@ -4,7 +4,56 @@
   "url": "/KNOWLEDGE_PULSE.html",
   "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
   "dir": "root",
-  "date": "2026-12-24"
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-25.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-25.html",
+  "title": "🌅 아침 지평 — HR Tech 브리핑 | 2026-12-25",
+  "dir": "outputs",
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-25.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-25.html",
+  "title": "I/O 심리학·행동·인지 브리핑 — 2026-12-25 | 증거의 다섯 관문 — 입구·문구·합의·일치·임명",
+  "dir": "outputs",
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-25.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-25.html",
+  "title": "🌊 6개월을 산 시장, 5시간을 놓친 시장",
+  "dir": "outputs",
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-25.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-25.html",
+  "title": "🧠 지식 대사 리포트 — 2026-12-24 (판정은 돌아왔고, 순서는 아직 없다)",
+  "dir": "outputs",
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-25.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-25.html",
+  "title": "저녁 성찰 — 2026-12-25 (나흘이 하룻밤으로 줄고, 열셋이 다섯에서 멈춘 날)",
+  "dir": "outputs",
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-25_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-25_hermes.html",
+  "title": "저녁 성찰 — 2026-12-25 저녁 (같은 서류가 매일 다른 이름을 얻었다)",
+  "dir": "outputs",
+  "date": "2026-12-25"
+ },
+ {
+  "path": "outputs/telegram/LATEST.md",
+  "url": "/outputs/telegram/LATEST.html",
+  "title": "텔레그램 카드 인덱스 (최신이 위)",
+  "dir": "outputs",
+  "date": "2026-12-25"
  },
  {
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-24.md",
@@ -52,13 +101,6 @@
   "path": "outputs/stage-a-ops/STAGE-A_DRAFT_2026-12-24.md",
   "url": "/outputs/stage-a-ops/STAGE-A_DRAFT_2026-12-24.html",
   "title": "위키 편입 판정 초안 — 2026-12-24",
-  "dir": "outputs",
-  "date": "2026-12-24"
- },
- {
-  "path": "outputs/telegram/LATEST.md",
-  "url": "/outputs/telegram/LATEST.html",
-  "title": "텔레그램 카드 인덱스 (최신이 위)",
   "dir": "outputs",
   "date": "2026-12-24"
  },
