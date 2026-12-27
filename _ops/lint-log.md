@@ -194,3 +194,32 @@ status: Active
 ### 다음 확인
 - 깨진 링크 상위 항목은 대상 문서 이름을 맞추거나 머리말 aliases 로 이어 준다.
 - 고아가 많은 영역은 금요일 결재 항목으로 올려 위키 문서와 잇는다.
+
+## 2026-12-28 주간 볼트 검진 (자동, vault_health.py)
+
+### 연결 상태
+- 지식 문서 444편 중 다른 문서가 한 번도 가리키지 않는 고아 노트는 290편 (지난번과 같음).
+- 고아가 가장 많은 곳: `Atoms` 230/237, `projects/ex-intelligence` 44/45, `projects/ax-internalization` 7/7
+- 깨진 링크는 355곳을 가리키며 모두 944번 나온다 (지난번보다 +109).
+- 가장 많이 깨진 링크: `[[Economic Freedom]]` 228번, `[[OKA Project]]` 98번, `[[human-gate-design-patterns]]` 23번, `[[measurement-unit-mismatch]]` 15번, `[[hr-tech-evidence-bank]]` 12번
+
+### 문서 구조 (Compiled Truth / Timeline / 머리말 / 인식 상태 표시)
+| 영역 | 문서 | Compiled Truth | Timeline | 머리말 | 인식 표시 |
+| :-- | --: | --: | --: | --: | --: |
+| wiki | 145 | 76 | 81 | 145 | 45 |
+| projects | 62 | 7 | 7 | 62 | 0 |
+| Atoms | 237 | 2 | 6 | 3 | 0 |
+
+### 미처리 inbox
+- 처리 표시가 없는 inbox 문서 7편 (지난번보다 +1).
+  - `inbox/notes/2026-12-13.md`
+  - `inbox/notes/2026-12-24-텔레그램-활용-대화.md`
+  - `inbox/notes/CEO-2025-신년사.md`
+  - `inbox/notes/DX-Transformation.md`
+  - `inbox/notes/Dashboard-2025.md`
+  - `inbox/notes/SO-001-스마트팩토리-자동화.md`
+  - `inbox/raw/inbox.md`
+
+### 다음 확인
+- 깨진 링크 상위 항목은 대상 문서 이름을 맞추거나 머리말 aliases 로 이어 준다.
+- 고아가 많은 영역은 금요일 결재 항목으로 올려 위키 문서와 잇는다.
