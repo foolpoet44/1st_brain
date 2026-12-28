@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-18
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 금리
   - 환율
@@ -12,6 +11,9 @@ tags:
   - 자산배분
   - 추론경제
   - 2027전망
+processed: true
+processed_date: 2026-12-28
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-28(보류 11편 재판정 표). 하루 시황이며 외국인 선물 방향이 통계와 해설에서 서로 다르다."
 ---
 
 # 🌊 2026년 12월 5주 — 5,153선의 회복, 1,344원의 환율, 그리고 추론값이 무너진 자리의 임대료

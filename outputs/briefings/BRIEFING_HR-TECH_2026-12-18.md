@@ -3,6 +3,9 @@ type: briefing
 date: 2026-12-18
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-18

@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-23
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 외국인순매도
   - 반도체수출통제
@@ -15,6 +14,9 @@ tags:
   - 국민연금
   - 자산배분2027
   - 환율
+processed: true
+processed_date: 2026-12-28
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-28(보류 11편 재판정 표). 하루 사건이 중심이고 수출통제법은 12-28 브리핑이 더 최신이다."
 ---
 
 # 🌊 331대 0 — 의회는 하나였고, 시장은 갈렸다

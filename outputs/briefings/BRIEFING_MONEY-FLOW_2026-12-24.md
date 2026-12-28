@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-24
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 미래대응기금
   - 시장중립
@@ -15,6 +14,9 @@ tags:
   - 외국인귀환
   - 커브스팁
   - 환율
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 🌊 3.4%를 받고 웃은 시장 — 물가를 읽은 채권, 전쟁을 뺀 주식

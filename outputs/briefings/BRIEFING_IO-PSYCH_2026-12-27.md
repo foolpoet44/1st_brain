@@ -5,6 +5,9 @@ domain: IO-PSYCH
 status: Active
 source: arXiv (cs.AI, cs.CL, cs.SE, econ.TH)
 tags: [io-psychology, negotiation, anchoring, loss-aversion, judge-bias, sycophancy, onboarding, capability-claims]
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/concepts/ai-evaluation-system.md, wiki/concepts/ai-recruitment-behavioral-economics.md, wiki/concepts/talent-development-vertical-workflow.md"
 ---
 
 # I/O 심리학 일일 브리핑 — 빌려온 기준, 세운 기준

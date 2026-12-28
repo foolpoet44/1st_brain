@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-25
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 측정단위
   - 신입채용
@@ -11,6 +10,9 @@ tags:
   - 정의계층
   - 고용전망
   - 코딩도구
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-12-20-junior-pipeline-contraction.md, wiki/concepts/work-network-data-governance.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-25

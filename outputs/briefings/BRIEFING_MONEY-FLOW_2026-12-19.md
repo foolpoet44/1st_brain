@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-19
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 금리
   - 환율
@@ -13,6 +12,9 @@ tags:
   - 2027전망
   - 만장일치
   - 현금비중
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 🌊 세 개의 금리, 하나의 만장일치 — 환율 1,349.90원과 현금 3.5%

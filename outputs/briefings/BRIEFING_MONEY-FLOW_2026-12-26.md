@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-26
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 국민연금한도축소
   - 상대성과급
@@ -15,6 +14,9 @@ tags:
   - 연말휴장
   - 배당락
   - 측정의단위
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 큰 손은 문을 좁혔고, 전망은 폭을 넓혔다

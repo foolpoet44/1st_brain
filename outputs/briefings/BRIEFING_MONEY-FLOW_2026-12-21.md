@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-21
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 만기
   - 네마녀의날
@@ -14,6 +13,9 @@ tags:
   - 산타랠리
   - 엔캐리
   - 개인예탁금
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 🌊 만기가 끝난 뒤 — 사상 최대 계약 만료일 다음의 시장

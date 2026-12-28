@@ -10,7 +10,9 @@ tags:
   - coordination-latency
   - spiral-of-silence
   - conformity-culture
-processed: false
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-23-condition-design-judgment.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-23

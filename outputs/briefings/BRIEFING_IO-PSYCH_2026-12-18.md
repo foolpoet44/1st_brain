@@ -11,7 +11,9 @@ tags:
   - competency-assessment
   - path-audit
   - human-ai-collaboration
-processed: false
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-18

@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-25
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 미중휴전
   - 수출통제현대화법
@@ -15,6 +14,9 @@ tags:
   - 회사채스프레드
   - 산타랠리
   - 시간
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 🌊 6개월을 산 시장, 5시간을 놓친 시장

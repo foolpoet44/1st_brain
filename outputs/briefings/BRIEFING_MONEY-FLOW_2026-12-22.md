@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-22
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 기관순매수
   - 외국인순매도
@@ -15,6 +14,9 @@ tags:
   - 환율
   - HBM
   - PCE
+processed: true
+processed_date: 2026-12-28
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-28(보류 11편 재판정 표). 하루 시황이며 S&P500 전고점 대비 -16%는 약 -6%의 오류다."
 ---
 
 # 🌊 하루의 1조3천억, 7주의 20조 — 오늘의 매수자는 내일도 매수자인가

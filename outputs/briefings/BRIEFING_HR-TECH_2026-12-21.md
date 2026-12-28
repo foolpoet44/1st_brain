@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-21
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 알고리즘관리
   - HumanGate
@@ -12,6 +11,9 @@ tags:
   - 콜로라도ADMT
   - EU품질일자리법
   - 노동시장계측
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-21-algorithmic-signature-gate.md, wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-21

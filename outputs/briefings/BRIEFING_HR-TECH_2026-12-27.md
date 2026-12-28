@@ -5,6 +5,9 @@ domain: HR-TECH
 status: Active
 tags: [hr-tech, agentic-recruiting, measurement-unit, workforce-planning, regulatory-subsidiarity, korea-hr, last-mile-acceptance]
 source_count: 11
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-27-hiring-measurement-shift.md"
 ---
 
 # 한 칸 위에서 재는 사람들 — 채용의 손실은 우리가 세지 않는 칸에서 일어난다

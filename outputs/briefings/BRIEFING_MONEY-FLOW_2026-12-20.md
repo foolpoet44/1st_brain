@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-20
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 수급
   - 외국인순매도
@@ -14,6 +13,9 @@ tags:
   - 달러강세
   - 비트코인
   - 중앙은행독립성
+processed: true
+processed_date: 2026-12-28
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-28(보류 11편 재판정 표). 주간 등락과 수급이 중심이다."
 ---
 
 # 🌊 파는 사람과 사는 사람 — 외국인 5조3,704억 순매도, 코스피는 +1.70%

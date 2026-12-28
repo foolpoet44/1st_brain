@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-23
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 인과귀속
   - 조용한채용동결
@@ -12,6 +11,9 @@ tags:
   - 단식부기
   - 자동화순응
   - 신뢰벡터
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-23-ai-ledger-single-entry.md, wiki/signals/2026-11-23-anthropic-working-with-ai.md, wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-23

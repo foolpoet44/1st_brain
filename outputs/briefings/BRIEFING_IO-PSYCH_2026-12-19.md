@@ -12,7 +12,9 @@ tags:
   - help-seeking
   - engagement-construct
   - reflexivity
-processed: false
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/concepts/reflexivity-of-measurement.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-19

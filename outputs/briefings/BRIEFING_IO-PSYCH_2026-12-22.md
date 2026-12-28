@@ -11,7 +11,9 @@ tags:
   - inference-without-observation
   - intervention-simulation
   - interview-anxiety
-processed: false
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/concepts/agentic-recruitment-proxy.md, wiki/concepts/data-sensing.md, wiki/concepts/ai-adoption-psychological-contract.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-22

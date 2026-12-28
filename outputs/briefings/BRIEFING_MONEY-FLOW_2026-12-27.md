@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-27
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 사흘휴장
   - 비트코인연간하락
@@ -15,6 +14,9 @@ tags:
   - 달러예금
   - 주주환원
   - 원화강세
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-05-18-ai-boom-labor-distribution.md"
 ---
 
 # 반토막은 사실이 아니라 기준이다 — 사흘 멈춘 시장에서 값이 매겨지는 방식

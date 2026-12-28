@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-26
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 자동화결정
   - 고지의무
@@ -11,6 +10,9 @@ tags:
   - 능력구매
   - 관계적계약
   - 증언
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-12-21-algorithmic-signature-gate.md, wiki/signals/2026-12-20-junior-pipeline-contraction.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-26

@@ -5,6 +5,9 @@ domain: IO-PSYCH
 status: Active
 source: arXiv (cs.HC, cs.MA, cs.CL, econ.GN)
 tags: [io-psychology, fairness-perception, readiness-work, variance-decomposition, psychometric-validity]
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/concepts/gma-predictive-validity.md, wiki/concepts/agentic-recruitment-proxy.md, wiki/concepts/placement-as-design-variable.md"
 ---
 
 # I/O 심리학 일일 브리핑 — 경계를 그은 자리

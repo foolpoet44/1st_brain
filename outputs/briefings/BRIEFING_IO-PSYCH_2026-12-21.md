@@ -12,7 +12,9 @@ tags:
   - synthetic-pretesting
   - delegated-voice
   - team-coadaptation
-processed: false
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/concepts/delegated-judgment-return-ledger.md, wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-21

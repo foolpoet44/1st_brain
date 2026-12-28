@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-24
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - ai배당
   - 임금분배
@@ -12,6 +11,9 @@ tags:
   - 인력계측
   - 증언저자권
   - 소유권
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/signals/2026-05-18-ai-boom-labor-distribution.md, wiki/concepts/work-network-data-governance.md, wiki/concepts/data-sensing.md, wiki/concepts/employee-voice-listening.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-24

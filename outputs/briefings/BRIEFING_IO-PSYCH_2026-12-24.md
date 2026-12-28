@@ -11,7 +11,9 @@ tags:
   - ai-agent-toxicity
   - metacognitive-scaffolding
   - judgment-residue
-processed: false
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-24-review-workload-paradox.md, wiki/concepts/ai-evaluation-system.md, wiki/concepts/data-sensing.md, wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-24

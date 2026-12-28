@@ -3,6 +3,9 @@ type: briefing
 date: 2026-12-17
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a merge → wiki/concepts/agentic-recruitment-proxy.md, wiki/concepts/bp-signal-intelligence.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-17

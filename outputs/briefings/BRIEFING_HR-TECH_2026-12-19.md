@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-19
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 직원경험
   - AI신뢰
@@ -12,6 +11,9 @@ tags:
   - 측정단위
   - 2026결산
   - 시간의행선지
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-19-time-destination-and-explanation-deficit.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-19

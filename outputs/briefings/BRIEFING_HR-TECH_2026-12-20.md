@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-20
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 신입채용
   - 암묵지
@@ -12,6 +11,9 @@ tags:
   - HR주도권
   - 음성면접
   - 2026결산
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-20-junior-pipeline-contraction.md, wiki/signals/2026-07-22-autonomous-hiring-paradox.md, wiki/concepts/agentic-recruitment-proxy.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-20

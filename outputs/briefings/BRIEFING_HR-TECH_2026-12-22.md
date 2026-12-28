@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-22
 domain: HR-TECH
 status: Active
-processed: false
 tags:
   - 확정의시점
   - 갱신되는평가
@@ -12,6 +11,9 @@ tags:
   - EUAI법시계
   - 종결필요성
   - 설명가능성
+processed: true
+processed_date: 2026-12-28
+processed_note: "stage-a new → wiki/signals/2026-12-22-regulation-three-clocks.md, wiki/signals/2026-07-22-autonomous-hiring-paradox.md, wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-22
