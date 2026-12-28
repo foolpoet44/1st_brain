@@ -603,3 +603,42 @@ Protocol 1-b `drive backfill` (CSP 지시). Drive 신규 16건 중 1건 편입, 
 - `캐싱 기반 컴플라이언스 설계` → wiki/concepts/caching-based-compliance-design.md / **new**
 - EXI 스킬체계 ' - 복사' xlsx → skip (사본)
 - AI/ML 서적 PDF 12건 + zip → observed (제3자 저작물, 본문 수입 안 함)
+
+## 2026-12-28 — 브리핑 결재 편입 (12-19~12-28 초안)
+CSP 결재(2026-12-28): 34편 중 승인 20, 보류 14. 승인분은 `scripts/stage_a_ingest.py` 로 적용 후 재검증했다.
+- `BRIEFING_HR-TECH_2026-12-17.md` → wiki/concepts/agentic-recruitment-proxy.md / **merge** + wiki/concepts/bp-signal-intelligence.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-18.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-18.md` → wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-19.md` → wiki/signals/2026-12-19-time-destination-and-explanation-deficit.md / **new**
+- `BRIEFING_IO-PSYCH_2026-12-19.md` → wiki/concepts/reflexivity-of-measurement.md / **new**
+- `BRIEFING_HR-TECH_2026-12-20.md` → wiki/signals/2026-12-20-junior-pipeline-contraction.md / **new** + wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge** + wiki/concepts/agentic-recruitment-proxy.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-20.md` → wiki/concepts/placement-as-design-variable.md / **new**
+- `BRIEFING_HR-TECH_2026-12-21.md` → wiki/signals/2026-12-21-algorithmic-signature-gate.md / **new** + wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-21.md` → wiki/concepts/delegated-judgment-return-ledger.md / **new** + wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-22.md` → wiki/signals/2026-12-22-regulation-three-clocks.md / **new** + wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge** + wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-23.md` → wiki/signals/2026-12-23-ai-ledger-single-entry.md / **new** + wiki/signals/2026-11-23-anthropic-working-with-ai.md / **merge** + wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-23.md` → wiki/signals/2026-12-23-condition-design-judgment.md / **new**
+- `BRIEFING_HR-TECH_2026-12-24.md` → wiki/signals/2026-05-18-ai-boom-labor-distribution.md / **merge** + wiki/concepts/work-network-data-governance.md / **merge** + wiki/concepts/data-sensing.md / **merge** + wiki/concepts/employee-voice-listening.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-24.md` → wiki/signals/2026-12-24-review-workload-paradox.md / **new** + wiki/concepts/ai-evaluation-system.md / **merge** + wiki/concepts/data-sensing.md / **merge** + wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-24.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-25.md` → wiki/signals/2026-12-25-evidence-gate.md / **new** + wiki/concepts/ai-evaluation-system.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-26.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-27.md` → wiki/signals/2026-12-27-hiring-measurement-shift.md / **new**
+- `BRIEFING_HR-TECH_2026-12-28.md` → wiki/signals/2026-12-28-ambiguous-loss-mobility-ledger.md / **new**
+- `BRIEFING_IO-PSYCH_2026-12-28.md` → wiki/concepts/role-constitution.md / **new** + wiki/concepts/leader-member-exchange.md / **merge**
+- 보류 14편: HR-TECH 12-25·12-26, IO-PSYCH 12-22·12-26·12-27, MONEY-FLOW 12-18~12-23·12-25·12-27·12-28 (사유는 처리 기록의 `held`)
+
+## 2026-12-28 — 보류 3편 재판정 편입
+CSP 승인(2026-12-28): 새 노트 없이 기존 문서에 병합했다. 위 보류 14편 가운데 3편이 편입되어 11편이 남는다.
+- `BRIEFING_HR-TECH_2026-12-25.md` → wiki/signals/2026-12-20-junior-pipeline-contraction.md / **merge** + wiki/concepts/work-network-data-governance.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-26.md` → wiki/signals/2026-12-21-algorithmic-signature-gate.md / **merge** + wiki/signals/2026-12-20-junior-pipeline-contraction.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-26.md` → wiki/concepts/gma-predictive-validity.md / **merge** + wiki/concepts/agentic-recruitment-proxy.md / **merge** + wiki/concepts/placement-as-design-variable.md / **merge**
+
+## 2026-12-28 — 보류 11편 재판정 (7편 병합, 4편 종결)
+CSP 승인(2026-12-28): 새 노트 없이 7편을 골라 병합하고, 4편은 편입하지 않고 닫았다. 12-28 결재의 보류분은 남지 않았다.
+- `BRIEFING_IO-PSYCH_2026-12-22.md` → wiki/concepts/agentic-recruitment-proxy.md / **merge** + wiki/concepts/data-sensing.md / **merge** + wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-27.md` → wiki/concepts/ai-evaluation-system.md / **merge** + wiki/concepts/ai-recruitment-behavioral-economics.md / **merge** + wiki/concepts/talent-development-vertical-workflow.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-19.md` · `12-21` · `12-25` · `12-28` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-27.md` → wiki/signals/2026-05-18-ai-boom-labor-distribution.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-18.md` · `12-20` · `12-22` · `12-23` → **종결(편입 안 함)**. 사유는 각 브리핑의 `processed_note`
+- 투자 원칙(`economic-freedom`) 조항 제안은 CSP가 직접 정할 일이라 옮기지 않았다.
