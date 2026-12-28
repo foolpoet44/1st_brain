@@ -1,0 +1,38 @@
+---
+title: "검토 부하의 역설 — AI 초안이 정확해질수록 승인자의 일이 늘어난다"
+summary: "AI 초안이 정확해질수록 승인자의 검증 부담이 늘어나는 역설"
+type: signal
+created: 2026-12-28
+updated: 2026-12-28
+status: seed
+tags: ["ai-assisted-work", "review-workload", "verification-burden", "decision-fatigue", "human-in-the-loop"]
+related_to:
+  - "[[decision-fatigue]]"
+  - "[[ai-evaluation-system]]"
+  - "[[execution-surface]]"
+source: "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-24.md"
+generated: {by: ai-assisted-ingest, at: 2026-12-28}
+evidence: mixed
+---
+# 검토 부하의 역설 — AI 초안이 정확해질수록 승인자의 일이 늘어난다
+
+## Compiled Truth
+
+<!-- stage-a:begin id=39b6575ad7d74c25 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-24.md rev=d36e90b508eb sha=6c07239330e4a0963875e5cd2745192366dad2676601d97968747c6faa3e128a -->
+- **논문**: Qichuan Yin, Linwei Xin (2026), 'Better Reviews, Busier Area Chairs', arXiv:2612.31382v1. 베이지안 프레임워크(정리 3.3·4.1)와 PeerReview Bench(Kim et al., 2026a)를 결합한 반합성 실험으로, 모의 영역위원이 고정된 신뢰도 목표에 도달하기 위해 추가로 들여야 하는 최소 검증 비용을 작업량으로 정의한다. [confirmed]
+- **역설**: AI 초안은 개별 리뷰의 정확도를 올린다. 그런데 같은 신뢰도 목표에 도달하는 데 필요한 상위 검토자의 추가 검증 노력은 **48% 더** 들었다(2속성 예시). 원인은 **오차의 상관**이다 — AI 초안들이 서로 비슷한 방식으로 틀리기 때문에 리포트 사이의 반복이 늘고, '세 사람이 같은 말을 한다'는 정보가 줄어든다. [confirmed]
+- **해법은 10%**: 한 속성에 10% 무게의 독립적 인간 판단을 넣으면 작업량이 인간만 있을 때의 기준선보다 **14% 아래로** 내려가고 정확도 이득은 유지된다. 이론 문턱은 e_H = 1/10 이며, 검토자가 그 10%가 어디에 있는지 몰라도 '적어도 그만큼은 있다'는 사실만 알아도 증가를 피할 수 있다. [confirmed]
+- **HR 옮김**: AI 가 성과 코멘트 초안을 쓰면 줄어드는 것은 초안을 읽는 일이고, 조직이 요구하는 것은 초안이 맞는지 판정하는 일이다. 그 판정은 사라지지 않고 원래 하던 사람(팀장)에서 그 사람을 관리하는 사람으로 이동하며, 상위 관리자는 판정에 필요한 맥락을 가장 적게 가진 사람이다. 절감 시간의 수취인과 검증 부하의 수취인이 다르다. [inferred]
+- **처방**: 도입 승인 문서에 '초안 작성자 절감 시간'과 '승인자 검증 시간'을 분리해 적고, 승인 단계 인건비를 도입 예산에 넣는다. 승인자가 AI 가 손대지 않은 항목을 최소 1개(평가 항목 10개 중 1개) 직접 판단한다. [inferred]
+- **주의**: 실제 학회 운영 실험이 아니라 이론과 반합성 실험이며, 완성된 판정 구성을 통째로 비교했으므로 인과 귀속은 저자도 유보했다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-24]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-24.md`)
+<!-- stage-a:end id=39b6575ad7d74c25 -->
+
+---
+
+## Timeline
+
+### 2026-12-28
+
+- stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-24]])

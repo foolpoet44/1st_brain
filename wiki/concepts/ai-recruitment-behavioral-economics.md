@@ -1,7 +1,7 @@
 ---
 title: "AI Recruitment Solutions: Collaboration & Behavioral Economics"
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-12-28
 type: concept
 status: growing
 tags: [hr-tech, recruitment, behavioral-economics, collaboration, ai]
@@ -37,3 +37,14 @@ aliases: [행동 경제학 기반 채용, AI 협업 능력 측정]
 - 현재 시장의 주요 AI 채용 솔루션(Pymetrics, Arctic Shores, HireVue) 조사 및 협업 능력 측정 방식 분석.
 - 행동 경제학 데이터를 채용 의사결정에 활용하는 트렌드를 `csp-brain` 지식 자산으로 편입.
 - 관련 개념: [[ax-internalization|AX Internalization]], [[knowledge-capitalization|Knowledge Capitalization]]
+
+<!-- stage-a:begin id=7eae0fec016e635c source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-27.md rev=0e7ea216c6b8 sha=9e5dc00a2f4cf3cfaf7d3e972e9d789489f2f0ef8a9db7020dfaefeac9ae9c04 -->
+### 2026-12-27 — 첫 숫자를 말하지 않는 협상 대리인 (arXiv:2612.40817)
+
+- **연구**: 인간 협상 실험 세 개를 8개 모델로 재현했다(개별 결정 10,080회, 자율 협상 8,640회). 판매자에게 받아들일 최저가를 물었을 때 인간은 82.1%가 숫자를 말했지만 모델은 0.0~68.3%였고, 65~90%는 질문을 되돌렸다. [confirmed]
+- **지시하면 달라진다**: 먼저 제안하라고 지시하면 구매자 역할의 8개 모델 중 7개가 인간보다 더 공격적인 값을 불렀다. [confirmed]
+- **HR로 옮기면**: 연봉이나 단가 협상에 AI 대리인을 쓴다면 첫 숫자를 누가 말할지 미리 정해야 한다. 정하지 않으면 상대가 먼저 기준점을 세울 수 있다. [inferred]
+- ⚠️ 자동차·제약공장 등 거래 협상 실험이며 채용이나 연봉 협상을 시험한 것이 아니다. 되묻기가 실제로 얼마의 손해를 낳는지는 브리핑에 수치가 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-27]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-27.md`)
+<!-- stage-a:end id=7eae0fec016e635c -->

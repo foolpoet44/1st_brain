@@ -84,3 +84,13 @@ tags: [index, wiki]
 ### 시스템 자기 관찰 (Monthly Review)
 
 - [[2026-12-18-december-knowledge-activity-review|2026년 12월 지식 활동 종합 리뷰 — 감각은 돌아왔고, 소화는 멈춰 있다]]
+- [[2026-12-19-time-destination-and-explanation-deficit]]
+- [[2026-12-20-junior-pipeline-contraction]]
+- [[2026-12-21-algorithmic-signature-gate]]
+- [[2026-12-22-regulation-three-clocks]]
+- [[2026-12-23-ai-ledger-single-entry]]
+- [[2026-12-23-condition-design-judgment]]
+- [[2026-12-24-review-workload-paradox]]
+- [[2026-12-25-evidence-gate]]
+- [[2026-12-27-hiring-measurement-shift]]
+- [[2026-12-28-ambiguous-loss-mobility-ledger]]

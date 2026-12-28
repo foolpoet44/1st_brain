@@ -2,7 +2,7 @@
 title: "AI 의사결정의 준비도와 알고리즘 자기선호 편향"
 type: signal
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-28
 status: seed
 tags: ["ai-decision-making", "algorithmic-bias", "readiness", "self-preferencing", "hiring-fairness"]
 related_to:
@@ -39,3 +39,14 @@ evidence: mixed
 ### 2026-12-18
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-08-31]])
+
+<!-- stage-a:begin id=e29ebadd41e2e8ec source=outputs/briefings/BRIEFING_HR-TECH_2026-12-22.md rev=a4c04be0ce3d sha=74f9e95a64e26a975c22e74b9c00b6363f8017bdfeddf0b47c2c195ea74cd085 -->
+### 2026-12-22 — 에이전트 행동 규준과 채점자 분리
+
+- **에이전트를 사람과 같은 기준으로 채점한다** (Aptitude Research 2026 HR 테크 결산, 2026-12-18): Cornerstone의 **Agent Ready** 는 에이전트를 동일 직무의 사람과 같은 행동 기준(standard of conduct)으로 평가하며, 정확도가 아니라 **행동 판단(conduct judgment)** 을 재고 문서화된 증거 기록과 개발자용 **교정 명세**를 낸다. 같은 결산에서 SAP는 SuccessFactors 전반에 어시스턴트 15개·에이전트 62개를 얹은 'Autonomous HCM'을 내놓았고, Workday는 사람과 에이전트의 접근을 관장하는 **C1.ai 인수에 합의**했으며, Insygna는 NVIDIA·Microsoft·Okta가 있는 Open Secure AI Alliance에 합류해 에이전트를 '확장 인력(extended workforce)'으로 관리하는 쪽에 섰다. 결산의 문장은 "HR은 사람과 에이전트로 이루어진 인력을 관장하는 부서가 되고 있다"로 끝난다.
+- **이 문서의 논지에 붙는 조직 판본**: 이 문서는 알고리즘이 자기 산출물을 선호하는 편향(arXiv:2509.00462 — 자작 이력서를 67~82% 더 선호, 같은 LLM을 쓰면 단독과 확률 23~60% 상승)을 다뤘다. 에이전트 평가에서는 같은 편향이 **조직 형태**로 나타난다 — 에이전트를 파는 회사가 그 에이전트를 채점하는 도구도 팔 수 있다. 그래서 필요한 것이 **채점자 분리**(자사에 에이전트를 공급한 벤더의 평가 도구로 그 벤더의 에이전트를 평가하지 않음, 연 1회 제3자 표본 감사 10건)와 **권한 회수는 사람이**(권한 축소·정지의 '징계'를 자동 임계치로 집행하지 않고 지정된 사람이 사유를 적고 집행, 분기 1회 자동 집행 0건 확인)다.
+- **인용된 보조 수치**: AI 이니셔티브 중 기대한 투자수익을 온전히 내는 것은 **28%**, 기업 AI 프로젝트 실패의 **80%** 가 기술이 아니라 조직·인력 준비도 요인, Sapient Insights는 **48%** 의 조직만 인력 계획을 수행한다고 본다(모두 Cornerstone이 인용한 2차 자료).
+- ⚠️ 지금의 '에이전트 인사평가'는 성과급도 승진도 없는 채점이므로 평가라기보다 **자격 검사**에 가깝다. 28%·80%·48%는 인용 주체에 이해관계가 있는 수치이므로 분류학은 믿고 비율은 표시해 두고 읽는다.
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-22]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-22.md`)
+<!-- stage-a:end id=e29ebadd41e2e8ec -->

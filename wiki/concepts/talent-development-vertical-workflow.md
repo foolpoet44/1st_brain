@@ -1,7 +1,7 @@
 ---
 title: 육성 버티컬 워크플로우 (Talent & Capability Intelligence)
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-28
 type: concept
 status: seed
 tags: [hr, talent-development, skill-ontology, growth-coach, skill-gap, routing]
@@ -50,3 +50,14 @@ Phase 1 개인 성장 MVP(Growth Coach + Skill Intelligence 기초), Phase 2 조
 - Drive 전수 점검(2026-11-01 이후 대상)에서 편입. 세 원문의 육성 관련 설계를 한 문서로 통합했다.
 - 대화 정리 문서에 담긴 특정 고객·대상 인원·스킬 수 같은 운영 구체값은 옮기지 않았다.
 - 승격 조건: CSP가 MVP 범위와 구축 순서를 결정하면 `CSP 확인 YYYY-MM-DD` 후 해당 항목을 confirmed로 올린다.
+
+<!-- stage-a:begin id=eecc7172aedb7053 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-27.md rev=0e7ea216c6b8 sha=4227506d0884f351cb41058f75196f864e10d5f00e854212cd6d34e318937cce -->
+### 2026-12-27 — 일상 업무에 붙은 지원 (arXiv:2612.38707)
+
+- **연구**: 오픈소스 여름 프로그램 6곳의 학생 149명을 조사했다. 자기효능감으로 이어지는 경로는 커뮤니티 지원만 유의했고(β=.274, p=.009), 자기효능감은 실제 기여(β=.359)와 인지된 학습(β=.366)으로 이어졌다. [confirmed]
+- **이유로 제시된 것**: 참가자들은 커뮤니티 지원을 매일의 개발 활동에 붙어 있는 것으로, 프로그램·학교 지원은 절차적이고 실제 개발과 떨어진 것으로 경험했다. [confirmed]
+- **이 문서에 더하는 것**: 육성 지원을 설계할 때 양과 함께 그 지원이 실제 업무 흐름 안에 있는지도 확인한다. [inferred]
+- ⚠️ 브리핑은 프로그램·학교 지원의 효과를 "0"이라고 적었지만, 연구 결과는 **통계적으로 유의하지 않았다**는 것이다. 효과가 없음을 증명한 것이 아니며, 학생 대상 조사라 기업 온보딩에 그대로 옮길 수 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-27]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-27.md`)
+<!-- stage-a:end id=eecc7172aedb7053 -->

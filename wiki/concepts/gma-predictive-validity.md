@@ -2,7 +2,7 @@
 title: "일반 지능(GMA)의 직무성과 예측력 하락"
 type: concept
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-28
 status: seed
 tags: ["selection", "gma", "meta-analysis", "io-psychology"]
 related_to:
@@ -33,3 +33,14 @@ Demeke, Sackett, Nye 외(Journal of Business and Psychology, 2026.08) 메타분�
 ### 2026-09-30
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-09-16]])
+
+<!-- stage-a:begin id=2fa6242324675474 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-26.md rev=4255c27b71ca sha=b74665b2b87869c2ebdb30398274ff571840091be9cc0be4dcc428e7fe6bc315 -->
+### 2026-12-26 — 이름을 섞어도 예측력은 같다 (arXiv:2612.36608)
+
+- **이름 재배정 검정**: 수학 문항 337개와 학생 6,148명 자료에서, 이름 붙은 임베딩 점수의 문항 난이도 예측력은 R² .550이었다. 키워드를 무작위로 바꾼 판본도 .554였다(원 임베딩 .584). [confirmed] 예측력이 높다는 사실만으로는 그 점수가 이름대로의 것을 재는지 알 수 없다. [inferred]
+- **이름이 값을 한 곳은 변별**: 주제명이 붙은 42개 점수는 문항을 구별했다(AUC .800, 이름을 재배정하면 .553). 다만 난이도 예측력은 대조 집합들 사이에서 평범한 수준이었다. [confirmed]
+- **HR로 옮기면**: 이 문서가 다루는 "얼마나 잘 예측하나"와 "무엇을 재나"는 별개의 질문이다. 역량 평가 도구를 들일 때 이름을 섞은 대조군과 비교하고, 예측 타당도와 변별 타당도를 따로 보고할 수 있다. [inferred]
+- ⚠️ 수학 문항의 텍스트 점수를 다룬 연구이며 일반 지능 검사나 직무성과를 측정한 것이 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-26]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-26.md`)
+<!-- stage-a:end id=2fa6242324675474 -->

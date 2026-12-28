@@ -2,7 +2,7 @@
 title: "목소리·청취 — 말한 것이 수신되는가"
 type: concept
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-28
 status: seed
 tags: ["employee-voice", "organizational-listening", "psychological-safety", "ai-mediated-listening", "io-psychology"]
 aliases: ["목소리", "청취", "구성원 목소리", "employee voice", "organizational listening"]
@@ -55,3 +55,15 @@ evidence: mixed
 - 근거: [[BRIEFING_IO-PSYCH_2026-12-13]], [[BRIEFING_IO-PSYCH_2026-12-16]], [[BRIEFING_IO-PSYCH_2026-12-18]], HR-TECH 2026-12-13·16·18.
 - arXiv API로 세 논문(2609.38818, 2609.38788, 2611.23271)의 저자·날짜·초록 수치를 대조했고, 브리핑 서술과 일치했다.
 - 브리핑들이 제안한 개별 신호 노드(voice-retention-audit, bounded-disclosure-model, skip-level-meeting-design 등)는 만들지 않고 이 문서 한 곳에 모았다.
+
+<!-- stage-a:begin id=c924413d48a62be2 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-24.md rev=ecb8fbbde600 sha=f031c3b1d70246cd7914ced64784c7291954bde81d6c7b6abb43471b00a92455 -->
+### 2026-12-24 — 증언의 저자: 말하기 전에 남의 문장이 되는 경우
+
+- **영국 고용심판소 지침** (2026-12-23): 증인은 자신의 증언을 AI가 다시 쓰게 해서는 안 되며 증언에 대한 통제권을 계속 보유해야 하고, AI를 쓴 경우 정해진 확인 문구를 증언에 포함해야 한다. 사용 자체를 금지하지는 않으며, 증인 진술서의 문장·기밀정보·문서 길이에서 경계가 정해졌다. 배경에는 단독 청구가 16년 만에 최고라는 영국 보도가 있다.
+- 요지는 'AI를 쓰지 마라'가 아니라 **'AI가 쓴 문장은 증거가 아니다'** 다. 이 문서가 정리한 목소리의 소실 지점 세 곳(요약·경계된 공개·누가 빠지는가)에 네 번째가 붙는다: **작성 단계**. 수신되기 전에 이미 남의 문장이 되면 청취 구조를 아무리 잘 설계해도 도착하는 것은 그 사람의 목소리가 아니다.
+- 손실은 두 갈래다. 책임(아무도 그 문장을 자기 말로 인정하지 않는다)과 목소리(조직은 그 사람이 실제로 무엇을 느꼈는지 영원히 모른다).
+- 처방: 징계·조사·평가·증언 문서에 'AI 사용 범위 확인서'를 붙이고, AI가 문장을 대체한 비율이 30%를 넘으면 본인 진술을 다시 받는다. 조사 기록·개인정보를 공개 AI 도구에 입력하는 것은 금지한다.
+- 주의: 지침 원문은 확인하지 못했다(보도 요약). 확인 문구 문안·위반 시 증거 채택 여부·시행일은 미확인이며 영국 관할이다.
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-24]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-24.md`)
+<!-- stage-a:end id=c924413d48a62be2 -->
