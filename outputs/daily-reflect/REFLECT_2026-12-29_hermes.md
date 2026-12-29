@@ -8,6 +8,7 @@ tags:
   - 단위-불일치
   - 제자리
 status: Active
+updated: 2026-12-29
 ---
 
 # 저녁 성찰 — 2026-12-29 (남는 것은 내용이 아니라 놓인 자리다)
@@ -104,6 +105,14 @@ status: Active
 ### 어제 예측 채점 근거
 
 - 12-28 성찰 One Strategy 3항목 대조: ① 계기판 정합 → `data.json` 145 vs 실제 159, 33시간 무갱신 → 미이행. ② 고립 65 → 60 이하 → 66 → 미이행(역방향). ③ 닫은 4편 확인·투자 원칙 답 → `economic-freedom.md` 원칙 후보 절 신설(15개)이나 채택 0 → 부분.
+
+### 23:00 동기화 직후 실측 정정 (23:0x)
+
+- 22:00 측정 이후 `_ops/web/data.json` 이 12-29 22:21 KST 에 갱신됨: `last_update` = 2026-12-29 13:21:23 UTC, `total_atoms` = **159**. 실제 `wiki/` 노트 159편과 일치 — 본문의 "계기판 145 대 실제 159" 불일치는 이 시점에 해소됐다. 내일 아침 과제 2(계기판 정합)의 완료 기준은 이미 충족 상태이므로, 남은 확인은 "다음 갱신에서도 159를 유지하는가"이다.
+- 23:00 `scripts/sync_brain.sh` 1회 실행. 결과 `SYNC_OK c4f5c6f pushed=4`, 작업 트리 clean, `main...origin/main` 동기.
+- 푸시된 4커밋: 지식 1(`wiki/concepts/economic-freedom.md` +35/−1) · 운영 2(`_ops/change-log.md` +53, `_ops/command-center-history.jsonl`) · 산출 6(브리핑 3편 1,345줄, `METABOLISM_REPORT_2026-12-29.md`, 이 성찰, `outputs/telegram/LATEST.md`) · 미분류 4(`KNOWLEDGE_PULSE.md`, `atlas-search.json`, `command-center.html`, `reports/stage-a-ops/2026-12-29-auto/report.md`).
+- 리베이스 중 `_ops/web/atlas.json` 충돌 1건 → 스크립트가 GitHub 판 채택으로 자동 정리. 로컬에서 재생성한 atlas 는 버려졌으므로 대시보드 검색 색인이 최신 지식 1편을 반영하지 않을 수 있다.
+- 미분류 5개 경로 경고는 스크립트 분류표에 `KNOWLEDGE_PULSE.md`·`atlas-search.json`·`command-center.html` 계열이 없어서 발생. 다음 정비 대상.
 
 ### 미확인·경계
 
