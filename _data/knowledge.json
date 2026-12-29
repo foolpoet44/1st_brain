@@ -4,7 +4,70 @@
   "url": "/KNOWLEDGE_PULSE.html",
   "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
   "dir": "root",
-  "date": "2026-12-28"
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-29.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-29.html",
+  "title": "사본을 가진 사람 — 복구는 복원이 아니다",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.html",
+  "title": "흔적은 어디에 남는가 — AI가 바꾸는 것은 산출물이 아니라 과정의 기록이다",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-29.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-29.html",
+  "title": "맞은 예측이 값을 만들지 못할 때 — 같은 이름, 다른 계기",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-29.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-29.html",
+  "title": "지식 현황 리포트 — 「문서가 생겼는데, 그 문서를 부르는 문장이 없다」",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-29.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-29.html",
+  "title": "저녁 성찰 — 2026-12-29 (일은 끝났는데 대기표가 그대로 붙어 있다)",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-29_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-29_hermes.html",
+  "title": "저녁 성찰 — 2026-12-29 (남는 것은 내용이 아니라 놓인 자리다)",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "outputs/telegram/LATEST.md",
+  "url": "/outputs/telegram/LATEST.html",
+  "title": "텔레그램 카드 인덱스 (최신이 위)",
+  "dir": "outputs",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "reports/stage-a-ops/2026-12-29-auto/report.md",
+  "url": "/reports/stage-a-ops/2026-12-29-auto/report.html",
+  "title": "2026-12-29 위키 편입 판정 초안 — 복구는 복원이 아니고, 흔적은 자리에 달려 있다",
+  "dir": "reports",
+  "date": "2026-12-29"
+ },
+ {
+  "path": "wiki/concepts/economic-freedom.md",
+  "url": "/wiki/concepts/economic-freedom.html",
+  "title": "Economic Freedom (경제적 자유)",
+  "dir": "wiki",
+  "date": "2026-12-29"
  },
  {
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-17.md",
@@ -262,13 +325,6 @@
   "path": "outputs/daily-reflect/REFLECT_2026-12-28_hermes.md",
   "url": "/outputs/daily-reflect/REFLECT_2026-12-28_hermes.html",
   "title": "저녁 성찰 — 2026-12-28 (사라진 자리는 없었다, 주소를 적지 않았을 뿐)",
-  "dir": "outputs",
-  "date": "2026-12-28"
- },
- {
-  "path": "outputs/telegram/LATEST.md",
-  "url": "/outputs/telegram/LATEST.html",
-  "title": "텔레그램 카드 인덱스 (최신이 위)",
   "dir": "outputs",
   "date": "2026-12-28"
  },
@@ -5764,13 +5820,6 @@
   "path": "wiki/concepts/csp-brain-system.md",
   "url": "/wiki/concepts/csp-brain-system.html",
   "title": "CSP Brain System",
-  "dir": "wiki",
-  "date": "2026-08-05"
- },
- {
-  "path": "wiki/concepts/economic-freedom.md",
-  "url": "/wiki/concepts/economic-freedom.html",
-  "title": "Economic Freedom (경제적 자유)",
   "dir": "wiki",
   "date": "2026-08-05"
  },
