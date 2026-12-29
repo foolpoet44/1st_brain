@@ -1,10 +1,10 @@
 # 지도 — 위키·프로젝트·결정 문서 한 줄 목록
 
-> 자동 생성 2026-12-28 · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.
-> 문서 159편 · 확인된 요약 159편 · ✎ AI 초안(확인 전) 0편 · ≈ 자동 발췌 0편.
+> 자동 생성 2026-12-29 · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.
+> 문서 173편 · 확인된 요약 173편 · ✎ AI 초안(확인 전) 0편 · ≈ 자동 발췌 0편.
 > 쓰는 법: 여기서 읽을 문서를 고르고, 그 문서의 Compiled Truth 부터 읽는다.
 
-## 위키 (145)
+## 위키 (159)
 
 ### wiki/briefings/
 - `wiki/briefings/HR_TECH_PSYCH_2026-07-31.md` HR Tech 심리학 브리핑: 인간-AI 협업의 신뢰와 인지 편향 (Briefing) — 인간-AI 협업의 신뢰와 인지 편향 논문 4편을 묶어 Trust Ladder와 Human Gate 4종을 제안한 브리핑
@@ -38,6 +38,7 @@
 - `wiki/concepts/csp-brain-system.md` CSP Brain System (concept·growing) — Git 기반으로 대화 간 맥락을 잇는 인간-AI 공유 메모리 시스템과 Compiled Truth·Timeline·Dream Cycle 구성
 - `wiki/concepts/data-sensing.md` Data Sensing (L1/L2/L3 Architecture) (concept·growing) — HR 데이터를 선언적 L1·행동 L2·맥락 L3로 계층화해 수집하는 구조와 EX Intelligence 적용 사례
 - `wiki/concepts/decision-fatigue.md` 결정 피로 — 개인의 의지가 아니라 결정 구조의 문제 (concept·seed·mixed) — 결정 피로를 개인 의지가 아닌 결정 구조의 문제로 보고 HR이 설계할 시간·순서·결정 차선과 Human Gate를 정리
+- `wiki/concepts/delegated-judgment-return-ledger.md` 넘긴 판단은 돌아오지 않는다 — 위임의 귀환 장부 (concept·seed·mixed) — AI에 넘긴 판단에서 무엇이 돌아오는지 세는 장부
 - `wiki/concepts/digital-unconscious.md` Digital Unconscious (디지털 무의식) (concept·Active) — 명시적 명령 없이 배경에서 자율 작동하며 사용자 목적을 수행하는 AI 프로세스를 무의식에 빗댄 개념
 - `wiki/concepts/durable-execution.md` 내구적 실행 (Durable Execution) (concept·growing) — 실행 상태를 영구 기록해 중단 후 마지막 성공 지점부터 재개하는 내구적 실행 패턴과 에이전트 시대의 의미
 - `wiki/concepts/economic-freedom.md` Economic Freedom (경제적 자유) (concept·seed) — CSP의 경제적 자유를 독립적 의사결정권으로 정의하고 부동산·채권ETF·주식 3계층 자산 구조와 리스크 관리를 정리
@@ -65,8 +66,11 @@
 - `wiki/concepts/memo-architecture.md` MEMO (Memory as a Model) (concept·Active) — 지식을 소형 모델 가중치에 암기시켜 메인 LLM 옆에 두는 MEMO 방식과 RAG 대비 장점
 - `wiki/concepts/meta-harnessing.md` 메타-하네스 (Meta-Harnessing) (concept·growing) — 에이전트 작업 환경 자체를 AI가 설계·구축하는 메타-하네스 개념과 csp-brain 구현 방향
 - `wiki/concepts/opq-framework.md` OPQ32 (Occupational Personality Questionnaire) Framework (concept·growing·mixed) — OPQ32 점수로 역량·리더 프로파일을 만들고 성격검사를 판정이 아닌 가설 생산 도구로 바꾸는 설계
+- `wiki/concepts/placement-as-design-variable.md` 배치는 측정 이전의 측정이다 — 개입 지점·전환 속도·경험 배분 (concept·seed·mixed) — 사람을 어디에 두는가(개입 지점·전환 속도·경험 배분)가 설계 변수다
 - `wiki/concepts/poststroke-depression-network.md` 뇌졸중 후 우울증의 네트워크 단절성 (Sihvonen 2026) (concept·seed) — 뇌졸중 후 우울 회복이 병변 크기보다 신경망 단절성 회복과 동행한다는 연구와 조직 유추
 - `wiki/concepts/pulse-check.md` Pulse Check (펄스 체크) (concept·growing) — EX Intelligence의 1계층인 월 1회 3분 상시 진단 설문, SDT·LMX·POS 기반 5개 영역 측정
+- `wiki/concepts/reflexivity-of-measurement.md` 측정의 반사성 — 계기는 대상을 바꾼다 (제7층: 측정 ≠ 관찰) (concept·seed·mixed) — 측정은 관찰이 아니라 개입이며, 계기가 대상을 바꾼다
+- `wiki/concepts/role-constitution.md` 역할 구성 (Role Constitution) — 역할은 직무기술서의 경계가 아니라 사이에서 채워진다 (concept·seed·mixed) — 역할은 직무기술서가 아니라 상대의 기대와 책임 사이에서 채워진다
 - `wiki/concepts/self-determination-theory.md` Self-Determination Theory (자기결정이론) (concept·growing·mixed) — 세 기본 욕구 충족이 동기를 매개한다는 SDT와 동기의 양보다 종류가 중요하다는 메타분석
 - `wiki/concepts/sf-domain-mapping.md` 스마트팩토리 4대 도메인 × 직무역량 매핑 (concept·seed) — 44개 직무역량 소분류를 스마트팩토리 4대 도메인으로 번역해 인재 분포와 공백을 드러낸 매핑
 - `wiki/concepts/skillopt.md` SkillOpt (자기 진화형 기술 최적화) (concept·Active·mixed) — 에이전트 능력을 지침 문서 품질에 두고 실행 궤적으로 반복 수정하는 개념, 계획은 미집행 상태
@@ -134,6 +138,16 @@
 - `wiki/signals/2026-11-23-anthropic-working-with-ai.md` Anthropic 「Working with AI」 — 가장 가치 큰 AI 활용은 조직 재편을 수반한다 (signal·seed·mixed) — Anthropic 고객 인터뷰 보고서로 가장 가치 큰 AI 활용은 역할 확대 등 조직 재편을 수반한다는 정리
 - `wiki/signals/2026-11-24-global-skills-report-apac.md` Coursera·Udemy 2026 글로벌 스킬 보고서(APAC) — AI 스킬과 인간 스킬이 함께 자란다 (signal·seed·mixed) — Coursera·Udemy APAC 보고서로 AI 도입이 스킬 습득보다 빠르고 AI·인간 스킬이 함께 자란다는 정리
 - `wiki/signals/2026-12-18-december-knowledge-activity-review.md` 2026년 12월 지식 활동 종합 리뷰 — 감각은 돌아왔고, 소화는 멈춰 있다 (signal·seed·mixed) — 12월 위키 정지 원인을 자동 작업 중단·승인 대기·경보 부재로 진단하고 편입 제안 검토를 우선 과제로 제시
+- `wiki/signals/2026-12-19-time-destination-and-explanation-deficit.md` AI 절감 시간의 행선지 — 설명 부재가 신뢰보다 먼저 무너진다 (signal·seed·mixed) — AI로 아낀 시간은 행정이 먼저 가져가고, 떨어진 것은 유용성이 아니라 결정 설명이다
+- `wiki/signals/2026-12-20-junior-pipeline-contraction.md` 입구의 폐쇄 — 신입 채용 축소는 해고가 아니라 '뽑지 않음'이다 (signal·seed·mixed) — 신입 채용 축소는 해고가 아니라 뽑지 않음이며, 암묵지를 이을 자리가 사라진다
+- `wiki/signals/2026-12-21-algorithmic-signature-gate.md` 알고리즘이 결정해도 서명은 사람 — 실질적 인간 검토의 기준 (signal·seed·mixed) — 알고리즘 결정에 붙는 실질적 인간 검토의 기준과 관련 규제
+- `wiki/signals/2026-12-22-regulation-three-clocks.md` AI 인사 규제의 세 시계 — 이미 발효된 것, 연기된 것, 그리고 확정의 시각 (signal·seed·mixed) — AI 인사 규제를 발효·연기·확정의 세 시점으로 나눠 읽는다
+- `wiki/signals/2026-12-23-ai-ledger-single-entry.md` AI 도입 장부의 단식부기 — 절감은 적히고 수정·미충원·검증 비용은 다른 장부에 적힌다 (signal·seed·mixed) — AI 도입 장부에는 절감만 적히고 수정·미충원·검증 비용은 빠진다
+- `wiki/signals/2026-12-23-condition-design-judgment.md` 판단을 만드는 조건 — 지시·연습·대기·침묵·문화의 다섯 문턱 (signal·seed·mixed) — 판단의 질은 지시·연습·대기·침묵·문화라는 주변 조건에서 갈린다
+- `wiki/signals/2026-12-24-review-workload-paradox.md` 검토 부하의 역설 — AI 초안이 정확해질수록 승인자의 일이 늘어난다 (signal·seed·mixed) — AI 초안이 정확해질수록 승인자의 검증 부담이 늘어나는 역설
+- `wiki/signals/2026-12-25-evidence-gate.md` 증거의 다섯 관문 — 증거는 부족해서 실패하지 않고 끊기는 자리에서 실패한다 (signal·seed·mixed) — 증거는 부족해서가 아니라 판단에 닿기 전 끊기는 자리에서 실패한다
+- `wiki/signals/2026-12-27-hiring-measurement-shift.md` 채용의 손실은 우리가 세지 않는 칸에서 일어난다 — 수락률·직함 변이·세대 분기·규제 보조성 (signal·seed·mixed) — 한국 채용의 손실은 수락률·직함 변이·세대 분기처럼 세지 않는 칸에서 난다
+- `wiki/signals/2026-12-28-ambiguous-loss-mobility-ledger.md` 모호한 상실과 이동 대장 — 사라진 자리와 옮겨진 자리를 구분하는 최소 기록 (signal·seed·mixed) — 사라진 자리와 옮겨진 자리를 구분하는 최소 기록, 이동 대장
 - `wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.md` HR Tech Psychology Daily Briefing (Note·Active) — 결정 피로·LLM 채용 문화 편향·AI 채용 공정성·AI 채택 심리 격차를 다룬 I/O 심리학 브리핑
 - `wiki/signals/BRIEFING_2026-08-01.md` HR Tech Briefing: 2026 년 8 월 1 일 (Note·Active) — 자율 채용 상용화·특화 에이전트·편향 감사 의무화·인간 판단 프리미엄을 다룬 HR Tech 브리핑
 - `wiki/signals/BRIEFING_2026-08-03.md` HR Tech — 신뢰의 사다리, 그리고 정원사의 다짐 (2026-08-03) (Briefing·Active) — AI 채용 확산과 편향 감사 의무화 속에 HR 정체성이 감시자에서 정원사·번역자로 진화한다는 브리핑
