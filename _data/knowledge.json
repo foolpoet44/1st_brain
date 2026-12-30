@@ -4,7 +4,70 @@
   "url": "/KNOWLEDGE_PULSE.html",
   "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
   "dir": "root",
-  "date": "2026-12-29"
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-30.html",
+  "title": "사원증은 주고 서명권은 주지 않았다",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.html",
+  "title": "멈추는 지점 — 판단의 질은 얼마나 아는가가 아니라 어디서 멈추는가에서 결정된다",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-30.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-30.html",
+  "title": "-60포인트를 계산한 사람이 +99포인트를 놓쳤다",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2026-12-30.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2026-12-30.html",
+  "title": "지식 현황 리포트 — 「가능태는 이자가 아니다」",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-30.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-30.html",
+  "title": "저녁 성찰 — 2026-12-30 (빌린 것을 가진 것으로 세고 있었다)",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-30_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-30_hermes.html",
+  "title": "저녁 성찰 — 2026-12-30 (사원증은 주고 서명권은 주지 않았다)",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/stage-a-ops/BACKLOG_CLASSIFICATION_2026-12-30.md",
+  "url": "/outputs/stage-a-ops/BACKLOG_CLASSIFICATION_2026-12-30.html",
+  "title": "밀린 편입 115편 분류표",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "outputs/telegram/LATEST.md",
+  "url": "/outputs/telegram/LATEST.html",
+  "title": "텔레그램 카드 인덱스 (최신이 위)",
+  "dir": "outputs",
+  "date": "2026-12-30"
+ },
+ {
+  "path": "reports/stage-a-ops/2026-12-30-auto/report.md",
+  "url": "/reports/stage-a-ops/2026-12-30-auto/report.html",
+  "title": "2026-12-30 위키 편입 판정 초안 (A안 · 적용하지 않음)",
+  "dir": "reports",
+  "date": "2026-12-30"
  },
  {
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-29.md",
@@ -45,13 +108,6 @@
   "path": "outputs/daily-reflect/REFLECT_2026-12-29_hermes.md",
   "url": "/outputs/daily-reflect/REFLECT_2026-12-29_hermes.html",
   "title": "저녁 성찰 — 2026-12-29 (남는 것은 내용이 아니라 놓인 자리다)",
-  "dir": "outputs",
-  "date": "2026-12-29"
- },
- {
-  "path": "outputs/telegram/LATEST.md",
-  "url": "/outputs/telegram/LATEST.html",
-  "title": "텔레그램 카드 인덱스 (최신이 위)",
   "dir": "outputs",
   "date": "2026-12-29"
  },
