@@ -40,3 +40,4 @@
 {"date": "2026-12-27", "docs": 145, "digestion_rate": 50.5, "links": 514, "isolated": 33, "pending": 150, "broken": 60, "typed_ratio": 77.6}
 {"date": "2026-12-28", "docs": 159, "digestion_rate": 61.1, "links": 622, "isolated": 31, "pending": 119, "broken": 90, "typed_ratio": 77.8}
 {"date": "2026-12-29", "docs": 159, "digestion_rate": 60.5, "links": 630, "isolated": 31, "pending": 122, "broken": 93, "typed_ratio": 77.9}
+{"date": "2026-12-30", "docs": 159, "digestion_rate": 59.9, "links": 630, "isolated": 31, "pending": 125, "broken": 93, "typed_ratio": 78.0}
