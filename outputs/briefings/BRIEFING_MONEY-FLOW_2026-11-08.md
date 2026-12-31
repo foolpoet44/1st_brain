@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-08
 domain: MONEY-FLOW
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 선거 뒤 하루 급락과 환율 시황입니다."
 ---
 
 # 🏛️ MONEY-FLOW 브리핑 — 2026년 11월 8일

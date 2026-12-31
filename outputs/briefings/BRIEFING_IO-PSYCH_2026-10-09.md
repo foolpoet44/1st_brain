@@ -4,6 +4,9 @@ date: 2026-10-09
 domain: IO-PSYCH
 status: Active
 title: "IO Psychology Daily Briefing — 2026-10-09"
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 인지 부하가 편향을 키운다는 arXiv:2601.11049(N=1,648)는 wiki/briefings/HR_TECH_PSYCH_2026-07-31.md에 있고, 나머지는 AI 시스템 자체에 관한 내용이라 맞는 HR 페이지가 없다."
 ---
 
 # 🧠 I/O 심리학 일일 브리핑 — 2026년 10월 9일

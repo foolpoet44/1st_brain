@@ -5,7 +5,9 @@ domain: IO-PSYCH
 status: Active
 title: "I/O 심리학 브리핑 2026-09-20 — 알고리즘 편향, 결정 피로, 신경다양성"
 tags: [io-psychology, algorithmic-bias, decision-fatigue, neurodiversity, self-determination]
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 알고리즘 단일문화(2605.27371)와 하이브리드 채용(2603.06240)은 autonomous-hiring-paradox에 있고, 자기결정성 메타분석은 09-25가 더 정확하다. 같은 내용: BRIEFING_IO-PSYCH_2026-09-25.md"
 ---
 
 # 📚 I/O 심리학 브리핑 — 2026 년 9 월 20 일

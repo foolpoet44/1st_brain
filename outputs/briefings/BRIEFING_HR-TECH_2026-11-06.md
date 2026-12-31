@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-06
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 에이전트 도입 계획 52%와 82%가 위키에 이미 있고 나머지는 해석과 벤더 수치다."
 ---
 
 # 2026-11-06 에이전틱 리크루팅의 오케스트라화: 단일 연주자의 시대는 끝났다

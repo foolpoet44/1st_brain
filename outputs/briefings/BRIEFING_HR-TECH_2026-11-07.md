@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-07
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 제품 소식과 표본을 밝히지 않은 조사이며, 고용 영향은 위키의 OECD 수치(증원 39%·감원 11%)가 더 낫다."
 ---
 
 # 에이전트가 된 인사 데이터: 조직의 무의식이 말을 건네는 날

@@ -4,6 +4,9 @@ date: 2026-11-02
 domain: HR-TECH
 status: Active
 tags: [agentic-ai, trust-asymmetry, algorithmic-monoculture, eu-ai-act, workforce-redesign]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 네 신호 모두 위키에 있다. 예: 그린하우스 63%·38%, 스탠퍼드 26%/15%."
 ---
 
 # 🌅 Morning Horizon — 2026-11-02: 채용의 신뢰 위기, 그리고 정원사로의 전환

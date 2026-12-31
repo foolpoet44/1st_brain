@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-14
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # HR Tech 브리핑: 에이전틱 리크루팅의 티핑 포인트와 신뢰의 붕괴

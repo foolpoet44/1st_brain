@@ -4,6 +4,9 @@ date: 2026-10-31
 domain: MONEY-FLOW
 status: Active
 tags: [FOMC, 연준, 한국은행, 코스피, 환율, 금리, 변동성, trust-asymmetry]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 하루 지수와 가격 위주이며 금리 사실은 다른 문서에 있습니다. 같은 내용: BRIEFING_MONEY-FLOW_2026-10-23.md"
 ---
 
 # 🌙 MONEY-FLOW 브리핑: 2026년 10월 31일

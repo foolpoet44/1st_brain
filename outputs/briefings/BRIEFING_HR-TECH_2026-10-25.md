@@ -5,6 +5,9 @@ domain: HR-TECH
 status: Active
 tags: [agentic-ai, trust-asymmetry, algorithmic-monoculture, FCRA, HR-governance]
 related_to: "[[agentic-recruitment-proxy]]"
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 스탠퍼드·그린하우스·에잇폴드 내용은 위키에 있고 SHRM 39%/17%는 10-10에 배정했다. 같은 내용: BRIEFING_HR-TECH_2026-10-10.md"
 ---
 
 # 에이전트의 물결, 그리고 침묵하는 고장 — HR Tech 브리핑 (2026-10-25)

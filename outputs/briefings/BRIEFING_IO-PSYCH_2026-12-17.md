@@ -11,7 +11,9 @@ tags:
   - choice-architecture
   - belief-provenance
   - human-ai-feedback
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-23-condition-design-judgment.md, wiki/signals/2026-12-25-evidence-gate.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-12-17

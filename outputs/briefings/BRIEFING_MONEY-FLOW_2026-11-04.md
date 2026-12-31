@@ -4,6 +4,9 @@ date: 2026-11-04
 domain: MONEY-FLOW
 status: Active
 tags: [금리, 환율, 외국인매도, 금, 자산배분, market-neutral, trust-ladder, algorithmic-rebalancing]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 누적 수급 출처가 블로그이고 나머지는 위키에 있습니다. 같은 내용: BRIEFING_MONEY-FLOW_2026-12-30.md"
 ---
 
 # 돈의 심리학: 트라우마를 넘어 정원을 가꾸다

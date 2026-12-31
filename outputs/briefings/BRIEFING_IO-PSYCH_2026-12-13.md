@@ -1,3 +1,8 @@
+---
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-adoption-psychological-contract.md"
+---
 type: briefing
 date: 2026-12-13
 domain: IO-PSYCH

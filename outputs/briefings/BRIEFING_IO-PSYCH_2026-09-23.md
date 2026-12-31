@@ -10,6 +10,9 @@ tags:
   - decision-fatigue
   - neurodiversity
   - identity-extension
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 자기결정성 메타분석은 09-25가 더 정확하고, 나머지는 위키에 있거나 구체적 결과가 없다. 같은 내용: BRIEFING_IO-PSYCH_2026-09-25.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 심리적 안전성과 자율성의 신경과학

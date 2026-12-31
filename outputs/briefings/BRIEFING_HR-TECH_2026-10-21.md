@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-21
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 컨퍼런스 제품 소식과 연말 전망뿐이다."
 ---
 
 # 🌅 Morning Horizon — HR Tech Briefing (2026-10-21)

@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-23
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 52%, HR의 AI 사용 26%→43%, 26%/15%, 70% 대 8%가 모두 위키에 있다."
 ---
 
 # 🌅 속도의 신학, 그리고 경직의 묵시록 — HR Tech 아침 브리핑

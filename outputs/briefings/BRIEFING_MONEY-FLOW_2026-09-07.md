@@ -5,8 +5,9 @@ date: 2026-09-07
 title: "자본은 방향을 잃지 않는다 — 60/40 의 죽음과 Market Neutral 의 탄생"
 status: Active
 tags: [asset-allocation, gold, hedge-fund, interest-rate, exchange-rate, korean-market]
-processed: false
-processed_note: "stage-a 2026-09-30: 반영 증거 없음 — 대기로 정리"
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 별도관리계좌 수치 하나뿐이고 신뢰도가 낮다."
 ---
 
 # 💰 MONEY-FLOW Briefing — 2026 년 9 월 7 일

@@ -10,6 +10,9 @@ tags:
   - 환율심리
   - 헤지펀드
   - Market Neutral
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 시장 중립 선호와 60/40 한계, 금 20% 논의가 이미 위키에 있습니다."
 ---
 
 # 🌊 MONEY-FLOW BRIEFING — 2026 년 10 월 17 일

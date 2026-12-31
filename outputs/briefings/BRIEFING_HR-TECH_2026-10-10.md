@@ -4,6 +4,9 @@ date: 2026-10-10
 domain: HR-TECH
 status: Active
 tags: [agentic-ai, ats-decline, entry-level-crisis, trust-gap, hr-transformation]
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-23-ai-ledger-single-entry.md"
 ---
 
 # 🌅 Horizon Scan — 2026년 10월 10일: "From Change to Transformation" 이면의 지각 변화

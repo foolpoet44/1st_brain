@@ -4,6 +4,9 @@ date: 2026-11-01
 domain: IO-PSYCH
 status: Active
 tags: [organizational-behavior, human-ai-collaboration, metacognition, cognitive-drift, preference-dynamics]
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-23-condition-design-judgment.md"
 ---
 
 # 🧠 I/O Psychology Morning Briefing — 2026-11-01

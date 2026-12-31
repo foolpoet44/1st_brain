@@ -3,6 +3,9 @@ type: briefing
 date: 2026-12-13
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-20-junior-pipeline-contraction.md, wiki/concepts/agentic-recruitment-proxy.md, wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md"
 ---
 
 # 🌅 아침 지평 — HR Tech 브리핑 | 2026-12-13

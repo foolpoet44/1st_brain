@@ -6,7 +6,9 @@ status: Active
 title: "흔적은 어디에 남는가 — AI가 바꾸는 것은 산출물이 아니라 과정의 기록이다"
 source: arXiv (cs.HC, cs.IR, cs.CL, cs.MA, cs.SE) + The Leadership Quarterly 2026
 tags: [io-psychology, organizational-memory, handoff, psychological-ownership, digital-nudge, self-efficacy, trust-penalty, human-gate]
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-adoption-psychological-contract.md, wiki/concepts/delegated-judgment-return-ledger.md, wiki/signals/2026-12-23-condition-design-judgment.md"
 ---
 
 # I/O 심리학 일일 브리핑 — 흔적은 어디에 남는가

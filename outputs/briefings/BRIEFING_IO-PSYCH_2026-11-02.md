@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-02
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 2606.30986은 2026-07-22-autonomous-hiring-paradox(377행)에 있고, 2602.09362는 앞 목록 10-10이, LLM 감정노동(2609.00310)은 앞 목록 다섯 편이 이미 다룬다. 같은 내용: BRIEFING_IO-PSYCH_2026-10-10.md"
 ---
 
 # 🧠 I/O 심리학 아침 브리핑 — 2026년 11월 2일

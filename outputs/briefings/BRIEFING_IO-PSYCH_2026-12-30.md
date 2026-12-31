@@ -6,7 +6,9 @@ status: Active
 title: "멈추는 지점 — 판단의 질은 얼마나 아는가가 아니라 어디서 멈추는가에서 결정된다"
 source: arXiv (cs.HC, cs.CL, stat.ME, econ.GN)
 tags: [io-psychology, abstention, collective-judgment, design-friction, verification-demand, measurement-threshold, reciprocity-bias, automation-pace, human-gate]
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/reflexivity-of-measurement.md, wiki/signals/2026-12-23-condition-design-judgment.md, wiki/concepts/ai-evaluation-system.md"
 ---
 
 # I/O 심리학 일일 브리핑 — 멈추는 지점

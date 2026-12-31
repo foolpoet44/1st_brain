@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-23
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026년 10월 23일: 조직은 기계를 넘어 감정의 생태계이다

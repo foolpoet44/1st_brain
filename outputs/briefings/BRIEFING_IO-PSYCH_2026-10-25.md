@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-25
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-adoption-psychological-contract.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-10-25

@@ -4,6 +4,9 @@ date: 2026-09-15
 domain: HR-TECH
 status: Active
 tags: [agentic-recruiting, AI-agents, trust-ladder, candidate-experience]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 콘페리 52%, 그린하우스 70% 대 8%, 스탠퍼드 26%/15%, 에잇폴드 소송이 모두 위키에 있다."
 ---
 
 # HR Tech 브리핑 — 2026-09-15: 에이전트 조직의 등장과 신뢰의 비대칭성

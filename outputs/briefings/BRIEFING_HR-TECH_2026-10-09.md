@@ -4,6 +4,9 @@ date: 2026-10-09
 domain: HR-TECH
 status: Active
 tags: [applied-ai, agentic-recruiting, eu-ai-act, skills-first, trust-ladder]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). EU 고위험 의무 2027-12-02 연기와 스킬 기반 채용 81%가 위키에 이미 있다."
 ---
 
 # 🌅 HR Tech 아침 브리핑 — 2026년 10월 9일

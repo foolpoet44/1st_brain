@@ -10,7 +10,9 @@ tags:
   - AI-wellbeing
   - generational-differences
   - psychological-safety
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/self-determination-theory.md, wiki/concepts/decision-fatigue.md, wiki/concepts/ai-wellbeing-mediated-pathways.md"
 ---
 
 # 📋 I/O 심리학 브리핑 — 결정 피로, 자기결정성 이론, AI 와 웰빙의 세대격차

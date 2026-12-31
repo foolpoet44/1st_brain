@@ -1,3 +1,8 @@
+---
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 원문과 점검표가 저장소에 따로 있다."
+---
 # HR AI 리서치 브리프 — 2026 년 8 월 28 일
 
 type: Task

@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-27
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/data-sensing.md"
 ---
 
 # 🧠 I/O Psychology Morning Briefing — 2026-10-27

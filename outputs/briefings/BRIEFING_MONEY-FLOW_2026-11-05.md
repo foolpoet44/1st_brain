@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-05
 domain: MONEY-FLOW
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 연준 9대 3 이견, 5.22조 달러, 60/20/20이 이미 위키에 있습니다."
 ---
 
 # 🌊 Money Flow Morning Briefing — 2026-11-05

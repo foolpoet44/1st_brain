@@ -10,6 +10,9 @@ tags:
   - exchange-rate
   - asset-allocation
   - institutional-investment
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 설문 순위와 60/20/20 제안이 이미 위키에 있습니다."
 ---
 
 # 🌊 자본의 심리, HR 의 거울

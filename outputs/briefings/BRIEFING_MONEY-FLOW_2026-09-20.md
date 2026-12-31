@@ -10,7 +10,9 @@ tags:
   - 자산배분
   - 금리
   - 환율
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 바클레이스 선호 순위와 순증 계획이 이미 위키에 있습니다. 같은 내용: BRIEFING_MONEY-FLOW_2026-11-01.md"
 ---
 
 # 💰 MONEY-FLOW 브리핑 — 2026 년 9 월 20 일

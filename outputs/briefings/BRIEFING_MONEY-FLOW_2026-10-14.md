@@ -4,6 +4,9 @@ date: 2026-10-14
 domain: MONEY-FLOW
 status: Active
 tags: [macro, interest-rate, exchange-rate, institutional-flow, gold, portfolio-rebalancing]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 금리·환율·수급 시황이며 새 구조적 사실이 없습니다. 같은 내용: BRIEFING_MONEY-FLOW_2026-12-30.md"
 ---
 
 # 📜 MONEY-FLOW 브리핑 — 2026년 10월 14일

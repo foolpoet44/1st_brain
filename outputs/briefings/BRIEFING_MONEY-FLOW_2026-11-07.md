@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-07
 domain: MONEY-FLOW
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 선호 전략 순위와 금 20% 논의가 이미 위키에 있습니다."
 ---
 
 # MONEY-FLOW 브리핑: 보수의 시간이 흐르는 방식

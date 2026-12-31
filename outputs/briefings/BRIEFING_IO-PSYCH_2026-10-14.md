@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-14
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-evaluation-system.md, wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md"
 ---
 
 # 🧠 I/O 심리학 데일리 브리핑 — 2026-10-14

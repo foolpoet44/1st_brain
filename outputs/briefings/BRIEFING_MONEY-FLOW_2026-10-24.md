@@ -6,7 +6,9 @@ status: Active
 title: "2026 년 10 월 — 자본의 정체성 전환: 60/40 의 종말과 Market Neutral 의 부상"
 tags: [자산배분, 금리, 환율, 헤지펀드, Market Neutral, 60/40 포트폴리오]
 source: web_search
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 헤지펀드 자산과 시장 중립 29%가 이미 위키에 있습니다."
 ---
 
 # 🌊 MONEY-FLOW 브리핑 — 2026 년 10 월 24 일

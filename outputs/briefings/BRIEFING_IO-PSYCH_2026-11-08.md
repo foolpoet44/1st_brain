@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-08
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 네 편 모두 다른 브리핑과 겹친다: 스캐폴딩 11-01, Workerville 10-27, 인지적 발산·LLM 편향은 앞 목록 10-10. 같은 내용: BRIEFING_IO-PSYCH_2026-11-01.md"
 ---
 
 # 🧠 I/O Psychology Morning Briefing — 2026-11-08

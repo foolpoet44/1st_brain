@@ -9,7 +9,9 @@ tags:
   - algorithmic-monoculture
   - trust-asymmetry
   - fcra-compliance
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 앞선 브리핑의 네 신호와 같은 수치만 되풀이한다. 예: 스탠퍼드 26%/15%."
 ---
 
 # 2026 HR Tech Market Briefing — 자율성의 시대, 신뢰의 위기

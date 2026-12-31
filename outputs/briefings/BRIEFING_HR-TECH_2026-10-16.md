@@ -17,6 +17,9 @@ tags:
   - human-gate
   - surveillance-capitalism
   - organizational-metabolism
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-adoption-psychological-contract.md, wiki/signals/2026-06-25-hr-performance-architect-pivot.md"
 ---
 
 # 에이전트의 홍수와 감시의 냉수 — 2026년 10월 16일 HR Tech 시장 브리핑

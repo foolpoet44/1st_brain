@@ -4,6 +4,9 @@ date: 2026-10-31
 domain: HR-TECH
 status: Active
 tags: [agentic-ai, multi-agent, eu-ai-act, trust-asymmetry, workforce-redesign]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 구직자 67% 불편, 70% 대 8%, EU 시한 연기가 위키에 있고 나머지는 벤더 수치다."
 ---
 
 # 🌅 오케스트라 없는 악기들 — 에이전틱 채용의 화음과 불협화음

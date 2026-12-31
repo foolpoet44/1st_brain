@@ -5,7 +5,9 @@ domain: IO-PSYCH
 status: Active
 title: "I/O Psychology Daily Briefing — 2026-12-12"
 tags: [io-psych, behavioral-economics, cognitive-psychology, organizational-behavior, human-ai-collaboration, incentive-design, algorithmic-management, reflection]
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-adoption-psychological-contract.md, wiki/concepts/role-constitution.md, wiki/signals/2026-09-17-ai-era-human-capacity.md"
 ---
 
 # 🧠 I/O Psychology Daily Briefing — 2026-12-12

@@ -16,7 +16,9 @@ tags:
   - 금이오르지않은전쟁
   - 달러만오른피난처
   - 적중과수익의불일치
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 맞은 예측이 값을 만들지 못할 때 — 같은 이름, 다른 계기

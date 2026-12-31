@@ -4,6 +4,9 @@ date: 2026-09-20
 domain: HR-TECH
 status: Active
 tags: [agentic-recruitment, AI-agents, hiring-automation, bias-audit, candidate-experience]
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # 🤖 2026 HR Tech 브리핑: 에이전트 채용의 성숙과 신뢰의 비대칭

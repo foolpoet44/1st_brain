@@ -3,7 +3,9 @@ type: briefing
 date: 2026-12-16
 domain: IO-PSYCH
 status: Active
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-wellbeing-mediated-pathways.md, wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md, wiki/concepts/ai-adoption-psychological-contract.md"
 ---
 
 # I/O 심리학·행동·인지 브리핑 — 2026년 12월 16일

@@ -3,7 +3,9 @@ type: briefing
 date: 2026-10-24
 domain: IO-PSYCH
 status: Active
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md, wiki/concepts/decision-fatigue.md"
 ---
 
 # 🧠 I/O Psychology Morning Briefing — 2026-10-24

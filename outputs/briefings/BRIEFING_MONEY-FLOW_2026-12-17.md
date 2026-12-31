@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-17
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 금리
   - 환율
@@ -12,6 +11,9 @@ tags:
   - 자산배분
   - 2027전망
   - 통화구성
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 하루 수급과 환율, 기관별 전망을 모은 시황입니다."
 ---
 
 # 🌊 2026년 12월 4주 — 파는 자와 사는 자, 그리고 1,350원의 경계

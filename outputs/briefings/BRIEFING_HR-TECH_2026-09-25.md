@@ -5,6 +5,9 @@ domain: HR-TECH
 status: Active
 title: "2026 년 9 월 25 일 HR Tech 브리핑 — 자율 채용의 tipping point 와 신뢰의 벡터"
 tags: [agentic-recruitment, autonomous-hiring, ai-bias, trust-ladder, skills-based-hiring]
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # 2026 년 9 월 25 일 HR Tech 브리핑 — 자율 채용의 tipping point 와 신뢰의 벡터

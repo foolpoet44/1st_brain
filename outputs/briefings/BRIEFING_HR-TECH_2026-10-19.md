@@ -9,6 +9,9 @@ tags:
   - hr-tech-consolidation
   - ai-governance
   - trust-asymmetry
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). PwC 75% 수치의 근거가 약해(신뢰도 낮음) 옮기지 않는다."
 ---
 
 # 오케스트레이터의 탄생: 에이전틱 시대에 HR은 어떤 지휘봉을 잡는가

@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-26
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-23-ai-ledger-single-entry.md"
 ---
 
 # 🧬 HR Tech 브리핑 — 2026-10-26: 에이전틱 AI의 주류 진입과 규제의 그림자

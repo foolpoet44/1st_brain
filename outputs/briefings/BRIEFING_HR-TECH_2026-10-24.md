@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-24
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-07-26-self-evolving-agents-evolution-gate.md"
 ---
 
 # 🌅 HR Tech 브리핑 — 2026년 10월 24일: 에이전트의 침대에서 깨어난 채용

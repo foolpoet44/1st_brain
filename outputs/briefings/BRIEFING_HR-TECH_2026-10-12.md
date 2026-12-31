@@ -4,6 +4,9 @@ date: 2026-10-12
 domain: HR-TECH
 status: Active
 tags: [eu-ai-act, compliance-gap, skills-first, mcp-standard, funding-surge]
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-22-regulation-three-clocks.md"
 ---
 
 # 🌅 Horizon Scan — 2026년 10월 12일: "준수의 환상(Compliance Illusion)"과 스킬의 민주화

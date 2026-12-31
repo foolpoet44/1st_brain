@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-30
 domain: HR-TECH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). SAP의 SmartRecruiters 인수와 SHRM 27%, 콘페리 52%가 위키에 이미 있다."
 ---
 
 # 🌅 에이전트가 사람을 고용하는 날: 2026년 10월, HR Tech 지평선의 지각 변동

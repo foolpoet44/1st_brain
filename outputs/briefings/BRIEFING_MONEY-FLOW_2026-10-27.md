@@ -5,6 +5,9 @@ domain: MONEY-FLOW
 status: Active
 tags: [money-flow, fed, exchange-rate, ai-infrastructure, hedge-fund, gold, trust-ladder]
 related_to: "[[Economic Freedom]]"
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 한 기업의 부채 위기와 하루 시세가 중심이고 개별 수치의 출처가 불분명합니다."
 ---
 
 # MONEY-FLOW 브리핑 — 2026년 10월 27일

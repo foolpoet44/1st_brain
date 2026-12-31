@@ -14,6 +14,9 @@ related_to:
   - "[[hr-conceptual-atoms]]"
   - "[[bp-signal-intelligence]]"
   - "[[fde-talent-model]]"
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-22-regulation-three-clocks.md"
 ---
 
 # 🌅 HR Tech 아침 브리핑 — 2026-10-17

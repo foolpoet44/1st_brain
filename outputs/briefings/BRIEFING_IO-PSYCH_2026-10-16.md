@@ -3,7 +3,9 @@ type: briefing
 date: 2026-10-16
 domain: IO-PSYCH
 status: Active
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/self-determination-theory.md, wiki/concepts/ai-adoption-psychological-contract.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026년 10월 16일

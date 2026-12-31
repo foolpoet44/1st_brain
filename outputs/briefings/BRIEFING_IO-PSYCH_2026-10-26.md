@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-26
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 심리자본 연구(N=449, 조절 기울기 0.119 대 −0.011)는 2026-07-22-autonomous-hiring-paradox에 있고, FALCON은 앞 목록 10-24, Workerville은 10-27이 더 자세하다. 같은 내용: BRIEFING_IO-PSYCH_2026-10-24.md"
 ---
 
 # 🧠 오늘의 I/O 심리학 브리핑 — 2026년 10월 26일

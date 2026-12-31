@@ -1,5 +1,8 @@
 ---
 type: Note
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 본문 브리핑이 이미 처리됐다."
 ---
 # 브리핑 전송 요약
 

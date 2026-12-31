@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-12
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 같은 논문을 12-13이 초록과 맞게 적었고 이 편은 의료직 결과가 반대다. 같은 내용: BRIEFING_IO-PSYCH_2026-12-13.md"
 ---
 
 # 🧠 I/O 심리학 데일리 브리핑 — 2026-10-12

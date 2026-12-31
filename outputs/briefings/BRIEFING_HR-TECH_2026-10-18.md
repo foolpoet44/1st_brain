@@ -9,6 +9,9 @@ tags:
   - human-in-the-loop
   - ai-twin
   - multiplayer-hr
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/ai-adoption-psychological-contract.md"
 ---
 
 # 🌅 HR Tech 브리핑 — 2026-10-18: 문화적 부채의 계절

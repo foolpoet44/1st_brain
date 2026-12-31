@@ -5,7 +5,9 @@ domain: HR-TECH
 status: Active
 tags: [hr-tech, ats-outage, data-custody, reconciliation, cal-warn-sb951, ai-washing, moral-crumple-zone, agent-accountability]
 source_count: 9
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a new → wiki/signals/2026-12-29-recruiting-record-custody.md, wiki/signals/2026-12-23-ai-ledger-single-entry.md"
 ---
 
 # 사본을 가진 사람 — 복구는 복원이 아니다

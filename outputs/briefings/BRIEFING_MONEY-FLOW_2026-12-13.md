@@ -3,7 +3,6 @@ type: briefing
 date: 2026-12-13
 domain: MONEY-FLOW
 status: Active
-processed: false
 tags:
   - 금리
   - 환율
@@ -12,6 +11,9 @@ tags:
   - 신용경색
   - 금
   - 비트코인
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 하루 급락과 금리 전망 위주이며, 같은 점도표를 실은 12-18도 이미 편입 없이 종결됐습니다."
 ---
 
 # 🌊 2026년 12월 3주 — 연준 풋이 사라지고, 금이 안전자산이기를 그치다

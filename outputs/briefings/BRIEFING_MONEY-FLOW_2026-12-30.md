@@ -18,7 +18,9 @@ tags:
   - 마이크론7일연속하락
   - 나이트위험과불확실성
   - 폐장일
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # -60포인트를 계산한 사람이 +99포인트를 놓쳤다

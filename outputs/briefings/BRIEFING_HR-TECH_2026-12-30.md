@@ -5,7 +5,9 @@ domain: HR-TECH
 status: Active
 tags: [hr-tech, human-in-the-loop, veto-authority, edpb-cef-2027, korea-pipa, digital-employee, agent-identity, application-funnel, payroll-custody, voice-without-influence]
 source_count: 12
-processed: false
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-21-algorithmic-signature-gate.md, wiki/concepts/agentic-recruitment-proxy.md, wiki/signals/2026-07-22-autonomous-hiring-paradox.md"
 ---
 
 # 사원증은 주고 서명권은 주지 않았다

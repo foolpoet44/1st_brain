@@ -3,6 +3,9 @@ type: briefing
 date: 2026-10-30
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 스캐폴딩 실험은 11-01이 한계까지 적어 더 낫고, Workerville은 10-27, LLM 경제 편향(2602.09362)은 앞 목록 10-10이 수치가 더 많다. 같은 내용: BRIEFING_IO-PSYCH_2026-11-01.md"
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-10-30

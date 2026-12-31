@@ -3,6 +3,9 @@ type: briefing
 date: 2026-11-06
 domain: IO-PSYCH
 status: Active
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/signals/2026-12-24-review-workload-paradox.md"
 ---
 
 # 🧠 오늘의 I/O 심리학 브리핑: 인간과 기계의 공동 진화 서사

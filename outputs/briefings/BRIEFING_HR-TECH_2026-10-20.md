@@ -17,6 +17,9 @@ tags:
   - trust-asymmetry
   - people-analytics
   - opt-out-right
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 52%·84%는 위키에 있고 나머지는 벤더 자료와 곧 끝나는 연말 전망이다."
 ---
 
 # 에이전틱 리크루팅의 임계점: 52%가 넘어서는 순간

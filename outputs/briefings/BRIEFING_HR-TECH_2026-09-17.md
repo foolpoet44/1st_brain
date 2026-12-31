@@ -10,6 +10,9 @@ tags:
   - bias-fairness
   - human-gate
   - trust-ladder
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 스탠퍼드 400만 건·26%·15%·4건 지원자 10% 전부 탈락이 위키 autonomous-hiring-paradox L352에 이미 있다."
 ---
 
 # HR Tech Daily Briefing — 2026 년 9 월 17 일

@@ -5,6 +5,9 @@ domain: IO-PSYCH
 status: Active
 title: "I/O 심리학 브리핑 2026-09-22 — 결정 피로, 심리적 안전성, 그리고 AI 시대의 직무 crafting"
 tags: [decision-fatigue, psychological-safety, AI-adoption, job-crafting, organizational-behavior]
+processed: true
+processed_date: 2026-12-31
+processed_note: "종결(편입 안 함) — CSP 승인 2026-12-31(밀린 편입 분류표). 핵심인 arXiv:2602.23279(2,257명, 채택은 예측하고 사용 강도는 예측 못함)가 이미 autonomous-hiring-paradox에 있다."
 ---
 
 # 🧠 I/O 심리학 브리핑 — 2026-09-22

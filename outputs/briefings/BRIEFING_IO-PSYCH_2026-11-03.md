@@ -10,6 +10,9 @@ tags:
   - behavioral-economics
   - organizational-behavior
   - human-ai-teaming
+processed: true
+processed_date: 2026-12-31
+processed_note: "stage-a merge → wiki/concepts/delegated-judgment-return-ledger.md"
 ---
 
 # 🧠 I/O 심리학 아침 브리핑 — 2026년 11월 3일
