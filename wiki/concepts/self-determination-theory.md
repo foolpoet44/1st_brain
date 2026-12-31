@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory (자기결정이론)
 created: 2026-04-29
-updated: 2026-11-09
+updated: 2026-12-31
 type: concept
 status: growing
 tags: [psychology, motivation, sdt, employee-engagement, incentive-design]
@@ -88,3 +88,30 @@ Hagger & Starr (2026), *Self-Determination Theory and Workplace Outcomes: A Meta
 - `status` `seed` → `growing`, `generated`(legacy-migration, at 2026-04-29) · `evidence: mixed` 신설, `aliases` 2개 추가, `tags` 2개 추가, 머리말 `updated` 2026-04-29 → 2026-11-09.
 - 2026-04-29 에 "연결 예정"으로 적힌 [[vibe-coding]] 항목은 **예정 상태 그대로** 소절에 적어 두었다. 194일 미집행이므로 지우지 않고 보이게 둔다.
 - 2026-09-21 자동 편입 블록은 **바이트 단위로 손대지 않았다**(무결성 표식 보존).
+
+<!-- stage-a:begin id=e9a1ee9ba7c380b3 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-09-25.md rev=fcaa05b6a29c sha=2f7299e16b383fecfc496ee099336c922769b9c3b2d9b0bddc2659e11bdfccee -->
+### 2026-09-25 — 욕구 지지와 번아웃·이직 메타분석 (Hagger 외 2026)
+
+- 연구 192편, N=93,552. 욕구 지지는 자율성(β=0.665), 유능감(0.716), 관계성(0.566)과 이어졌고, 자율적 동기는 번아웃(β=-0.236)·이직(β=-0.251)과 음의 관계였다(DOI 10.1002/smi.70151). [confirmed]
+- ⚠️ β값은 초록에서 확인하지 못했다. 브리핑의 "번아웃 27% 감소"는 이 계수에서 나올 수 없어 옮기지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-09-25]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-09-25.md`)
+<!-- stage-a:end id=e9a1ee9ba7c380b3 -->
+
+<!-- stage-a:begin id=4491b986e4aeba4b source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-16.md rev=d27a420e18fd sha=ed895a6e63e2d74eaf105b4820036b4a41093df1815147d02082cce005e87c0c -->
+### 2026-10-16 — 일을 떠난 뒤의 웰빙은 선택 여부에 달려 있다 (arXiv:2609.11019)
+
+- 문헌 검토에 따르면 일을 떠난 뒤의 웰빙은 스스로 떠났는지, 대신할 활동이 있는지, 사회적 맥락이 어떤지에 좌우된다. [confirmed]
+- 전직이나 퇴직 지원에서도 금액과 함께 선택권과 다음 활동을 설계할 필요가 있다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-16]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-16.md`)
+<!-- stage-a:end id=4491b986e4aeba4b -->
+
+<!-- stage-a:begin id=59bad068b940fffa source=outputs/briefings/BRIEFING_IO-PSYCH_2026-11-04.md rev=eccb71d4e374 sha=e29c38cffd55f510454a22d46c16b58533ebe1da4402e5a56826cb1033f90da4 -->
+### 2026-11-04 — 충족과 좌절은 다른 길로 간다 (Ye 외 2025)
+
+- 자율 지원은 욕구 충족과 이어졌고(β=.52), 충족은 긍정 정서(β=.48), 좌절은 부정 정서(β=.61)와 이어졌다(DOI 10.1371/journal.pone.0322184). [confirmed]
+- ⚠️ 상관 자료다. 브리핑은 표본을 205명으로 적었지만 초록은 리더와 직원 283명이다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-11-04]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-04.md`)
+<!-- stage-a:end id=59bad068b940fffa -->

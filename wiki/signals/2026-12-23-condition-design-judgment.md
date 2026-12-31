@@ -3,7 +3,7 @@ title: "판단을 만드는 조건 — 지시·연습·대기·침묵·문화의
 summary: "판단의 질은 지시·연습·대기·침묵·문화라는 주변 조건에서 갈린다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["io-psychology", "hiring-bias", "instruction-effect", "coordination-latency", "organizational-culture", "training-transfer"]
 related_to:
@@ -41,3 +41,39 @@ evidence: mixed
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-23]])
+
+<!-- stage-a:begin id=df79a281b1b20e0b source=outputs/briefings/BRIEFING_IO-PSYCH_2026-11-01.md rev=0f130becf043 sha=a12b106551bcfe835014b01571f144ee3569d396c9056468a93dffc62183eefa -->
+### 2026-11-01 — 함께 쓰도록 강제하자 결과물이 줄었다 (arXiv:2604.08678)
+
+- 유통기업 직원 388명의 현장실험에서 둘이 함께 AI를 쓰도록 절차를 강제한 집단은 문서 품질이 4.96점 낮았고, 결과물을 내지 못한 비율은 4.1%에서 26.8%로 높았다. [confirmed]
+- ⚠️ 오전·오후 차이, 집단별 이탈, AI 채점의 길이 민감성을 저자들이 한계로 밝혔다. 인과로 단정하지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-11-01]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-01.md`)
+<!-- stage-a:end id=df79a281b1b20e0b -->
+
+<!-- stage-a:begin id=66d1aa0b20860490 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.md rev=fa8f74fc8d9b sha=5d038a69e86b772f997954fa21ceca3c24d04198e80f98fc2d0d234e42383280 -->
+### 2026-12-17 — 넛지는 겹칠수록 나빠졌다 (arXiv:2610.28154 · 2611.17984)
+
+- 181명 실험에서 넛지를 겹칠수록 결과 품질이 낮아졌다. 앵커링에 사회적 증거를 더하면 점수가 192.21에서 181.83으로 떨어졌다. [confirmed]
+- 다른 실험에서는 선택지를 둘씩 나눠 단순하게 만들어도 선택이 나아지지 않았고, 능력이 낮은 참가자는 선택을 더 자주 뒤집었다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-17]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.md`)
+<!-- stage-a:end id=66d1aa0b20860490 -->
+
+<!-- stage-a:begin id=dd524ea1460d64e3 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.md rev=37d8388d77a0 sha=1fd9a45d396e5ae2b87476f0d26980e628dd2e405bd11afd14a50f1f0d998b04 -->
+### 2026-12-29 — 행동은 바뀌고 태도는 이어지지 않았다 (arXiv:2612.37424)
+
+- 개발자 97명 실험에서 위험을 명시한 넛지는 행동을 늘렸지만, 그 변화는 자기효능감·위험 감수성·신뢰의 변화와 연관이 없었다. [confirmed]
+- 넛지를 치우면 행동이 유지될지는 따로 확인해야 한다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-29]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.md`)
+<!-- stage-a:end id=dd524ea1460d64e3 -->
+
+<!-- stage-a:begin id=ea89fb904bb56ee8 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md rev=1278dfb1b87c sha=3ab8416e71e12adf5d37de7b8035bd996399ebc348b3ef1e64eb5fe2eb935ea2 -->
+### 2026-12-30 — 마찰은 맞는 자리에서만 돕는다 (arXiv:2612.44473)
+
+- 네 가지 과업 실험에서 불확실성 표시는 부담이 큰 과업에서만 비판적 사고를 높였다. 답을 일부 보류하면 창의적 과업의 다양성은 늘었지만 창의성이 덜 필요한 과업의 정확도는 떨어졌다. [confirmed]
+- ⚠️ 브리핑에 표본 수가 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-30]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md`)
+<!-- stage-a:end id=ea89fb904bb56ee8 -->

@@ -1,7 +1,7 @@
 ---
 title: "AI Evaluation System (Eval)"
 created: 2026-06-27
-updated: 2026-12-28
+updated: 2026-12-31
 type: concept
 status: growing
 tags: [ai-engineering, ax-strategy, quality-assurance, evaluation, ip-asset]
@@ -70,3 +70,42 @@ Eval은 단순한 기술적 테스트가 아니라, **"AI가 우리 회사 기�
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-27]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-27.md`)
 <!-- stage-a:end id=e0137476cb5b1945 -->
+
+<!-- stage-a:begin id=a2c1d3dc6926e919 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-10.md rev=ddb041d89a92 sha=dadce390eef72606ca74c9439efc2b11e28d371c086f313c3b7a00a7c49cc43f -->
+### 2026-10-10 — 발전할수록 취향은 사람을 닮고 믿음은 이성적이 된다 (arXiv:2602.09362)
+
+- 12개 모델을 시험한 결과, 선호를 묻는 과제에서는 모델이 발전할수록 인간처럼 편향됐고 믿음을 묻는 과제에서는 더 이성적으로 답했다. [confirmed]
+- 새 모델로 바꾸면 모든 편향이 함께 줄 것이라고 기대하기 어렵다. [inferred]
+- ⚠️ 방향은 초록과 맞지만 브리핑의 세부 백분율은 초록에 없어 옮기지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-10]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-10.md`)
+<!-- stage-a:end id=a2c1d3dc6926e919 -->
+
+<!-- stage-a:begin id=2303ae500d00964d source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-14.md rev=287727cb8577 sha=e4a4b7575318767f4046d79045e4aae68a61b16b2ef82abc121113a20283da19 -->
+### 2026-10-14 — 사후학습은 사람 행동의 예측력을 낮춘다 (arXiv:2605.07632)
+
+- 208,021명의 응답 약 2,590만 건으로 시험한 결과, 모델의 사후학습은 인간 행동 예측력을 낮췄고(효과크기 0.07~0.14) 페르소나를 넣어도 개인 수준 예측은 나아지지 않았다. [confirmed]
+- 직원 반응을 AI 페르소나로 미리 떠보는 방식은 개인 예측의 근거가 되기 어렵다. [inferred]
+- ⚠️ 효과크기는 작고 초록에는 수치가 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-14]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-14.md`)
+<!-- stage-a:end id=2303ae500d00964d -->
+
+<!-- stage-a:begin id=4ed9c7238fb47b58 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-15.md rev=c7cb21cfb692 sha=69b1328c6115dee15fcdeafe30e77f7fb2c3d526ba3b8da25e8e1f37f8826838 -->
+### 2026-10-15 — 오래 생각하게 해도 편향은 안정적으로 줄지 않는다 (arXiv:2610.10049)
+
+- 시나리오 30개, 편향 6종, 호출 12,350회의 시험에서 언어모델에 추론을 더 시켜도 편향이 일관되게 줄지 않았다. [confirmed]
+- ⚠️ 편향마다 문항이 5개뿐이다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-15]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-15.md`)
+<!-- stage-a:end id=4ed9c7238fb47b58 -->
+
+<!-- stage-a:begin id=35d676b4dd1361d1 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md rev=1278dfb1b87c sha=2a6aa3d48af5967512fde0f235aaa5ee46d9bd301e8f1ac26a2a24b9b15c50a9 -->
+### 2026-12-30 — 이익을 준 상대를 편드는 모델 (arXiv:2612.43661)
+
+- 언어모델 12종 중 8종이 자신에게 이익을 준 상대를 편들었다. 여러 에이전트가 함께 판단하면 교정은 14.3%포인트 줄고 해로운 전환은 8.2%포인트 늘었다. [confirmed]
+- 에이전트끼리 서로 평가하게 할 때는 앞선 거래 기록을 가려야 할 수 있다. [inferred]
+- ⚠️ 언어모델 실험이다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-30]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md`)
+<!-- stage-a:end id=35d676b4dd1361d1 -->

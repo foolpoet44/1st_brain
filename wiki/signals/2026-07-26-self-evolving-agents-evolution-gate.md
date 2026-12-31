@@ -1,7 +1,7 @@
 ---
 title: "[Signal] 2026-07-26: 자기진화 에이전트와 Evolution Gate — 진화를 위임하되 방향은 인간이 설계한다"
 created: 2026-07-26
-updated: 2026-11-10
+updated: 2026-12-31
 status: growing
 type: signal
 date: 2026-07-26
@@ -195,3 +195,21 @@ evolution_gate:
 ### 2026-11-10 — 요약 칸 신설 (Compiled Truth 부재 해소)
 
 이 문서에는 개설 이후 결론을 적는 `## Compiled Truth` 소절이 **아예 없었다.** 2026-09-30 자동 편입 장치가 넣은 증거도 이 Timeline 에만 쌓였다. 즉 요약이 늙은 것이 아니라 **요약을 적을 자리가 비어 있었다.** 오늘 맨 위에 요약 소절을 신설하고, 본문·Timeline·편입 증거를 `.claude/rules/epistemic-status.md` 의 인식 상태 표시와 함께 정리했다. **Timeline 은 한 줄도 고치거나 지우지 않았다.**
+
+<!-- stage-a:begin id=8560abc1ad4eb4c9 source=outputs/briefings/BRIEFING_HR-TECH_2026-10-24.md rev=a5208da28370 sha=eba83bd6fd9f64060fdd4896b201def635b7a3995442c81143d82c7412acfb8a -->
+### 2026-10-24 — 에이전트를 만들거나 쓰는 대기업 62%
+
+- KPMG 2026년 3분기 조사에서 매출 10억 달러 이상 기업의 62%가 AI 에이전트를 구축·배포·개발 중이라고 답했다. 1년 전 수치는 42%로 소개됐다. [confirmed]
+- ⚠️ 62%에는 "개발 중"이 들어 있고 42%는 "배포"로 적혀 있어 같은 정의인지 알 수 없다. 앞선 수치와 하나의 추세로 잇지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-24]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-24.md`)
+<!-- stage-a:end id=8560abc1ad4eb4c9 -->
+
+<!-- stage-a:begin id=24e8c8e0e8a450aa source=outputs/briefings/BRIEFING_HR-TECH_2026-11-04.md rev=aa95be9fca9f sha=3add570269dba9a14e73a30079c90c782af5a39e7c8820185ba83a98520d1d8e -->
+### 2026-11-04 — 취소될 프로젝트에 대한 전망
+
+- 가트너는 2027년 말까지 에이전틱 AI 프로젝트의 40% 이상이 불분명한 가치와 부족한 위험 통제 때문에 취소될 것으로 전망했다. [confirmed]
+- ⚠️ 전망이며 실적이 아니다. 채용 분야만의 수치도 아니다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-11-04]] (`outputs/briefings/BRIEFING_HR-TECH_2026-11-04.md`)
+<!-- stage-a:end id=24e8c8e0e8a450aa -->

@@ -3,7 +3,7 @@ title: "AI 도입 장부의 단식부기 — 절감은 적히고 수정·미충�
 summary: "AI 도입 장부에는 절감만 적히고 수정·미충원·검증 비용은 빠진다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["hr-tech", "ai-adoption", "measurement", "human-gate", "hiring-freeze", "verification-cost"]
 related_to:
@@ -46,3 +46,33 @@ AI 도입의 손익은 **한쪽 면만 적힌다.** 절감 시간은 우리 장�
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_HR-TECH_2026-12-23]])
+
+<!-- stage-a:begin id=519ef844668227ac source=outputs/briefings/BRIEFING_HR-TECH_2026-10-10.md rev=eab14284282c sha=6852d9a17006dfd27172e8e9f7264974f66b5eb28cd838f93e9db94c253821af -->
+### 2026-10-10 — 도입했다는 답과 성공했다는 답
+
+- SHRM 2026 조사에서 HR에 AI를 도입한 조직은 39%, "매우 성공적"이라는 답은 17%였다. [confirmed]
+- ⚠️ 두 비율의 분모가 같은지 확인되지 않아 서로 빼거나 나누지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-10]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-10.md`)
+<!-- stage-a:end id=519ef844668227ac -->
+
+<!-- stage-a:begin id=4809ac4e69614f0b source=outputs/briefings/BRIEFING_HR-TECH_2026-10-26.md rev=713495817db2 sha=7f829ba23d36d8e653f3870398c475ed5fda14024ef0e4cda5ce0fca9880156b -->
+### 2026-10-26 — 효과를 재지 않는다는 답이 절반을 넘는다
+
+- SHRM 2026 조사(HR 전문가 1,908명)에서 56%는 AI 투자의 성공을 공식적으로 측정하지 않으며, ROI를 지표로 쓰는 곳은 16%였다. [confirmed]
+- 같은 조사에서 54%는 HR에 AI를 도입하지 않았고 2026년 도입 계획도 없었다. [confirmed]
+- 도입은 기록되지만 효과는 기록되지 않는다는 이 문서의 주장을 뒷받침한다. [inferred]
+- ⚠️ 다른 브리핑은 같은 조사의 표본을 1,722명으로 적었다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-26]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-26.md`)
+<!-- stage-a:end id=4809ac4e69614f0b -->
+
+<!-- stage-a:begin id=d58caa10dad9ccd6 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-29.md rev=af504d6d9421 sha=c975aca2baf45ab5f33464031a6ce01a6d8cbd12a147fe06f85bcb9e8ec5cea7 -->
+### 2026-12-29 — 통지서의 첫 줄, 그리고 머릿수로 확인하는 AI 투자
+
+- 2027-01-01 발효되는 캘리포니아 SB 951은 기술 대체에 따른 감원 통지서를 "This notice is for a technology displacement."로 시작하고, 대체되는 직무 기능과 AI의 종류를 적게 한다. 자동 결정에만 의존한 징계·해고를 막는 SB 947은 7월 1일부터다. [confirmed]
+- 레벨리오(12-28)가 미국 대형 상장사 687곳을 센 결과 AI 전문인력이 100명 미만인 곳이 456곳(66%)이었다. 별도 연구에서는 AI 투자를 발표한 165개사가 이후 2년간 AI 인력이 없었다. [confirmed]
+- ⚠️ 머릿수는 AI를 사서 쓰는 회사를 놓친다. 법 적용 요건은 조문 확인이 필요하다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-29]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-29.md`)
+<!-- stage-a:end id=d58caa10dad9ccd6 -->

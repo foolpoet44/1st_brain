@@ -3,7 +3,7 @@ title: "역할 구성 (Role Constitution) — 역할은 직무기술서의 경�
 summary: "역할은 직무기술서가 아니라 상대의 기대와 책임 사이에서 채워진다"
 type: concept
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["io-psychology", "role-design", "accountability", "followership", "ai-authorship"]
 related_to:
@@ -43,3 +43,12 @@ HR 함의 셋. ① 역할 재설계 파일럿은 성과와 **과정의 정서**�
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-28]])
+
+<!-- stage-a:begin id=42d73b76d21fdda0 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md rev=8e6b7ae84435 sha=ef924f1d62751cca95897ca234884abf3cad52e8983bbe2741fa369b4b16982d -->
+### 2026-12-12 — 결정은 AI가, 설명은 사람이 (arXiv:2605.03078)
+
+- 노동자 16명 면담에서, AI가 결정하는데 설명과 책임은 노동자에게 남는 비대칭이 드러났다. 연구는 AI의 역할을 보조자, 결정자, 관리자로 나눴다. [confirmed]
+- 역할을 적을 때 누가 결정하는지와 누가 설명하는지를 따로 적어야 한다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-12]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md`)
+<!-- stage-a:end id=42d73b76d21fdda0 -->

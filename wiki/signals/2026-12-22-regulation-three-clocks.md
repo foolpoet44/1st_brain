@@ -3,7 +3,7 @@ title: "AI 인사 규제의 세 시계 — 이미 발효된 것, 연기된 것, 
 summary: "AI 인사 규제를 발효·연기·확정의 세 시점으로 나눠 읽는다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["hr-tech", "regulation", "eu-ai-act", "transparency", "human-gate", "finality"]
 related_to:
@@ -50,3 +50,21 @@ evidence: mixed
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_HR-TECH_2026-12-22]])
+
+<!-- stage-a:begin id=689256f610cf6357 source=outputs/briefings/BRIEFING_HR-TECH_2026-10-12.md rev=51291a7382f1 sha=3574e667b8f69a86b5244fbf4bd9bc458cfdefe2615e31727a54d68cb6b7d378 -->
+### 2026-10-12 — EU AI법 준비도: 시작과 완료의 거리
+
+- 시작/완료 비율은 AI 목록화 62%/28%, 위험 분류 48%/19%, 편향 시험·감사 31%/9%, 후보자 고지 41%/22%, 인간 감독 절차 52%/24%다. [unknown]
+- ⚠️ 같은 수치의 출처를 한 곳은 "2026년 2월 Taleva Research", 다른 곳은 "Taleva / PwC Survey 2025"로 적었다. 조사 주체와 표본을 확인하기 전에는 결론에 쓰지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-12]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-12.md`)
+<!-- stage-a:end id=689256f610cf6357 -->
+
+<!-- stage-a:begin id=59d801be2fa1e9d2 source=outputs/briefings/BRIEFING_HR-TECH_2026-10-17.md rev=f51cd82141b7 sha=3c56894a1a2bad30cdc09f0ba85c1cb688619314e494aacf01d789e05d76f223 -->
+### 2026-10-17 — 미국은 연방과 주의 방향이 갈린다
+
+- 브리핑은 고용평등기회위원회(EEOC)가 2025년 1월 AI 차별 지침을 폐지했고, 백악관이 주 AI법을 다툴 법무부 태스크포스를 만들었다고 전한다. 뉴욕시 LL144의 연간 독립 감사 의무는 유지된다. [confirmed]
+- ⚠️ 10-14 브리핑은 EEOC가 AI 편향을 최우선으로 집행한다고 적어 서로 어긋난다. 1차 출처 확인이 필요하다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-17]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-17.md`)
+<!-- stage-a:end id=59d801be2fa1e9d2 -->

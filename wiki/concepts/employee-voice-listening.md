@@ -2,7 +2,7 @@
 title: "목소리·청취 — 말한 것이 수신되는가"
 type: concept
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["employee-voice", "organizational-listening", "psychological-safety", "ai-mediated-listening", "io-psychology"]
 aliases: ["목소리", "청취", "구성원 목소리", "employee voice", "organizational listening"]
@@ -67,3 +67,13 @@ evidence: mixed
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-24]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-24.md`)
 <!-- stage-a:end id=c924413d48a62be2 -->
+
+<!-- stage-a:begin id=cec3e11ee6f59220 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-18.md rev=300591d5496a sha=dcbb39e5c0ed97c2af1c54fb0f1c1182df735e757b18df50d07c5c4d8de46631 -->
+### 2026-10-18 — 참여는 생각의 유연성을 거쳐 발언이 된다 (Kwon & Kim 2025)
+
+- 한국 기업 근로자 310명 조사에서 의사결정 참여는 인지 유연성과 이어졌고(β=0.39), 발언 행동과의 관계는 직접 경로(0.12)보다 인지 유연성을 거친 경로(0.27)가 컸다(DOI 10.3390/bs15010051). [confirmed]
+- 말하라고 권하는 것과 함께, 결정에 참여해 다른 관점을 다뤄 볼 기회가 필요하다. [inferred]
+- ⚠️ 자기보고 조사다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-18]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-18.md`)
+<!-- stage-a:end id=cec3e11ee6f59220 -->

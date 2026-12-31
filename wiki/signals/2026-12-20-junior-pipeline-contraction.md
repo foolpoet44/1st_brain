@@ -3,7 +3,7 @@ title: "입구의 폐쇄 — 신입 채용 축소는 해고가 아니라 '뽑지
 summary: "신입 채용 축소는 해고가 아니라 뽑지 않음이며, 암묵지를 이을 자리가 사라진다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["junior-hiring", "tacit-knowledge", "entry-level", "hr-tech", "ai-adoption", "apprenticeship"]
 related_to:
@@ -62,3 +62,13 @@ evidence: mixed
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-26]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-26.md`)
 <!-- stage-a:end id=f137f28792c7783a -->
+
+<!-- stage-a:begin id=8bfd173a9fb1f6f1 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md rev=af83443d6fa4 sha=1bc1013b2a5d14f9beb97f8559dcdf0e20c7304c33e318d1acd1f5c14bde78fc -->
+### 2026-12-13 — 신입 자리에 시니어의 일을 요구한다
+
+- PwC 2026 AI 일자리 지표에서 AI 노출이 높은 분야의 신입 공고는 정체됐지만, 시니어 업무를 요구하는 신입 역할은 2019년 이후 35% 늘었다. 노출이 높은 신입 직무가 리더십 같은 시니어 역량을 요구할 확률은 7배다. [confirmed]
+- 입구가 좁아질 뿐 아니라 입구의 문턱도 높아지고 있다. [inferred]
+- ⚠️ 브리핑에 적힌 수치이며 원자료는 확인하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-13]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md`)
+<!-- stage-a:end id=8bfd173a9fb1f6f1 -->

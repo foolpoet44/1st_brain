@@ -3,7 +3,7 @@ title: "알고리즘이 결정해도 서명은 사람 — 실질적 인간 검�
 summary: "알고리즘 결정에 붙는 실질적 인간 검토의 기준과 관련 규제"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["algorithmic-management", "human-oversight", "explainability", "hr-tech", "colorado-admt", "eu-quality-jobs-act"]
 related_to:
@@ -53,3 +53,13 @@ AI가 낸 순위를 사람이 승인하는 구조는 오랫동안 "인간이 최
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-26]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-26.md`)
 <!-- stage-a:end id=ba33eef67bd7edd3 -->
+
+<!-- stage-a:begin id=f5121281c02f15da source=outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md rev=ebd7b64af877 sha=5dd3ecef84d04db6643e5fa61ac68c3afb4339bf0ad1da57c7f20feb97eff59b -->
+### 2026-12-30 — 유럽의 2027년 공동 집행 주제
+
+- 유럽데이터보호이사회(EDPB)는 2026-11-11 채용 분야의 자동화된 결정(GDPR 제22조와 열람권)을 2027년 공동 집행 주제로 정했다. [confirmed]
+- 같은 날 한국 적정성 검토 성명에서 개인정보보호법의 자동화 결정 거부권과 설명 요구권을 환영했다. [confirmed]
+- 순위를 매긴 것도 결정으로 본 12-26 항목의 판단이 개별 사례를 넘어 집행 계획으로 이어지는 흐름이다. [inferred]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-30]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md`)
+<!-- stage-a:end id=f5121281c02f15da -->

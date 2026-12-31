@@ -3,7 +3,7 @@ title: "채용의 손실은 우리가 세지 않는 칸에서 일어난다 — �
 summary: "한국 채용의 손실은 수락률·직함 변이·세대 분기처럼 세지 않는 칸에서 난다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["hr-tech", "talent-acquisition", "measurement", "korea-hr", "regulatory-subsidiarity"]
 related_to:
@@ -42,3 +42,13 @@ evidence: mixed
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_HR-TECH_2026-12-27]])
+
+<!-- stage-a:begin id=d52d068684e55cd2 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-16.md rev=6de3fa46384e sha=e4fb384e177138e4559831a56e8f4d17153ae1083e1189186191d442f8037e6f -->
+### 2026-12-16 — 채용은 줄고 지원은 는다
+
+- LinkedIn 2026 「Future of Talent」에 따르면 전 세계 채용은 팬데믹 이전보다 30% 낮고, 지원자 1인당 지원 건수는 30% 늘었다. [confirmed]
+- 지원자 수의 증가를 회사의 매력이나 채용 성과로 읽기 어려워진다. [inferred]
+- ⚠️ 브리핑에 적힌 수치이며 원자료는 확인하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-16]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-16.md`)
+<!-- stage-a:end id=d52d068684e55cd2 -->

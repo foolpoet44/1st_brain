@@ -3,7 +3,7 @@ title: "검토 부하의 역설 — AI 초안이 정확해질수록 승인자의
 summary: "AI 초안이 정확해질수록 승인자의 검증 부담이 늘어나는 역설"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["ai-assisted-work", "review-workload", "verification-burden", "decision-fatigue", "human-in-the-loop"]
 related_to:
@@ -36,3 +36,12 @@ evidence: mixed
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-24]])
+
+<!-- stage-a:begin id=2f0b4ec8de9b195f source=outputs/briefings/BRIEFING_IO-PSYCH_2026-11-06.md rev=fe1290c94dac sha=11d4185d42e9b8e7fbc69e66aca806102855baf55892a48694ca16e7bfee31de -->
+### 2026-11-06 — 생성형 AI를 쓰자 협업 시간이 늘었다 (arXiv:2610.32461)
+
+- 지식근로자 12,040명을 13개월 본 준실험에서 생성형 AI를 쓴 직원은 협업 시간이 늘고 더 많은 동료와 교류했다. 늘어난 교류는 이미 신뢰가 쌓인 관계에 더 몰렸다. [confirmed]
+- 검증과 정당화 때문에 협업이 늘었다는 설명은 저자들의 가설이다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-11-06]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-06.md`)
+<!-- stage-a:end id=2f0b4ec8de9b195f -->

@@ -1,6 +1,6 @@
 ---
 created: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-31
 title: "HR의 역할 대전환: 행정의 파수꾼에서 '성과 시스템의 설계자(Architect)'로"
 date: 2026-06-25
 type: signal
@@ -32,3 +32,14 @@ tags: [hr-tech, agentic-ai, david-green, sap, smartrecruiters, ukg]
 - `wiki/concepts/performance-system-architecture.md` 신설 제안.
 - 현재 진행 중인 OKA 프로젝트에 '탈-로그인형 인터페이스(No-login UX)' 적용 검토.
 - 에이전트의 실행 단가를 측정하는 'HR Metabolic Rate' 지표 설계.
+
+## Timeline
+
+<!-- stage-a:begin id=655a2a8597ad56c1 source=outputs/briefings/BRIEFING_HR-TECH_2026-10-16.md rev=6c541211f87c sha=5f40d0d7bdb947116a1dd5894f3a4e6eeb992c9096552b661aa44c9930257d97 -->
+### 2026-10-16 — 좌석이 아니라 사용량으로 내는 HR 소프트웨어
+
+- 워크데이가 2026년 초 에이전트 과금을 좌석 기준에서 사용량 기준(Flex Credits)으로 바꿨다. [confirmed]
+- HR 시스템 예산이 직원 수가 아니라 에이전트에게 시킨 일의 양에 따라 움직일 수 있다. [inferred]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-16]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-16.md`)
+<!-- stage-a:end id=655a2a8597ad56c1 -->

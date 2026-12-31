@@ -2,7 +2,7 @@
 title: "AI 의사결정의 준비도와 알고리즘 자기선호 편향"
 type: signal
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["ai-decision-making", "algorithmic-bias", "readiness", "self-preferencing", "hiring-fairness"]
 related_to:
@@ -50,3 +50,11 @@ evidence: mixed
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-22]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-22.md`)
 <!-- stage-a:end id=e29ebadd41e2e8ec -->
+
+<!-- stage-a:begin id=2d658b811382b291 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md rev=af83443d6fa4 sha=e1190e1363545fe332891147621ffadb5fb641e1774eef359620981c396b1c73 -->
+### 2026-12-13 — 워크데이의 C1.ai 인수 완료
+
+- 이 문서가 "인수에 합의"로 적은 워크데이의 C1.ai 인수가 2026-11-23 완료됐다고 브리핑은 전한다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-13]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md`)
+<!-- stage-a:end id=2d658b811382b291 -->

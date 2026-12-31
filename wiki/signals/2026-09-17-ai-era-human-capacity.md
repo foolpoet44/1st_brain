@@ -2,7 +2,7 @@
 title: "AI 시대 인간 역량의 심리 조건 — 협업 몰입·결정 피로·신경다양성·기각 권한"
 type: signal
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-31
 status: seed
 tags: ["io-psychology", "work-engagement", "decision-fatigue", "neurodiversity", "human-ai-collaboration"]
 related_to:
@@ -30,3 +30,12 @@ source: "outputs/briefings/BRIEFING_IO-PSYCH_2026-09-17.md"
 ### 2026-09-30
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-09-17]])
+
+<!-- stage-a:begin id=d9ab8fd2dc9c5232 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md rev=8e6b7ae84435 sha=433892c2483e6aa03fdb01b1d55c18439a7689a19a003e8f4b116a05f8096984 -->
+### 2026-12-12 — 한쪽만 알려 주는 피드백 (arXiv:2610.19991)
+
+- 244명 실험에서 AI 조언을 거부한 결과를 한쪽 방향으로만 알려 주면 이후 성찰이 줄 위험이 있었다. 성공과 실패를 함께 알려 주면 그렇지 않았다. 팀 성과는 달라지지 않았다. [confirmed]
+- AI의 조언을 거부해서 맞은 경우와 틀린 경우를 함께 되돌려 줘야 한다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-12]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-12.md`)
+<!-- stage-a:end id=d9ab8fd2dc9c5232 -->

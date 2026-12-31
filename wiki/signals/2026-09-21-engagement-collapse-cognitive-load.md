@@ -2,7 +2,7 @@
 title: "몰입의 붕괴와 인지적 부하 — 도구가 아니라 일의 질"
 type: signal
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-31
 status: seed
 tags: ["engagement", "burnout", "cognitive-load", "psychological-safety", "ex"]
 related_to:
@@ -31,3 +31,49 @@ source: "outputs/briefings/BRIEFING_IO-PSYCH_2026-09-21.md"
 ### 2026-09-30
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-09-21]])
+
+<!-- stage-a:begin id=641cbe0b7007f13a source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-19.md rev=5e9175d90398 sha=047f260f0d43da55fcaa8caf709ad325b7f0878cea6eb9ad52bd081e219f7543 -->
+### 2026-10-19 — 같은 직장, 다른 자원 (APA 2026)
+
+- 미국심리학회 2026 조사(N=2,009)에서 직장이 건강하다고 본 비율은 심리적 자본이 높은 집단 95%, 낮은 집단 63%였다. AI로 직무가 사라질까 걱정한 비율은 37% 대 53%였다. [confirmed]
+- 전체로는 건강한 직장이라는 응답이 85%에서 80%로 줄고, 단기 실업 우려는 26%에서 32%로 늘었다. [confirmed]
+- ⚠️ 한 시점의 비교라 심리적 자본이 원인이라고 말할 수 없다. 원자료는 확인하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-19]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-19.md`)
+<!-- stage-a:end id=641cbe0b7007f13a -->
+
+<!-- stage-a:begin id=88b36663f834c34e source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.md rev=6fa8ede7136f sha=4942caa59399d508f65e662d7e1419ad26142dfb95063846a8d239fd01499304 -->
+### 2026-10-22 — 떠나려는 마음과 조직에 박힌 뿌리 (arXiv:2512.00869)
+
+- 소프트웨어 전문가 설문에서 이직 의도는 직무 내재성(β=-0.39), 직무 만족(β=-0.35)과 음의 관계였다. 내재성을 가장 잘 예측한 것은 조직 공정성이었다. [confirmed]
+- ⚠️ N=224의 한 시점 설문이며 두 계수의 차이는 작다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-22]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-22.md`)
+<!-- stage-a:end id=88b36663f834c34e -->
+
+<!-- stage-a:begin id=477671770dda111c source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-24.md rev=8d1f7c779706 sha=fb9a5db10e3a6ad741ca7391269f2059f36453e6f2e84e7ddf95adbe957d0f1e -->
+### 2026-10-24 — 빨라졌지만 줄지 않은 일 (arXiv:2609.15686)
+
+- 26개국 소프트웨어 전문가 121명의 예비 조사에서 AI로 일이 빨라졌다는 보고와 함께 업무량 증가와 검증 부담이 나타났다. [confirmed]
+- ⚠️ 탐색적 예비 연구다. 브리핑의 49%는 글 안에서 뜻이 둘로 갈려 옮기지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-24]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-24.md`)
+<!-- stage-a:end id=477671770dda111c -->
+
+<!-- stage-a:begin id=a0001ee01510e25b source=outputs/briefings/BRIEFING_IO-PSYCH_2026-11-04.md rev=eccb71d4e374 sha=dd0fa78fe6ec8563868f77029d0a8ce42f042e02c85582b785866f80867aa740 -->
+### 2026-11-04 — 표면 연기와 소진 (Popucza 외 2025)
+
+- 1,506명 조사에서 속마음과 다르게 감정을 꾸미는 표면 연기는 소진(β=.481)과 이탈(β=.495)에 연관됐다. 나이에 따른 차이는 거의 없었다(DOI 10.3389/forgp.2025.1628713). [confirmed]
+- ⚠️ 한 시점의 조사이며 인과가 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-11-04]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-04.md`)
+<!-- stage-a:end id=a0001ee01510e25b -->
+
+<!-- stage-a:begin id=f89d15eba5c355f8 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16.md rev=98c821ddf47b sha=ba81b405b14aaa8ed76bfaa2ea458dc44ef5452b78ce45ec8213351d0f252b86 -->
+### 2026-12-16 — 정의를 강조한 메시지와 조용한 거리두기 (arXiv:2608.27538)
+
+- 이탈리아와 프랑스 대표표본의 설문실험에서 정의를 강조한 메시지는 일과 거리를 두려는 경향을 늘리고 수동적 비참여는 줄였다. 조직을 앞세운 메시지는 일관된 효과가 없었다. [confirmed]
+- ⚠️ 브리핑에 표본 수와 효과 크기가 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-16]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16.md`)
+<!-- stage-a:end id=f89d15eba5c355f8 -->

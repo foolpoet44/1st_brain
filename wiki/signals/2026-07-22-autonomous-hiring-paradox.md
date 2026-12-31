@@ -1,7 +1,7 @@
 ---
 title: [Signal] 2026-07-22: 자율 채용의 역설 - '신뢰의 위임'과 '인간성의 상실' 사이
 created: 2026-07-22
-updated: 2026-12-28
+updated: 2026-12-31
 status: growing
 type: signal
 date: 2026-07-22
@@ -42,9 +42,9 @@ evidence: mixed
 
 2026-09-16 편입분(arXiv:2602.23279, 컨설팅 펌 2,257명)은 심리적 안전감이 높은 직원의 AI 채택률이 **2.3배**이고, 조직 수준 요인의 설명력이 개인 수준의 2배 이상(67% vs 32%)이라고 보고한다. 같은 편입분은 편향이 사람의 성격이 아니라 **인지 자원을 고갈시키는 설계**에서 증폭된다는 근거도 더한다 — 시간 압박이 높을 때 과신 편향 2.1배·무리 편향 1.7배, 과제 복잡성이 높을 때 결정 회피 3.4배(Ohms, Frontiers in Psychology 2026.05, 싱가포르 357명). 중요 인사 결정에 **시간대와 동시 처리 건수의 상한**을 두라는 처방이 여기서 나온다.
 
-### 같은 문서 안에서 어긋난 채 남아 있는 효과 [disputed]
+### 심리적 안전감은 채택을 예측하지만 사용 빈도는 예측하지 못한다 [confirmed]
 
-사용 빈도에 대한 기록이 서로 다르다. 이 문서의 9월 절은 "안전감 1단위 증가 → 채택 확률 29.6% 증가, 사용 빈도·지속시간과는 무관"이라 적었고, 2026-09-16 편입분은 "사용 빈도 **1.8배**"라고 적는다. 자동 편입 장치가 이 상충을 발견해 "원문 PDF 확인 필요"라고 적어 두었으나 **2026-11-10 까지 아무도 확인하지 않았다(55일).** 채택률 효과는 두 기록이 일치하므로 결론에 쓰고, **사용 빈도 효과는 확인 전까지 결론에 쓰지 않는다.**
+이 문서의 9월 절은 "사용 빈도·지속시간과는 무관"이라 적고 2026-09-16 편입분은 "사용 빈도 **1.8배**"라고 적어 서로 어긋나 있었다. 2026-12-30에 논문 초록(arXiv:2602.23279)을 확인한 결과 **앞의 기록이 맞다.** 안전감은 AI를 쓰기 시작하는지를 예측하지만, 시작한 뒤의 빈도와 기간은 예측하지 못한다. **1.8배는 결론에 쓰지 않는다.** 채택 효과의 크기는 기록마다 "29.6% 증가"와 "2.3배"로 달라 본문 확인이 남아 있다.
 
 ### 아직 모르는 것 [unknown]
 
@@ -752,3 +752,90 @@ AI 에이전트는 더 이상 "인간 채용담당자를 보조하는 도구"가
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-22]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-22.md`)
 <!-- stage-a:end id=0a3de90c1645b149 -->
+
+<!-- stage-a:begin id=a112a554393dda01 source=outputs/briefings/BRIEFING_HR-TECH_2026-09-20.md rev=15490b957786 sha=71aa6b4e8a58df1bcbc07164379fd9da1b70161de8c784517110755c48ab1408 -->
+### 2026-09-20 — 효율이 나빠졌다는 응답
+
+- SHRM 조사로 소개된 자료에서 조직의 19%가 AI 도구가 자격 있는 지원자를 놓쳤다고 답했다. [confirmed]
+- 같은 글은 많은 조직에서 채용당 비용과 채용 소요 기간이 오히려 늘었다고 전한다. 증가 폭은 적혀 있지 않다. [confirmed]
+- ⚠️ 19%에는 출처가 따로 붙어 있지 않아 SHRM 자료라는 것은 앞뒤 문맥에 따른 추정이다. [inferred]
+
+- 출처: [[BRIEFING_HR-TECH_2026-09-20]] (`outputs/briefings/BRIEFING_HR-TECH_2026-09-20.md`)
+<!-- stage-a:end id=a112a554393dda01 -->
+
+<!-- stage-a:begin id=e3c46702a939b085 source=outputs/briefings/BRIEFING_HR-TECH_2026-09-25.md rev=ed485000f551 sha=418256dac6eeb86b13b68e092db9fc71aa3c44bfa3ccd1787f0618569f7eae3d -->
+### 2026-09-25 — 공정성의 정의가 하나로 굳는다
+
+- HBR(van den Broek 외, 2025-12)의 3년 추적 연구는 AI 도입이 공정성을 높이거나 낮추기 전에, 무엇이 공정한지의 정의를 바꾸고 하나로 고정한다고 보고했다. [confirmed]
+- ⚠️ 질적 연구의 요약이며 브리핑에는 표본과 기업 정보가 없다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-09-25]] (`outputs/briefings/BRIEFING_HR-TECH_2026-09-25.md`)
+<!-- stage-a:end id=e3c46702a939b085 -->
+
+<!-- stage-a:begin id=9c5a7844a4a9c6f8 source=outputs/briefings/BRIEFING_HR-TECH_2026-10-14.md rev=3fed759718af sha=845282a3dd4c719fa0a2a62fe0a0f05c5054eb63be231b4b9899d52718aeaaf9 -->
+### 2026-10-14 — 정책을 가진 고용주와 투명성을 기대하는 지원자
+
+- 그린하우스 조사에서 명확한 AI 정책이 있다는 고용주는 18%였고, 그런 투명성을 기대하는 지원자는 57%였다. [confirmed]
+- ⚠️ 브리핑에 적힌 수치이며 원자료는 확인하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-14]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-14.md`)
+<!-- stage-a:end id=9c5a7844a4a9c6f8 -->
+
+<!-- stage-a:begin id=190b608f83d94c86 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-20.md rev=46af3662c235 sha=7a19c1e8c0bfb7a7e59b69ce411f4c8593c7b7050cdb4c1d01f72b89445cbe24 -->
+### 2026-10-20 — 모인 에이전트는 가장 뛰어난 하나를 넘지 못했다 (arXiv:2602.01011)
+
+- 자율적으로 협업하는 언어모델 팀은 누가 전문가인지 알려 줘도 최고 전문가 에이전트의 성능에 미치지 못했다. [confirmed]
+- ⚠️ 언어모델 실험이며 사람 팀에 옮길 수 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-20]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-20.md`)
+<!-- stage-a:end id=190b608f83d94c86 -->
+
+<!-- stage-a:begin id=a0b99233814cea6c source=outputs/briefings/BRIEFING_HR-TECH_2026-10-22.md rev=bddf02cefa3b sha=0c60de20b424f9d68db8b32d67de3df374daab99b3de3d6481cf003b4d69f4cf -->
+### 2026-10-22 — 지원자가 AI 면접에서 원하는 것
+
+- 그린하우스의 구직자 2,950명 조사에서 원하는 것은 인간 면접 선택권 46%, 사전 고지 44%, 평가 기준 설명 39%, 인간 검증 확인 38%였다. AI 사용을 줄이기를 원한 사람은 19%다. [confirmed]
+- 거부감의 중심이 AI 자체보다 선택권과 설명의 부재에 있을 수 있다. [inferred]
+
+- 출처: [[BRIEFING_HR-TECH_2026-10-22]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-22.md`)
+<!-- stage-a:end id=a0b99233814cea6c -->
+
+<!-- stage-a:begin id=1b7976e50bc07635 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-23.md rev=7e3f0659ad48 sha=99081f2b45531121b8350c9bcda00b539640a1335f4946753b6fa3780e56c486 -->
+### 2026-10-23 — 조직 조건이 에이전트의 위반을 바꾼다 (Workerville, arXiv:2610.11561)
+
+- 최신 언어모델 6종을 과제 210개와 조직 구성 16개로 시험했다. 조직 조건 하나를 부정적으로 바꾸면 안전 위반율이 21.4~47.5%포인트 올랐다. [confirmed]
+- 부정적 조건을 두 개 겹치면 60.1%, 세 개 겹치면 50.3%로, 많을수록 계속 나빠지지는 않았다. [confirmed]
+- ⚠️ 언어모델 모의실험이며 사람에게 일반화하지 않는다. 구체 수치는 초록에서 확인하지 못했다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-23]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-23.md`)
+<!-- stage-a:end id=1b7976e50bc07635 -->
+
+<!-- stage-a:begin id=7ed9e7f9f90e1583 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-11-07.md rev=74c772df0e47 sha=0445ae30a74e67e9a7bd8e146c20c5679c0c81575db46d10673488b4fb0e144f -->
+### 2026-11-07 — 사용 빈도 상충의 확인 결과 (arXiv:2602.23279)
+
+- 2026-12-30에 논문 초록을 확인했다. 심리적 안전감은 AI 채택을 예측하지만 채택 뒤의 사용 빈도와 기간은 예측하지 못한다. 2026-09-16 편입분의 "사용 빈도 1.8배"는 초록과 맞지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-11-07]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-07.md`)
+<!-- stage-a:end id=7ed9e7f9f90e1583 -->
+
+<!-- stage-a:begin id=98673730fde2f65a source=outputs/briefings/BRIEFING_HR-TECH_2026-12-16.md rev=6de3fa46384e sha=54311549cf5f83f5684ae2d2ff00178b5ac637b43186c53c77771376657f5ebb -->
+### 2026-12-16 — 채용을 덜 믿게 된 이유
+
+- 그린하우스 조사에서 구직자 46%가 지난 1년간 채용에 대한 신뢰가 줄었다고 답했고, 그중 42%가 AI를 직접 원인으로 꼽았다. [confirmed]
+- ⚠️ 표본이 이 브리핑에는 미국 1,200명, 10-22 브리핑에는 2,950명으로 적혀 있다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-16]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-16.md`)
+<!-- stage-a:end id=98673730fde2f65a -->
+
+<!-- stage-a:begin id=5f8566dba0145056 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md rev=ebd7b64af877 sha=8ba39c3f76defe100fd226668e56f5cd2e354435d1203d156c60d7f1f0b1b4bf -->
+### 2026-12-30 — 7일 안에 닫히는 공고
+
+- BMJ Careers에 따르면 영국 NHS 레지던트 공고 중 7일 안에 닫힌 비율이 2023년 7월 20%에서 2026년 7월 40%로 늘었다. 비전문의 지원서는 평균 142문항이다. [confirmed]
+- ⚠️ 표본 수가 공개되지 않았고, 한 나라 의료직의 사례다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-30]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md`)
+<!-- stage-a:end id=5f8566dba0145056 -->
+
+### 2026-12-31 — 사용 빈도 상충 해소
+
+- CSP 확인 2026-12-31: 정정을 승인했다. 논문 초록을 근거로 요약의 `[disputed]` 를 풀고 "사용 빈도 1.8배"를 결론에서 뺐다.
+- 남은 확인: 채택 효과의 크기(29.6% 증가 대 2.3배)는 논문 본문을 봐야 한다.

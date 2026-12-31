@@ -2,7 +2,7 @@
 title: "AI 웰빙의 간접 경로 — 작업 최적화·안전성을 통해서만"
 type: concept
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-31
 status: seed
 tags: ["ai-adoption", "worker-wellbeing", "mediation", "behavioral-economics", "io-psychology"]
 related_to:
@@ -38,3 +38,21 @@ HR 함의: AI 도입 평가는 '도입 전/후 만족도'가 아니라 작업 �
 ### 2026-12-18
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-08-30]])
+
+<!-- stage-a:begin id=6f2bea2cbb4f9287 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-09-25.md rev=fcaa05b6a29c sha=bfdb2e0f41dca33bc0e4b565f23a1de90f0d90545f81365273bf3406c2ecb071 -->
+### 2026-09-25 — 독일 장기 자료에서는 정신건강 차이가 없었다 (Giuntella 외 2025)
+
+- 독일 가구패널(2000~2020)에서 AI 노출은 정신건강의 유의한 차이로 이어지지 않았고, 신체 건강은 나아졌으며 주당 근무는 약 30분 줄었다. 동독 지역에서는 불안이 늘었다(DOI 10.1038/s41598-025-98241-3). [confirmed]
+- ⚠️ 생성형 AI가 널리 쓰이기 전의 자료다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-09-25]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-09-25.md`)
+<!-- stage-a:end id=6f2bea2cbb4f9287 -->
+
+<!-- stage-a:begin id=55291cbcda90e6c7 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16.md rev=98c821ddf47b sha=9f8631ea446c32bfaf1fb5d904cc690b40e7c31afb0e84aac1606ca76550d536 -->
+### 2026-12-16 — AI 의존과 과잉 경쟁 (Huang 2026)
+
+- 중국 직원 550명 조사에서 AI 의존은 성과 기대와 불안을 거쳐 과잉 경쟁과 연관됐고 직접 경로는 유의하지 않았다(DOI 10.3389/fpsyg.2026.1842907). [confirmed]
+- ⚠️ 단일 저자의 자기보고 설문이라 인과로 쓰지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-16]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-16.md`)
+<!-- stage-a:end id=55291cbcda90e6c7 -->

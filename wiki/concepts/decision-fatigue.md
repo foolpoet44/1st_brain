@@ -2,7 +2,7 @@
 title: "결정 피로 — 개인의 의지가 아니라 결정 구조의 문제"
 type: concept
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-31
 status: seed
 tags: ["decision-fatigue", "cognitive-load", "decision-architecture", "human-gate", "io-psychology"]
 aliases: ["결정 피로", "의사결정 피로", "decision fatigue"]
@@ -54,3 +54,22 @@ evidence: mixed
 - 신규 생성. 위키 검진에서 `[[decision-fatigue]]` 링크가 문서 없이 걸려 있음을 확인했다(2026-09-10 브리핑). 관제탑 집계로는 위키 13편에 언급됐다. CSP가 개념 문서 작성을 지시했다.
 - 근거로 읽은 문서: [[ai-adoption-psychological-contract]], [[2026-09-17-ai-era-human-capacity]], [[2026-07-22-autonomous-hiring-paradox]], [[BRIEFING_2026-07-30_IO_PSYCHOLOGY]], [[IO_PSYCHOLOGY_SYNAPSE_2026-07-30]], [[wiki/signals/BRIEFING_IO-PSYCH_2026-09-10|BRIEFING_IO-PSYCH_2026-09-10]], [[wiki/signals/BRIEFING_IO-PSYCH_2026-09-13|BRIEFING_IO-PSYCH_2026-09-13]], [[BRIEFING_IO-PSYCH_2026-11-04]].
 - Crossref로 Choudhury & Saravanan(2026) 서지와 초록을 확인했다. 브리핑에 퍼진 세부 수치 일부는 초록에 없어 [unknown]으로 분리했다.
+
+<!-- stage-a:begin id=ddb8d88cab45ab9b source=outputs/briefings/BRIEFING_IO-PSYCH_2026-09-25.md rev=fcaa05b6a29c sha=925d5f989c63ee64de81d736bfe3d43f79680550e7f748d0eff5ffea7396c70d -->
+### 2026-09-25 — 결정 피로를 지지하는 연구는 절반이 안 된다 (Maier 외 2025)
+
+- 의료 분야 연구 82편의 체계적 고찰에서 결정 피로를 지지한 것은 45%, 유의하지 않은 것은 32%, 결론을 내릴 수 없는 것은 23%였다(DOI 10.1080/17437199.2025.2513916). [confirmed]
+- 결정 피로를 전제로 오후 결정을 금지하는 식의 규칙은 근거가 엇갈린다는 점을 함께 적어야 한다. [inferred]
+- ⚠️ 비율은 초록에서 확인하지 못했다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-09-25]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-09-25.md`)
+<!-- stage-a:end id=ddb8d88cab45ab9b -->
+
+<!-- stage-a:begin id=25699b12d0cb73d3 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-24.md rev=8d1f7c779706 sha=2b822834e7ed5e2c60887fb48066688c671e5bf257782266ec1962c3b8561c56 -->
+### 2026-10-24 — 피로를 셈에 넣는 업무 배분 모형 (arXiv:2604.00904)
+
+- FALCON은 누적 업무량에 따른 사람의 피로 곡선을 반영해 AI와 사람에게 일을 나누는 계산 모형이다. [confirmed]
+- ⚠️ 피로 곡선을 가정한 방법 사례이며, 결정 피로가 있다는 증거가 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-24]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-24.md`)
+<!-- stage-a:end id=25699b12d0cb73d3 -->

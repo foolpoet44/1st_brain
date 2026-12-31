@@ -1,7 +1,7 @@
 ---
 title: Data Sensing (L1/L2/L3 Architecture)
 created: 2026-04-14
-updated: 2026-12-28
+updated: 2026-12-31
 type: concept
 status: growing
 tags: [data, architecture, ex-intelligence, sensing]
@@ -84,3 +84,13 @@ HR 인텔리전스 시스템에서 데이터의 신뢰도와 깊이를 확보하
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-22]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-22.md`)
 <!-- stage-a:end id=534db8cb220e62ea -->
+
+<!-- stage-a:begin id=e89aee33737e10af source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-27.md rev=041013cfdbcb sha=dd0812db2a3e97626707fb17f84a4a19044373abb171289c42663963364c3d16 -->
+### 2026-10-27 — 합성 응답자는 사람을 얼마나 닮는가 (arXiv:2610.03998)
+
+- 미국 성인 845명과 비교했을 때, 인구통계·성격·인지 점수로 만든 합성 응답자는 사람을 다시 검사했을 때 기준의 7~12%만 회복했다. 과거 응답을 넣으면 28%로 올랐다. [confirmed]
+- 교육과 소득이 설명하는 차이는 실제 사람 18%, 합성 응답 74%로 부풀었다. [confirmed]
+- 합성 응답은 개인차를 지우고 집단 고정관념을 키울 수 있다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-27]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-27.md`)
+<!-- stage-a:end id=e89aee33737e10af -->

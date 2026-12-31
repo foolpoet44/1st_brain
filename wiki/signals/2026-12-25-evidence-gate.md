@@ -3,7 +3,7 @@ title: "증거의 다섯 관문 — 증거는 부족해서 실패하지 않고 �
 summary: "증거는 부족해서가 아니라 판단에 닿기 전 끊기는 자리에서 실패한다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["io-psychology", "evidence-audit", "signal-erosion", "calibration", "appointment-threshold"]
 related_to:
@@ -43,3 +43,13 @@ evidence: mixed
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-25]])
+
+<!-- stage-a:begin id=bf4eda0977efcd6f source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.md rev=fa8f74fc8d9b sha=7584564ea2239b6bf6c106a732f6d7ca008920fcdcb0833f437370b4419deb66 -->
+### 2026-12-17 — 여러 번 들은 말은 여러 개의 증거가 아니다 (arXiv:2610.13008)
+
+- 보고의 출처 계보를 따라 갱신하도록 학습한 모델은 8단계 전달 뒤 확신이 부풀려지는 정도가 89~91% 줄었다. [confirmed]
+- 추천이나 평판을 모을 때 같은 출처에서 나온 말인지 먼저 확인해야 한다. [inferred]
+- ⚠️ 소형 언어모델 두 종의 시험이며 사람 자료가 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-17]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.md`)
+<!-- stage-a:end id=bf4eda0977efcd6f -->

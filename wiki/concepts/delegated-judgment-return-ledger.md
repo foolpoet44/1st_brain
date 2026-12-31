@@ -3,7 +3,7 @@ title: "넘긴 판단은 돌아오지 않는다 — 위임의 귀환 장부"
 summary: "AI에 넘긴 판단에서 무엇이 돌아오는지 세는 장부"
 type: concept
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["delegation", "human-ai-collaboration", "judgment", "measurement", "io-psychology"]
 related_to:
@@ -44,3 +44,32 @@ HR 은 위임을 **문서로** 처리하는 법을 안다. 전결 규정, 대리
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-21]])
+
+<!-- stage-a:begin id=a01dbdb1ef98824e source=outputs/briefings/BRIEFING_IO-PSYCH_2026-11-03.md rev=f5911cb5b73e sha=441a6e7b130cc894c5146664ee0ec007b759fda971080bb088d145849c66e713 -->
+### 2026-11-03 — 옳은 추론을 가려낼 수 있을 때 팀이 나아진다 (arXiv:2609.22682)
+
+- 함께 일하며 전략을 익힌 AI 에이전트 팀이 수학 과제(AIME 2026)에서 13.4%포인트 앞섰다. 비교 대상은 답을 가장 잘 고르는 라우터다. [confirmed]
+- ⚠️ AI끼리의 팀 결과이므로 사람 팀으로 옮기지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-11-03]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-03.md`)
+<!-- stage-a:end id=a01dbdb1ef98824e -->
+
+<!-- stage-a:begin id=e468a03771a3a09a source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11.md rev=112fd97ced46 sha=2e8bf08c4487b4834b2acf4bc2c79cb8e0a91356d5890243c4902ac0811539e4 -->
+### 2026-12-11 — 틀린 AI를 뒤집은 사람은 다섯 중 하나 (Shaw & Nave 2026)
+
+- AI가 틀렸을 때 73.2%가 오답을 받아들였고 19.7%만 스스로 뒤집었다. 시간 압박, 유인, 피드백도 이 경향을 없애지 못했다. [confirmed]
+- 사람이 최종 확인한다는 절차만으로는 오류를 거른다고 볼 수 없다. [inferred]
+- ⚠️ 두 비율은 초록에 없어 본문 확인이 필요하다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-11]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11.md`)
+<!-- stage-a:end id=e468a03771a3a09a -->
+
+<!-- stage-a:begin id=7c8fd50ad8352592 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.md rev=37d8388d77a0 sha=dfbbd3805e41458633836c918427edafbdc13e3aa6b05a02d9dab83f235dc4c7 -->
+### 2026-12-29 — 품질은 오르고 내 것이라는 느낌은 준다 (arXiv:2612.39877 · 2612.40097)
+
+- 251명 설문과 103명 실험에서 AI를 내내 쓰면 품질은 올랐지만 몰입, 소유감, 산출물의 다양성은 줄었다. 65%는 먼저 혼자 생각하는 편이 낫다고 믿으면서 81%는 계속 썼다. [confirmed]
+- 과제 360개의 AI 에이전트 실험에서는 인계 한 번에 주장의 16.8%가 근거 없이 지위가 바뀌었고, 전체 기록을 봤을 때의 결정이 32.7% 뒤집혔다. [confirmed]
+- ⚠️ 뒤 연구는 AI 에이전트끼리의 인계다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-29]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.md`)
+<!-- stage-a:end id=7c8fd50ad8352592 -->

@@ -1,7 +1,7 @@
 ---
 title: "[Signal] 2026-07-24: 인지적 오프로딩과 스킬 디케이 — AI가 빼앗는 것은 지루함이 아니라 기쁨이다"
 created: 2026-07-24
-updated: 2026-12-28
+updated: 2026-12-31
 generated:
   by: ai-assisted-ingest
   at: 2026-11-12
@@ -237,3 +237,31 @@ joy가 먼저 자동화된다는 발견은 방어 전략을 뒤집는다. 지금
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-24]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-24.md`)
 <!-- stage-a:end id=defc53068473dfe3 -->
+
+<!-- stage-a:begin id=0f152e2a98c0b1fb source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-10.md rev=ddb041d89a92 sha=d58076e0fd0574131becfe9e7547482c2a56399ac4a5fe6f29a126f9e70fb90f -->
+### 2026-10-10 — 맡길수록 맡기기 쉬워진다는 가설 (arXiv:2603.26707)
+
+- Eliav는 AI에 일을 맡길수록 다음에 맡기는 문턱이 낮아진다는 위임 되먹임을 제안했다. [confirmed]
+- ⚠️ 측정된 결과가 아니라 가설이다. 함께 제시된 인간 집중 폭 수치도 옛 자료를 연장한 추정이라 옮기지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-10]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-10.md`)
+<!-- stage-a:end id=0f152e2a98c0b1fb -->
+
+<!-- stage-a:begin id=6fffec8973a0a4cf source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-14.md rev=287727cb8577 sha=a2143d18355f9073f048b88d7d4c9530fd16d1128056b5da804656d6e19a05b2 -->
+### 2026-10-14 — 개인의 편의와 공동 지식 (NBER WP 34910 · arXiv:2603.21735)
+
+- Acemoglu 외의 이론 모형에서는 맞춤형 AI 추천이 학습 노력을 대체해 공동 지식이 무너지는 균형이 가능하다. [confirmed]
+- 논문 1,223편을 자동 분류한 연구에서는 인간의 인지 주권을 지키려는 연구의 비중이 19.1%에서 13.1%로 줄었다. [confirmed]
+- ⚠️ 앞은 이론 모형이고 뒤는 연구 주제의 비중이다. 둘 다 사람의 능력이 실제로 줄었다는 증거가 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-14]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-14.md`)
+<!-- stage-a:end id=6fffec8973a0a4cf -->
+
+<!-- stage-a:begin id=cca51d4d8b37c437 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11.md rev=112fd97ced46 sha=de1a9411b5d5533dc6ce557e081a3146f1db0566c7ee8be477816b62e6975296 -->
+### 2026-12-11 — 틀린 답도 받아들이는 인지적 항복 (Shaw & Nave 2026)
+
+- 사전등록 실험 3건(N=1,372)에서 AI가 맞으면 정확도가 25%포인트 올랐고 틀리면 15%포인트 떨어졌다. AI를 쓰면 틀렸을 때도 확신은 높아졌다(PsyArXiv yk25n). [confirmed]
+- ⚠️ 동료심사 전 원고이며 변형한 인지반사검사를 썼다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-11]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-11.md`)
+<!-- stage-a:end id=cca51d4d8b37c437 -->

@@ -1,7 +1,7 @@
 ---
 title: "Agentic Recruitment Proxy (에이전틱 채용 대리인)"
 created: 2026-04-29
-updated: 2026-12-28
+updated: 2026-12-31
 type: concept
 related_to: "[[agentic-engineering]]", "[[skillopt]]"
 status: growing
@@ -105,3 +105,21 @@ Harper 와 같은 AI 탤런트 에이전트의 등장은 구직 활동의 자동
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-22]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-22.md`)
 <!-- stage-a:end id=736075f8bd13bdaa -->
+
+<!-- stage-a:begin id=ba0aa9d185ecc446 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md rev=af83443d6fa4 sha=66e471c59e67e3f2b71304de6c802ced8f190e62ab8853f0dd72cbc9024f4ff1 -->
+### 2026-12-13 — 탈락 이유를 알려 준다는 플랫폼은 49곳 중 4곳
+
+- Sovereign Magazine(12-09)이 AI 채용 플랫폼 49개를 비교했다. 사람이 모든 채용 결정을 한다고 밝힌 곳은 33개, 제3자 편향 감사를 공개한 곳은 24개, 탈락 이유를 알려 준다는 곳은 4개였다. [confirmed]
+- ⚠️ 업체 홈페이지의 자기 설명을 센 것이라 실제 이행을 뜻하지 않는다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-13]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md`)
+<!-- stage-a:end id=ba0aa9d185ecc446 -->
+
+<!-- stage-a:begin id=93259d3b3c9a313f source=outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md rev=ebd7b64af877 sha=4ee7a68096aa2359ce2aba73ccb4a10789e21e2c4ad218cf91f642dd92b079ab -->
+### 2026-12-30 — 직함은 주지만 완전한 자율은 주지 않는다
+
+- 테크널리시스의 미국 중대형 기업 1,006명 조사에서 에이전트를 "디지털 직원"으로 다루는 곳은 26%, 완전 자율을 허용하는 곳은 7%, 인간의 승인이나 개입을 유지하는 곳은 61%였다. [confirmed]
+- ⚠️ 브리핑에 적힌 수치이며 원자료는 확인하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-30]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md`)
+<!-- stage-a:end id=93259d3b3c9a313f -->

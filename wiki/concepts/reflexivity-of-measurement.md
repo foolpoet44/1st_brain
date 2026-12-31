@@ -3,7 +3,7 @@ title: "측정의 반사성 — 계기는 대상을 바꾼다 (제7층: 측정 �
 summary: "측정은 관찰이 아니라 개입이며, 계기가 대상을 바꾼다"
 type: concept
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: seed
 tags: ["measurement", "proxy-metrics", "selection-validity", "reflexivity", "engagement"]
 related_to:
@@ -43,3 +43,33 @@ Goodhart 의 법칙은 '지표가 목표가 되면 좋은 지표가 아니게 �
 ### 2026-12-28
 
 - stage-a 편입으로 신규 생성 (원문: [[BRIEFING_IO-PSYCH_2026-12-19]])
+
+<!-- stage-a:begin id=bfbd6edc1ec0dadd source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-15.md rev=c7cb21cfb692 sha=8b183976eabf53ef269adad05f5b3717fb94a11ce418b8015ba69f07294cc391 -->
+### 2026-10-15 — 질문지가 개입이 된 현장실험 (arXiv:2602.16939)
+
+- 361명의 회의 7,196건을 2주간 본 사전등록 실험에서, 회의 전에 목표를 돌아보게 한 넛지는 유의한 효과가 없었다. 비교집단도 회의 후 설문에 답하면서 나아졌다. [confirmed]
+- 재는 행위가 행동을 바꾼다는 이 문서의 주장에 현장 사례가 더해진다. [inferred]
+- ⚠️ 설문을 하지 않은 집단이 없어 설문의 효과를 인과로 말할 수 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-15]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-15.md`)
+<!-- stage-a:end id=bfbd6edc1ec0dadd -->
+
+<!-- stage-a:begin id=e626efc77f3de42f source=outputs/briefings/BRIEFING_IO-PSYCH_2026-10-31.md rev=c2b2f3747b78 sha=b16872f27afa548428ef5c89d9062dc5c2b61754f20444ba4b56b5233dfe47bb -->
+### 2026-10-31 — 설정 하나로 바뀌는 직무의 AI 노출도 (arXiv:2605.15474)
+
+- 언어모델이 근거 없이 매긴 직무 AI 노출도는 무작위성 설정(온도)을 바꾸는 것만으로 직무-과제 쌍 18,796개 중 20% 이상의 판정이 달라졌다. [confirmed]
+- 뉴스와 논문 근거를 붙인 판정은 불일치 사례의 72% 이상에서 더 나은 것으로 선택됐다. [confirmed]
+- ⚠️ 저자들이 입장 논문이라고 밝혔고, 20%는 초록에서 확인하지 못했다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-10-31]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-31.md`)
+<!-- stage-a:end id=e626efc77f3de42f -->
+
+<!-- stage-a:begin id=989cab3f3809c04e source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md rev=1278dfb1b87c sha=60bd13c8062bea2733e7f5c69eab9c3e731d99d4e47b72f26df1a9fe2a3e0395 -->
+### 2026-12-30 — 모른다고 말한 집단이 더 정확했다 (arXiv:2612.41829 · 2612.42460)
+
+- 인터뷰 발췌 170개를 사람 5명과 AI 22개가 평가했다. 다수결은 한 사람의 평가보다 정확하지 않았고, 함께 숙의한 사람 집단은 더 자주 기권하면서 답한 사례에서는 AI 집단보다 정확했다. [confirmed]
+- 이탈리아 교수자격심사의 근접 판정 4,603건에서는 h지수 추정 방식만 바꿔도 기준 충족 여부의 13~17%가 달라졌다. [confirmed]
+- ⚠️ 앞은 식품 조직 연구의 인터뷰로 채용 면접이 아니다. 뒤는 서지 기준의 충족 여부이지 최종 임용 결과가 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-30]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md`)
+<!-- stage-a:end id=989cab3f3809c04e -->
