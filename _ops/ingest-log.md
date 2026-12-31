@@ -642,3 +642,55 @@ CSP 승인(2026-12-28): 새 노트 없이 7편을 골라 병합하고, 4편은 �
 - `BRIEFING_MONEY-FLOW_2026-12-27.md` → wiki/signals/2026-05-18-ai-boom-labor-distribution.md / **merge**
 - `BRIEFING_MONEY-FLOW_2026-12-18.md` · `12-20` · `12-22` · `12-23` → **종결(편입 안 함)**. 사유는 각 브리핑의 `processed_note`
 - 투자 원칙(`economic-freedom`) 조항 제안은 CSP가 직접 정할 일이라 옮기지 않았다.
+
+## 2026-12-31 — 밀린 편입 115편 처리 (45편 병합, 1편 신설, 58편 종결)
+CSP 승인(2026-12-31). 판정 이유는 `outputs/stage-a-ops/BACKLOG_CLASSIFICATION_2026-12-30.md`.
+- `BRIEFING_HR-TECH_2026-09-20.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_HR-TECH_2026-09-25.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-10.md` → wiki/signals/2026-12-23-ai-ledger-single-entry.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-12.md` → wiki/signals/2026-12-22-regulation-three-clocks.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-14.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-16.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge** + wiki/signals/2026-06-25-hr-performance-architect-pivot.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-17.md` → wiki/signals/2026-12-22-regulation-three-clocks.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-18.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-22.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-24.md` → wiki/signals/2026-07-26-self-evolving-agents-evolution-gate.md / **merge**
+- `BRIEFING_HR-TECH_2026-10-26.md` → wiki/signals/2026-12-23-ai-ledger-single-entry.md / **merge**
+- `BRIEFING_HR-TECH_2026-11-04.md` → wiki/signals/2026-07-26-self-evolving-agents-evolution-gate.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-13.md` → wiki/signals/2026-12-20-junior-pipeline-contraction.md / **merge** + wiki/concepts/agentic-recruitment-proxy.md / **merge** + wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-16.md` → wiki/signals/2026-12-27-hiring-measurement-shift.md / **merge** + wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-29.md` → wiki/signals/2026-12-29-recruiting-record-custody.md / **new** + wiki/signals/2026-12-23-ai-ledger-single-entry.md / **merge**
+- `BRIEFING_HR-TECH_2026-12-30.md` → wiki/signals/2026-12-21-algorithmic-signature-gate.md / **merge** + wiki/concepts/agentic-recruitment-proxy.md / **merge** + wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-09-25.md` → wiki/concepts/self-determination-theory.md / **merge** + wiki/concepts/decision-fatigue.md / **merge** + wiki/concepts/ai-wellbeing-mediated-pathways.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-10.md` → wiki/concepts/ai-evaluation-system.md / **merge** + wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-14.md` → wiki/concepts/ai-evaluation-system.md / **merge** + wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-15.md` → wiki/concepts/reflexivity-of-measurement.md / **merge** + wiki/concepts/ai-evaluation-system.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-16.md` → wiki/concepts/self-determination-theory.md / **merge** + wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-18.md` → wiki/concepts/employee-voice-listening.md / **merge** + wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-19.md` → wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-20.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-22.md` → wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-23.md` → wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-24.md` → wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md / **merge** + wiki/concepts/decision-fatigue.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-25.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-27.md` → wiki/concepts/data-sensing.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-10-31.md` → wiki/concepts/reflexivity-of-measurement.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-11-01.md` → wiki/signals/2026-12-23-condition-design-judgment.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-11-03.md` → wiki/concepts/delegated-judgment-return-ledger.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-11-04.md` → wiki/concepts/self-determination-theory.md / **merge** + wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-11-06.md` → wiki/signals/2026-12-24-review-workload-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-11-07.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge** + wiki/signals/2026-07-22-autonomous-hiring-paradox.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-11.md` → wiki/signals/2026-07-24-cognitive-offloading-skill-decay.md / **merge** + wiki/concepts/delegated-judgment-return-ledger.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-12.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge** + wiki/concepts/role-constitution.md / **merge** + wiki/signals/2026-09-17-ai-era-human-capacity.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-13.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-16.md` → wiki/concepts/ai-wellbeing-mediated-pathways.md / **merge** + wiki/signals/2026-09-21-engagement-collapse-cognitive-load.md / **merge** + wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-17.md` → wiki/signals/2026-12-23-condition-design-judgment.md / **merge** + wiki/signals/2026-12-25-evidence-gate.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-29.md` → wiki/concepts/ai-adoption-psychological-contract.md / **merge** + wiki/concepts/delegated-judgment-return-ledger.md / **merge** + wiki/signals/2026-12-23-condition-design-judgment.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-30.md` → wiki/concepts/reflexivity-of-measurement.md / **merge** + wiki/signals/2026-12-23-condition-design-judgment.md / **merge** + wiki/concepts/ai-evaluation-system.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-10-19.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-10-23.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-29.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-30.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+- 종결(편입 안 함) 58편: 사유는 각 문서의 `processed_note`
+- 보류 10편: `BRIEFING_HR-TECH_2026-09-24.md`, `BRIEFING_HR-TECH_2026-11-08.md`, `BRIEFING_IO-PSYCH_2026-09-19.md`, `BRIEFING_IO-PSYCH_2026-09-25_rerun.md`, `BRIEFING_IO-PSYCH_2026-10-17.md`, `BRIEFING_MONEY-FLOW_2026-10-10.md`, `BRIEFING_MONEY-FLOW_2026-11-01.md`, `2026-12-24-텔레그램-활용-대화.md`, `DX-Transformation.md`, `SO-001-스마트팩토리-자동화.md`
+- 대상 제외 1편: `inbox/raw/inbox.md` (메모를 받는 양식)
