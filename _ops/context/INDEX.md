@@ -1,10 +1,10 @@
 # 지도 — 위키·프로젝트·결정 문서 한 줄 목록
 
-> 자동 생성 2026-12-31 · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.
-> 문서 173편 · 확인된 요약 173편 · ✎ AI 초안(확인 전) 0편 · ≈ 자동 발췌 0편.
+> 자동 생성 2027-01-01 · `_ops/scripts/gen_context.py` · 직접 고치지 말 것. 요약을 고치려면 문서 머리말 `summary:` 또는 `_ops/context/summaries.tsv`.
+> 문서 174편 · 확인된 요약 174편 · ✎ AI 초안(확인 전) 0편 · ≈ 자동 발췌 0편.
 > 쓰는 법: 여기서 읽을 문서를 고르고, 그 문서의 Compiled Truth 부터 읽는다.
 
-## 위키 (159)
+## 위키 (160)
 
 ### wiki/briefings/
 - `wiki/briefings/HR_TECH_PSYCH_2026-07-31.md` HR Tech 심리학 브리핑: 인간-AI 협업의 신뢰와 인지 편향 (Briefing) — 인간-AI 협업의 신뢰와 인지 편향 논문 4편을 묶어 Trust Ladder와 Human Gate 4종을 제안한 브리핑
@@ -148,6 +148,7 @@
 - `wiki/signals/2026-12-25-evidence-gate.md` 증거의 다섯 관문 — 증거는 부족해서 실패하지 않고 끊기는 자리에서 실패한다 (signal·seed·mixed) — 증거는 부족해서가 아니라 판단에 닿기 전 끊기는 자리에서 실패한다
 - `wiki/signals/2026-12-27-hiring-measurement-shift.md` 채용의 손실은 우리가 세지 않는 칸에서 일어난다 — 수락률·직함 변이·세대 분기·규제 보조성 (signal·seed·mixed) — 한국 채용의 손실은 수락률·직함 변이·세대 분기처럼 세지 않는 칸에서 난다
 - `wiki/signals/2026-12-28-ambiguous-loss-mobility-ledger.md` 모호한 상실과 이동 대장 — 사라진 자리와 옮겨진 자리를 구분하는 최소 기록 (signal·seed·mixed) — 사라진 자리와 옮겨진 자리를 구분하는 최소 기록, 이동 대장
+- `wiki/signals/2026-12-29-recruiting-record-custody.md` 채용 기록은 누가 쥐고 있나 — 복구의 마지막 단계는 대조다 (signal·seed·mixed) — 채용 시스템이 멈췄을 때 드러난 지원자 기록의 보관·복구·대조 문제
 - `wiki/signals/BRIEFING_2026-07-30_IO_PSYCHOLOGY.md` HR Tech Psychology Daily Briefing (Note·Active) — 결정 피로·LLM 채용 문화 편향·AI 채용 공정성·AI 채택 심리 격차를 다룬 I/O 심리학 브리핑
 - `wiki/signals/BRIEFING_2026-08-01.md` HR Tech Briefing: 2026 년 8 월 1 일 (Note·Active) — 자율 채용 상용화·특화 에이전트·편향 감사 의무화·인간 판단 프리미엄을 다룬 HR Tech 브리핑
 - `wiki/signals/BRIEFING_2026-08-03.md` HR Tech — 신뢰의 사다리, 그리고 정원사의 다짐 (2026-08-03) (Briefing·Active) — AI 채용 확산과 편향 감사 의무화 속에 HR 정체성이 감시자에서 정원사·번역자로 진화한다는 브리핑
