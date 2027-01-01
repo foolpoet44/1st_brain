@@ -41,4 +41,5 @@
 {"date": "2026-12-28", "docs": 159, "digestion_rate": 61.1, "links": 622, "isolated": 31, "pending": 119, "broken": 90, "typed_ratio": 77.8}
 {"date": "2026-12-29", "docs": 159, "digestion_rate": 60.5, "links": 630, "isolated": 31, "pending": 122, "broken": 93, "typed_ratio": 77.9}
 {"date": "2026-12-30", "docs": 159, "digestion_rate": 59.9, "links": 630, "isolated": 31, "pending": 125, "broken": 93, "typed_ratio": 78.0}
-{"date": "2026-12-31", "docs": 160, "digestion_rate": 91.7, "links": 706, "isolated": 31, "pending": 26, "broken": 136, "typed_ratio": 78.0}
+{"date": "2026-12-31", "docs": 160, "digestion_rate": 91.7, "links": 706, "isolated": 31, "pending": 26, "broken": 136, "typed_ratio": 78.1}
+{"date": "2027-01-01", "docs": 160, "digestion_rate": 90.9, "links": 706, "isolated": 31, "pending": 29, "broken": 136, "typed_ratio": 78.1}

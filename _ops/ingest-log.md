@@ -694,3 +694,15 @@ CSP 승인(2026-12-31). 판정 이유는 `outputs/stage-a-ops/BACKLOG_CLASSIFICA
 - 종결(편입 안 함) 58편: 사유는 각 문서의 `processed_note`
 - 보류 10편: `BRIEFING_HR-TECH_2026-09-24.md`, `BRIEFING_HR-TECH_2026-11-08.md`, `BRIEFING_IO-PSYCH_2026-09-19.md`, `BRIEFING_IO-PSYCH_2026-09-25_rerun.md`, `BRIEFING_IO-PSYCH_2026-10-17.md`, `BRIEFING_MONEY-FLOW_2026-10-10.md`, `BRIEFING_MONEY-FLOW_2026-11-01.md`, `2026-12-24-텔레그램-활용-대화.md`, `DX-Transformation.md`, `SO-001-스마트팩토리-자동화.md`
 - 대상 제외 1편: `inbox/raw/inbox.md` (메모를 받는 양식)
+
+## 2027-01-01 — 12월 31일 자 브리핑 3편 편입 (모두 병합)
+CSP 요청(2027-01-01). 자동 판정 초안은 HR-TECH와 IO-PSYCH에 새 노트를 제안했으나, 가까운 기존 문서가 있어 병합했다.
+- `BRIEFING_HR-TECH_2026-12-31.md` → wiki/signals/2026-12-22-regulation-three-clocks.md / **merge** + wiki/signals/2026-12-23-ai-ledger-single-entry.md / **merge** + wiki/signals/2026-12-20-junior-pipeline-contraction.md / **merge**
+- `BRIEFING_IO-PSYCH_2026-12-31.md` → wiki/signals/2026-12-25-evidence-gate.md / **merge** + wiki/concepts/ai-evaluation-system.md / **merge** + wiki/concepts/ai-recruitment-behavioral-economics.md / **merge** + wiki/concepts/placement-as-design-variable.md / **merge** + wiki/concepts/delegated-judgment-return-ledger.md / **merge**
+- `BRIEFING_MONEY-FLOW_2026-12-31.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
+
+## 2027-01-01 — 1월 1일 자 브리핑 3편 편입 (모두 병합)
+CSP 승인(2027-01-01). 자동 판정 초안이 제안한 새 노트 3개는 만들지 않고 가까운 기존 문서에 병합했다.
+- `BRIEFING_HR-TECH_2027-01-01.md` → wiki/signals/2026-12-20-junior-pipeline-contraction.md / **merge** + wiki/signals/2026-12-22-regulation-three-clocks.md / **merge** + wiki/concepts/bp-signal-intelligence.md / **merge**
+- `BRIEFING_IO-PSYCH_2027-01-01.md` → wiki/signals/2026-12-23-condition-design-judgment.md / **merge** + wiki/concepts/employee-voice-listening.md / **merge** + wiki/signals/2026-12-24-review-workload-paradox.md / **merge** + wiki/concepts/ai-evaluation-system.md / **merge** + wiki/concepts/ai-adoption-psychological-contract.md / **merge**
+- `BRIEFING_MONEY-FLOW_2027-01-01.md` → wiki/signals/2026-08-10-capital-flow-market-neutral.md / **merge**
