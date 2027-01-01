@@ -3,7 +3,7 @@ title: "검토 부하의 역설 — AI 초안이 정확해질수록 승인자의
 summary: "AI 초안이 정확해질수록 승인자의 검증 부담이 늘어나는 역설"
 type: signal
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["ai-assisted-work", "review-workload", "verification-burden", "decision-fatigue", "human-in-the-loop"]
 related_to:
@@ -45,3 +45,14 @@ evidence: mixed
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-11-06]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-11-06.md`)
 <!-- stage-a:end id=2f0b4ec8de9b195f -->
+
+<!-- stage-a:begin id=33c3bb15b05faabf source=outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md rev=829927712817 sha=78ea6b094aa60bb89deb0b641909b2eaeabb6cc717b53a68fb0b01f4fb2bba45 -->
+### 2027-01-01 — 승인권은 남고 고칠 기회는 줄어든다 (arXiv:2612.48682)
+
+- 사용자경험(UX) 디자이너 게시판 글 138건과 댓글을 분석한 연구에서, AI로 만든 시안은 논의를 여는 재료가 되기도 했지만 디자인 검토 전에 사실상 정해진 것으로 취급되기도 했다. [confirmed]
+- 글쓴이들은 승인권을 가진 것과 제안의 전제를 바꾸거나 큰 수정을 얻어 낼 기회가 있는 것을 구별했다. 검토를 맡는 것과 결과에 책임지는 것도 구별됐다. [confirmed]
+- 검토 역할을 만들 때는 전제를 바꿀 권한이 있는지, 그만한 시간이 주어지는지 함께 정해야 한다. [inferred]
+- ⚠️ 한 온라인 게시판의 질적 분석이며, 이런 일이 얼마나 흔한지는 알 수 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2027-01-01]] (`outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md`)
+<!-- stage-a:end id=33c3bb15b05faabf -->

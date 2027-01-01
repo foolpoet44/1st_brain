@@ -3,7 +3,7 @@ title: "판단을 만드는 조건 — 지시·연습·대기·침묵·문화의
 summary: "판단의 질은 지시·연습·대기·침묵·문화라는 주변 조건에서 갈린다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["io-psychology", "hiring-bias", "instruction-effect", "coordination-latency", "organizational-culture", "training-transfer"]
 related_to:
@@ -77,3 +77,14 @@ evidence: mixed
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-30]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md`)
 <!-- stage-a:end id=ea89fb904bb56ee8 -->
+
+<!-- stage-a:begin id=3c9a613647bfdf00 source=outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md rev=829927712817 sha=0a63527ee0236b0a36f9d14ad6ea6ce8092dc37cd9aa6fd19ced8654f87e9c6e -->
+### 2027-01-01 — 답 대신 질문하는 AI는 틀린 확신만 낮췄다 (arXiv:2612.49032)
+
+- 사전등록 실험에서 추천 없이 추론을 묻기만 하는 AI와 대화한 사람은, 정해진 질문 목록에 답한 사람과 비교해 처음 답이 틀린 경우에만 확신이 낮아졌다. 처음 답이 맞은 사람에게서는 그런 효과가 검출되지 않았다. [confirmed]
+- 처음에 틀린 사람은 동료의 잘못된 근거를 더 잘 가려냈고 맞는 동료의 답을 더 자주 골랐다. 최종 정확도는 동료들의 신호가 너무 강하지 않을 때 나아졌다. [confirmed]
+- 회의에서 AI에게 결론을 묻기 전에 각자 답을 적고, AI에는 근거를 따져 묻는 역할을 맡겨 볼 만하다. [inferred]
+- ⚠️ 정답이 있는 판단 과제의 실험이다. 상사가 직접 질문해도 같은 효과가 난다는 브리핑의 해석은 이 연구가 시험하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2027-01-01]] (`outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md`)
+<!-- stage-a:end id=3c9a613647bfdf00 -->

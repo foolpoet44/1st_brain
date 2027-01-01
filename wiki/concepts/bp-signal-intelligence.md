@@ -1,7 +1,7 @@
 ---
 title: BP Signal Intelligence (신호 생애주기 상태 기계)
 created: 2026-07-18
-updated: 2026-12-28
+updated: 2027-01-01
 type: concept
 status: growing
 tags: [ex, signal, state-machine, claude-code, supabase, people-context-graph]
@@ -112,3 +112,13 @@ evolution_gate:
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-17]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-17.md`)
 <!-- stage-a:end id=43c6e3f12cce8cb0 -->
+
+<!-- stage-a:begin id=29b43fc39276ac42 source=outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md rev=31a6df819a83 sha=e3d7f16c1d9be2b9d11d96fc71404e1edec529b6c2bff1b88a706ffe5e44eeda -->
+### 2027-01-01 — 급여 회사가 인사 분석 도구를 사들인다
+
+- 유럽의 급여·인사 서비스 회사 SD Worx가 2026-12-23 독일의 AI 인사 분석 회사 peopleIX를 인수하기로 했다고 발표했다. SD Worx는 매달 600만 명 이상의 급여를 처리하며, 이 기술을 자사 플랫폼에 넣을 계획이다. 회사 보도자료에서 확인했다. [confirmed]
+- 보도자료에는 기존 peopleIX 고객의 계약이나 다른 회사 시스템과의 연결을 어떻게 할지가 나오지 않는다고 브리핑은 지적한다. [confirmed]
+- 분석 도구의 주인이 바뀌면 무엇을 어떻게 잴지도 바뀔 수 있다. 계약할 때 지표의 계산식 공개, 외부 시스템 연결 유지, 데이터 반출 조건을 확인해야 한다. [inferred]
+
+- 출처: [[BRIEFING_HR-TECH_2027-01-01]] (`outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md`)
+<!-- stage-a:end id=29b43fc39276ac42 -->

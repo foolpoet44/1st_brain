@@ -3,7 +3,7 @@ title: "AI 인사 규제의 세 시계 — 이미 발효된 것, 연기된 것, 
 summary: "AI 인사 규제를 발효·연기·확정의 세 시점으로 나눠 읽는다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["hr-tech", "regulation", "eu-ai-act", "transparency", "human-gate", "finality"]
 related_to:
@@ -68,3 +68,25 @@ evidence: mixed
 
 - 출처: [[BRIEFING_HR-TECH_2026-10-17]] (`outputs/briefings/BRIEFING_HR-TECH_2026-10-17.md`)
 <!-- stage-a:end id=59d801be2fa1e9d2 -->
+
+<!-- stage-a:begin id=deabf7f472e32d88 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md rev=3334fc172711 sha=5a02263b04117efba2ed87148098d2eef7043a414d34d63654f71f48b9dc07f8 -->
+### 2026-12-31 — 한국: 벌칙 없는 원칙과 이미 시행 중인 법
+
+- 고용노동부가 2026-12-30 「노동분야 인공지능 윤리원칙」을 발표했다. 7대 원칙은 인간중심성, 투명성, 소통·참여, 안전성, 포용·공정성, 프라이버시 보호, AI 도입·활용의 책임이다. 프리랜서와 플랫폼 노동자도 대상이며, 채용·평가·업무 배정별 사례집과 가이드라인은 앞으로 나온다. 고용노동부 발표문에서 확인했다. [confirmed]
+- 원칙에는 제재 규정이 없다. 다만 인공지능기본법(2026-01-22 시행, 채용 AI를 고영향 AI로 규정), 개인정보 보호법 제37조의2(자동화된 결정의 거부·설명 요구), 근로자참여법 제20조(노사협의회 협의사항)는 원칙과 별개로 적용된다. [confirmed]
+- 개인정보보호위원회 안내서는 담당자가 AI 점수를 형식적으로만 확인하고 탈락시킨 경우도 자동화된 결정으로 본다고 소개됐다. 사람이 결과를 바꿀 수 있었는지를 보여 줄 검토 기록이 필요하다. [inferred]
+- ⚠️ 법령 해석은 노무법인의 정리를 옮긴 것이며 조문은 직접 대조하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-31]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md`)
+<!-- stage-a:end id=deabf7f472e32d88 -->
+
+<!-- stage-a:begin id=5e8969eceb5313ef source=outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md rev=31a6df819a83 sha=c9ea0ee760a9ea603dac8261cfe960bb48574c4b2a93286cc32ae5d8c04c32d9 -->
+### 2027-01-01 — 미국: 시행일과 집행일이 다르다
+
+- 캘리포니아는 2027-01-01부터 채용·배치·보수·승진·해고 같은 중요한 결정에 자동화 기술을 쓰는 적용 대상 기업에 사용 전 통지, 거부권(사람에게 이의를 낼 길을 두는 경우 등은 예외), 정보 열람 대응을 요구한다. 법률사무소 안내에서 확인했다. [confirmed]
+- 콜로라도 SB 26-189도 같은 날 시행됐고 세부 규칙은 1월 14일부터다. 법무장관은 시행 뒤 첫 석 달 동안 집행하지 않겠다고 2026-12-11 밝혔다. 사람의 검토 요건은 [[2026-12-21-algorithmic-signature-gate]]에 정리돼 있다. [confirmed]
+- 집행이 미뤄져도 의무는 시행일에 생긴다. 규제 목록에는 시행일과 집행 시작일을 따로 적어야 한다. [inferred]
+- ⚠️ 미국 두 주의 규정이며 조문은 직접 대조하지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2027-01-01]] (`outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md`)
+<!-- stage-a:end id=5e8969eceb5313ef -->

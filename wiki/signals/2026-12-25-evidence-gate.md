@@ -3,7 +3,7 @@ title: "증거의 다섯 관문 — 증거는 부족해서 실패하지 않고 �
 summary: "증거는 부족해서가 아니라 판단에 닿기 전 끊기는 자리에서 실패한다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["io-psychology", "evidence-audit", "signal-erosion", "calibration", "appointment-threshold"]
 related_to:
@@ -53,3 +53,15 @@ evidence: mixed
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-17]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-17.md`)
 <!-- stage-a:end id=bf4eda0977efcd6f -->
+
+<!-- stage-a:begin id=59368f46c5f6d84d source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md rev=39874795e7a6 sha=3a3b8b4f1ce7a0764a3877779bb7bfcb9a52e3ad2b11bed223cefb171accfcee -->
+### 2026-12-31 — 심사자를 고르는 규칙과 심사자를 더하는 값 (arXiv:2612.45574 · 2612.42500)
+
+- 미국·영국·스위스 네 기관의 선정된 연구비 신청 5만 7천여 건을 분석한 결과, 이해충돌 규정을 이용해 특정 심사자를 배제할 기회가 흔했다. NIH 9점 척도에서 2점 더 박하게 줄 심사자 한 명을 빼면 경계선 신청의 선정 확률이 23%에서 50%로 오를 수 있다는 추산이다. [confirmed]
+- 실제로 그런 목적의 영입이 많았는지는 불확실하다. 초과분은 기관 1,000곳당 4.5건이고 95% 신뢰구간(−0.5~9.3)이 0을 포함한다. [confirmed]
+- ICLR 투고 8,915편을 본 다른 연구에서, 나중에 인용 논문이 지적한 방법론 약점의 60.8%는 원래 심사평에 없었다. 네 번째 심사자를 더하면 문제 발견의 폭이 뚜렷이 넓어졌다. [confirmed]
+- 승진·채용 심사에서도 위원을 더하는 값은 평균 점수의 정밀도보다 문제를 발견하는 폭에 있을 수 있다. [inferred]
+- ⚠️ 둘 다 학술 심사 연구이며 인사 심사를 시험한 것이 아니다. 브리핑은 상위 인용 논문을 놓친 비율을 바꿔 적었다. 초록 기준으로 실제 결정이 21.4%, 평균 점수가 26.2%다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-31]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md`)
+<!-- stage-a:end id=59368f46c5f6d84d -->

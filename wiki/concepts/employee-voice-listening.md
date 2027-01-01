@@ -2,7 +2,7 @@
 title: "목소리·청취 — 말한 것이 수신되는가"
 type: concept
 created: 2026-12-18
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["employee-voice", "organizational-listening", "psychological-safety", "ai-mediated-listening", "io-psychology"]
 aliases: ["목소리", "청취", "구성원 목소리", "employee voice", "organizational listening"]
@@ -77,3 +77,14 @@ evidence: mixed
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-10-18]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-10-18.md`)
 <!-- stage-a:end id=cec3e11ee6f59220 -->
+
+<!-- stage-a:begin id=3b99ed7979ab05b1 source=outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md rev=829927712817 sha=137e0884321f2fbb94a707ff3b505d6f1663370b6a43aed9bf8a75ca36a26ab9 -->
+### 2027-01-01 — 지켜보기만 하면 필요한 말도 줄어든다: AI 팀 모의실험 (arXiv:2612.48831)
+
+- 경쟁사에 속한 AI 에이전트 팀끼리 협업하게 한 모의실험 1만 4천 건에서, 기밀을 조심하라는 사전 경고는 세 모델에서 유출을 48~98% 줄였지만 다섯 모델 모두에서 상대에게 필요한 정보 전달도 줄였다. [confirmed]
+- 메시지를 읽고 피드백을 주는 보안 담당 에이전트는 같은 세 모델에서 유출을 21~77% 줄이면서 공유를 유의하게 줄이지 않았다. 감시만 하면 공유가 줄었고, 피드백이 그것을 되살렸다. 모든 모델에서 통한 방법은 없었다. [confirmed]
+- 직원을 관찰하는 도구를 들일 때 무엇을 보고 무엇은 문제 삼지 않는지 알려 줘야 한다는 가설로 쓸 수 있다. [inferred]
+- ⚠️ 사람이 아니라 AI 에이전트를 실험한 결과다. 직원 감시의 효과를 보여 주는 증거로 인용하면 안 된다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2027-01-01]] (`outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md`)
+<!-- stage-a:end id=3b99ed7979ab05b1 -->

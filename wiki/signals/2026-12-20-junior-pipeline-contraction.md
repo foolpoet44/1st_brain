@@ -3,7 +3,7 @@ title: "입구의 폐쇄 — 신입 채용 축소는 해고가 아니라 '뽑지
 summary: "신입 채용 축소는 해고가 아니라 뽑지 않음이며, 암묵지를 이을 자리가 사라진다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["junior-hiring", "tacit-knowledge", "entry-level", "hr-tech", "ai-adoption", "apprenticeship"]
 related_to:
@@ -72,3 +72,25 @@ evidence: mixed
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-13]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-13.md`)
 <!-- stage-a:end id=8bfd173a9fb1f6f1 -->
+
+<!-- stage-a:begin id=cd4c77e58deb9eea source=outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md rev=3334fc172711 sha=7e906fad94d63872f8aa58d51a8126a31712a6043e133d3e0629107f78cb0991 -->
+### 2026-12-31 — AI가 초안을 쓰면 판단 연습은 어디서 하나
+
+- 고객지원 상담원 5,172명을 본 현장 연구(브린욜프슨 외, 2025)에서 생성형 AI는 시간당 해결 건수를 15% 늘렸고, 경력이 짧은 상담원의 향상이 더 컸다. AI가 잠시 멈췄을 때도 도입 전보다 빨랐다. [confirmed]
+- AI가 학습을 늘 막는 것은 아니라는 반대 근거다. 제안을 고쳐 쓰고 고객 반응을 본 과정이 남아 있었는지가 갈림길일 수 있다. [inferred]
+- ETHRWorld(12-29)는 일부러 빠뜨린 곳이 있는 AI 초안을 신입에게 주고 무엇을 확인할지 묻는 방법을 제안했다. 검증된 교육법은 아니다. [confirmed]
+- ⚠️ 한 회사, 한 직무의 결과이며 AI를 완전히 거둔 뒤에도 효과가 남는지는 확인되지 않았다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-31]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md`)
+<!-- stage-a:end id=cd4c77e58deb9eea -->
+
+<!-- stage-a:begin id=8f7c1c649e501226 source=outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md rev=31a6df819a83 sha=d0aa7c0df240496a31c58df4a38ef4ec142f694e12686fc15459ce56ae19a5e1 -->
+### 2027-01-01 — 영국: 공고는 크게 줄고 채용은 조금 늘었다
+
+- 채용 회사 리드(Reed)의 사이트에 오른 대졸 신입 공고는 4년 전 18만 건에서 2026년 4만 건으로 약 78% 줄었다. 2025년 9월에 이미 5만 5천 건이었으므로 감소의 대부분은 그 전에 일어났다. 복수 보도에서 확인했다. [confirmed]
+- 영국 학생고용주협회(ISE) 조사에서는 대졸 채용이 전년 8% 감소 뒤 올해 4% 늘었다. 늘린 곳이 45%, 줄인 곳이 40%다. 협회 대표는 채용을 줄이는 이유로 AI가 아니라 경기 불확실성을 들었다. [confirmed]
+- 채용을 50명 넘게 늘린 대형 고용주 6곳을 빼면 증가율은 0.8%라고 한 매체가 전했다. ISE 원자료는 확인하지 않았다. [confirmed]
+- 공고 수는 한 사이트의 광고량이고 채용 수는 회원사의 응답이라, 둘 중 하나만으로 신입 채용 시장 전체를 말할 수 없다. 공고 수를 보고할 때는 실제 채용 인원을 함께 적어야 한다. [inferred]
+
+- 출처: [[BRIEFING_HR-TECH_2027-01-01]] (`outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md`)
+<!-- stage-a:end id=8f7c1c649e501226 -->

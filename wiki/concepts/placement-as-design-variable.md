@@ -3,7 +3,7 @@ title: "배치는 측정 이전의 측정이다 — 개입 지점·전환 속도
 summary: "사람을 어디에 두는가(개입 지점·전환 속도·경험 배분)가 설계 변수다"
 type: concept
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2027-01-01
 status: seed
 tags: ["work-design", "human-oversight", "task-allocation", "adjustment-capacity", "io-psychology"]
 related_to:
@@ -53,3 +53,14 @@ evidence: mixed
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-26]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-26.md`)
 <!-- stage-a:end id=52e42d730321801d -->
+
+<!-- stage-a:begin id=33989c658b397b51 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md rev=39874795e7a6 sha=444e24a8f704cd532fcbcc6f57416ca2e492b50f3d45832eaa9a0f48a9951e4d -->
+### 2026-12-31 — 상담을 맡긴 AI와 상담원 옆에 둔 AI (arXiv:2612.45694)
+
+- 브라질 모빌리티·결제 플랫폼의 상담원 1,219명(5,611 상담원-월) 자료에서, 코파일럿 사용은 같은 사유로 다시 걸려 오는 전화가 적은 것과 연관됐다. 평균 처리 시간과 고객 만족도와는 유의한 연관이 없었다. [confirmed]
+- 챗봇이 스스로 해결한 비율은 생성형 AI 도입 뒤 평균이 높았지만, 추세를 반영한 추정치는 비교 기간에 따라 달라졌다. [confirmed]
+- 맡기는 AI와 돕는 AI는 서로 다른 지표로 재고, 재문의나 재작업 같은 지표를 하나 이상 함께 봐야 한다. [inferred]
+- ⚠️ 관찰 자료의 연관이며, AI가 재문의를 줄였다고 단정할 수 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-31]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md`)
+<!-- stage-a:end id=33989c658b397b51 -->

@@ -3,7 +3,7 @@ title: "넘긴 판단은 돌아오지 않는다 — 위임의 귀환 장부"
 summary: "AI에 넘긴 판단에서 무엇이 돌아오는지 세는 장부"
 type: concept
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["delegation", "human-ai-collaboration", "judgment", "measurement", "io-psychology"]
 related_to:
@@ -73,3 +73,14 @@ HR 은 위임을 **문서로** 처리하는 법을 안다. 전결 규정, 대리
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-29]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-29.md`)
 <!-- stage-a:end id=7c8fd50ad8352592 -->
+
+<!-- stage-a:begin id=9dfa78a5cb153cf4 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md rev=39874795e7a6 sha=627d8bda39be211d007537175a720d550dc4259bf644365ad750b4578707d49f -->
+### 2026-12-31 — 맞장구치는 AI를 어떻게 다룰까 (arXiv:2612.46433)
+
+- 언어모델 활성 사용자 14명의 인터뷰와 공동 설계 연구에서, 사용자들은 AI의 맞장구를 고정된 결함이 아니라 상황에 따라 다시 정하는 경계로 경험했다. [confirmed]
+- 저자들은 억제 외에 모델의 성향을 드러내고, 여러 답을 함께 제시하고, 행동을 계속 조정하게 하는 설계를 제안했다. [confirmed]
+- AI에게 후보자 평가를 물을 때 내 의견을 먼저 말하지 않는 절차가 도움이 될 수 있다. [inferred]
+- ⚠️ 14명의 질적 연구다. 의견을 숨기는 절차의 효과는 이 연구가 시험한 내용이 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-31]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md`)
+<!-- stage-a:end id=9dfa78a5cb153cf4 -->

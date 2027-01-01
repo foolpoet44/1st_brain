@@ -3,7 +3,7 @@ title: "AI 도입 장부의 단식부기 — 절감은 적히고 수정·미충�
 summary: "AI 도입 장부에는 절감만 적히고 수정·미충원·검증 비용은 빠진다"
 type: signal
 created: 2026-12-28
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["hr-tech", "ai-adoption", "measurement", "human-gate", "hiring-freeze", "verification-cost"]
 related_to:
@@ -76,3 +76,14 @@ AI 도입의 손익은 **한쪽 면만 적힌다.** 절감 시간은 우리 장�
 
 - 출처: [[BRIEFING_HR-TECH_2026-12-29]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-29.md`)
 <!-- stage-a:end id=d58caa10dad9ccd6 -->
+
+<!-- stage-a:begin id=0cd7b125a1bfc545 source=outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md rev=3334fc172711 sha=d2852aaf4e474d8afa697920390c6ae582ac85c17820ba6a984e221f79c90ed4 -->
+### 2026-12-31 — 아낀 시간은 적고 그 시간의 용도는 적지 않는다
+
+- 일본경제신문의 사장 조사(135개사, 2026-12)에서 AI 성과를 인사평가나 처우에 반영하는 기업은 32.7%였다. 반영하는 항목 1위는 작업시간 단축(66.7%), AI로 낸 성과의 배분처 1위는 설비·AI 재투자(55.6%)였다. [confirmed]
+- AI 보급이 앞으로 5년간 직원을 줄이는 요인이 된다는 응답은 31%였다. 감원 계획이 아니라 요인으로 본다는 답이다. [confirmed]
+- 평가표에 단축 시간만 있고 그 시간을 어디에 썼는지 적는 칸이 없으면, 남는 숫자는 인원 감축의 근거로 읽히기 쉽다. 단축 시간 옆에 용도를 함께 적어야 한다. [inferred]
+- ⚠️ 유료 기사의 공개된 부분만 읽은 브리핑에 근거하며, 기업의 자기보고다. [confirmed]
+
+- 출처: [[BRIEFING_HR-TECH_2026-12-31]] (`outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md`)
+<!-- stage-a:end id=0cd7b125a1bfc545 -->

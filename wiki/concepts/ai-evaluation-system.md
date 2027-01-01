@@ -1,7 +1,7 @@
 ---
 title: "AI Evaluation System (Eval)"
 created: 2026-06-27
-updated: 2026-12-31
+updated: 2027-01-01
 type: concept
 status: growing
 tags: [ai-engineering, ax-strategy, quality-assurance, evaluation, ip-asset]
@@ -109,3 +109,24 @@ Eval은 단순한 기술적 테스트가 아니라, **"AI가 우리 회사 기�
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-30]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-30.md`)
 <!-- stage-a:end id=35d676b4dd1361d1 -->
+
+<!-- stage-a:begin id=a0353b1e544d5613 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md rev=39874795e7a6 sha=5c3d61eba7277f2534d06d55bc66a7d456d8105219213bc6c713c92f6b5a9c16 -->
+### 2026-12-31 — 무엇을 본인 몫으로 볼지 먼저 밝히는 공정성 감사 (arXiv:2612.46656)
+
+- 이 감사 절차는 어떤 속성을 환경, 정당한 선발 근거, 둘의 혼합으로 볼지 미리 선언하고 판정과 함께 공개한다. 자료로 감지할 수 없는 격차, 할 수 없는 비교, 결론이 달라지는 다른 선언도 함께 적는다. [confirmed]
+- 채용·승진 감사 보고서에도 경력 공백이나 학력을 무엇으로 보았는지 한 쪽으로 밝히면, 읽는 사람이 어디에 이의를 낼지 알 수 있다. [inferred]
+- ⚠️ 합성 자료, 설문 실험, 인구 자료로 절차를 시연한 연구다. 실제 기업 감사의 효과를 잰 것은 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-31]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md`)
+<!-- stage-a:end id=a0353b1e544d5613 -->
+
+<!-- stage-a:begin id=41ff42cbaed87975 source=outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md rev=829927712817 sha=cf696f7e4374881929e837e75be95d4a1d490452eec9022217bc9b2f50ac7fd9 -->
+### 2027-01-01 — 실행 시점에 막는 규칙은 오류와 함께 맞는 정보도 막는다 (arXiv:2612.47399)
+
+- 기업 공시로 AI가 쓴 위험 메모를 시험한 연구에서, 지시문만으로는 중대한 오류를 막는 효과가 제한적이었다. 실행 시점에 규칙을 적용하자 분석가에게 가는 심각한 오류가 크게 줄었다. [confirmed]
+- 대신 문제가 없는 정보도 함께 걸러졌다. 저자들은 이를 신뢰성과 효용의 맞바꿈이라고 부르며, 사람의 판단이 여전히 필요하다고 본다. [confirmed]
+- AI 안전장치를 평가할 때는 막은 오류의 수와 잘못 막은 정보의 비율을 함께 재야 한다. [inferred]
+- ⚠️ 금융 문서를 다룬 연구이며 초록에는 구체적인 감소율이 없다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2027-01-01]] (`outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md`)
+<!-- stage-a:end id=41ff42cbaed87975 -->

@@ -1,7 +1,7 @@
 ---
 title: "AI Recruitment Solutions: Collaboration & Behavioral Economics"
 created: 2026-05-10
-updated: 2026-12-28
+updated: 2027-01-01
 type: concept
 status: growing
 tags: [hr-tech, recruitment, behavioral-economics, collaboration, ai]
@@ -48,3 +48,14 @@ aliases: [행동 경제학 기반 채용, AI 협업 능력 측정]
 
 - 출처: [[BRIEFING_IO-PSYCH_2026-12-27]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-27.md`)
 <!-- stage-a:end id=7eae0fec016e635c -->
+
+<!-- stage-a:begin id=19ec6a5f80178f22 source=outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md rev=39874795e7a6 sha=05dbf3baa4b714be547ada141195db1c2a106ee3c4899943dec9a1ce3ebc7ec1 -->
+### 2026-12-31 — 동의 화면의 기본값은 중립이 아니다 (arXiv:2612.47146)
+
+- 쿠키 동의 화면을 무작위로 바꾼 현장실험에서 시각적 변화는 효과가 거의 없었고, "모두 거부" 버튼을 숨기는 방해는 선택을 크게 바꿨다. [confirmed]
+- 사이트별 동의의 최적 설계와 비교해 미국의 통상적 방식은 방해 때문에 소비자 후생이 20%, 유럽 방식은 6% 낮은 것으로 추정됐다. 가장 큰 이득은 동의를 브라우저 단위로 한 번에 받는 방식에서 나왔다. [confirmed]
+- 직원이나 지원자의 데이터 동의를 받을 때는 아무것도 하지 않으면 어떻게 처리되는지 밝히고, 거부를 동의만큼 쉽게 해야 한다. 높은 동의율만으로 잘 받은 동의라고 볼 수 없다. [inferred]
+- ⚠️ 소비자의 쿠키 동의를 다룬 연구이며 고용 관계를 시험한 것이 아니다. [confirmed]
+
+- 출처: [[BRIEFING_IO-PSYCH_2026-12-31]] (`outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md`)
+<!-- stage-a:end id=19ec6a5f80178f22 -->

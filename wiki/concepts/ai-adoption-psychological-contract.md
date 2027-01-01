@@ -2,7 +2,7 @@
 title: "AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로"
 type: concept
 created: 2026-09-30
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: ["io-psychology", "ai-adoption", "psychological-safety", "job-crafting", "decision-fatigue"]
 related_to:
@@ -146,3 +146,13 @@ HR 함의: AI 교육 프레임을 '대체'가 아닌 '역량 확장'으로 두�
 ### 2026-12-31 — 심리적 안전감 서술 정정
 
 - 논문 초록을 확인해 요약 첫머리에 정정문을 넣었다. 2026-09-15 편입분의 "사용이 시간이 지나며 증가"는 결론에 쓰지 않는다. CSP가 정정을 승인했다.
+
+<!-- stage-a:begin id=ed58d6ead3133962 source=outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md rev=829927712817 sha=a186f89705239a6583bd13cb061e1af21132930d7678da19870435814092e91c -->
+### 2027-01-01 — AI에 대한 신뢰는 상사를 거쳐 생긴다 (DOI 10.1016/j.jbusres.2026.116470)
+
+- 상사가 의견을 말할 기회를 주면 AI 관련 업무에서 느끼는 부정적 감정이 줄고, 상사를 더 믿게 되며, 그 신뢰가 AI로 옮겨 간다는 연구다. 상사가 겸손할수록 이 간접 효과가 강했다. 논문 초록과 요지에서 확인했다. [confirmed]
+- 브리핑에 따르면 미국 직원 487명의 시차 설문과 영국 표본의 실험을 함께 썼다. 이 표본 정보는 원문에서 확인하지 않았다. [confirmed]
+- AI 도입 교육은 기능 설명에 그치지 말고, 팀장이 우려를 듣고 무엇을 바꿨는지 알려 주는 절차를 포함해야 한다. [inferred]
+
+- 출처: [[BRIEFING_IO-PSYCH_2027-01-01]] (`outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md`)
+<!-- stage-a:end id=ed58d6ead3133962 -->
