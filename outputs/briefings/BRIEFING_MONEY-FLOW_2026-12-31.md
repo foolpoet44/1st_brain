@@ -22,7 +22,9 @@ tags:
   - 소유와사용의분리
   - 인용과실재
   - 링크부검
-processed: false
+processed: true
+processed_date: 2027-01-01
+processed_note: "stage-a merge → wiki/signals/2026-08-10-capital-flow-market-neutral.md"
 ---
 
 # 6월에 9,385를 본 사람과 12월에 5,177을 본 사람은 같은 해를 살지 않았다

@@ -5,7 +5,9 @@ domain: HR-TECH
 status: Active
 tags: [hr-tech, korea-labor-ai-ethics, seven-principles, no-sanction, nikkei-ceo-survey, time-saved-metric, people-analytics-demand, headcount-gap, judgment-apprenticeship, onboarding-90-day, reflexivity-of-measurement]
 source_count: 9
-processed: false
+processed: true
+processed_date: 2027-01-01
+processed_note: "stage-a merge → wiki/signals/2026-12-22-regulation-three-clocks.md, wiki/signals/2026-12-23-ai-ledger-single-entry.md, wiki/signals/2026-12-20-junior-pipeline-contraction.md"
 ---
 
 # 아낀 시간은 아무도 세지 않는다

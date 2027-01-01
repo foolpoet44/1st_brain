@@ -6,7 +6,9 @@ status: Active
 title: "선언되지 않은 선 — 결과는 적용의 순간이 아니라 선언의 순간에 갈린다"
 source: arXiv (cs.DL, cs.CY, econ.GN, cs.HC)
 tags: [io-psychology, fairness-audit, conflict-of-interest, choice-architecture, defaults, automation-augmentation, sycophancy, publicity, declared-boundary, human-gate]
-processed: false
+processed: true
+processed_date: 2027-01-01
+processed_note: "stage-a merge → wiki/signals/2026-12-25-evidence-gate.md, wiki/concepts/ai-evaluation-system.md, wiki/concepts/ai-recruitment-behavioral-economics.md, wiki/concepts/placement-as-design-variable.md, wiki/concepts/delegated-judgment-return-ledger.md"
 ---
 
 # I/O 심리학 일일 브리핑 — 선언되지 않은 선
