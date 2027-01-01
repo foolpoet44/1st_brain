@@ -4,7 +4,189 @@
   "url": "/KNOWLEDGE_PULSE.html",
   "title": "🧠 CSP-Brain 지식 진화 대시보드 (Know-Grow)",
   "dir": "root",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-31.html",
+  "title": "아낀 시간은 아무도 세지 않는다",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_HR-TECH_2027-01-01.md",
+  "url": "/outputs/briefings/BRIEFING_HR-TECH_2027-01-01.html",
+  "title": "공고는 줄었고, 채용은 늘었다",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.html",
+  "title": "선언되지 않은 선 — 결과는 적용의 순간이 아니라 선언의 순간에 갈린다",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.md",
+  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2027-01-01.html",
+  "title": "지켜보는 일의 청구서 — 모든 통제는 정보를 지불하고 산다",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-31.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-31.html",
+  "title": "6월에 9,385를 본 사람과 12월에 5,177을 본 사람은 같은 해를 살지 않았다",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2027-01-01.md",
+  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2027-01-01.html",
+  "title": "2008년 이후 처음, 기다림에 이자가 붙었다 — 10년물 5.2%로 닫힌 2026년",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/daily-reflect/METABOLISM_REPORT_2027-01-01.md",
+  "url": "/outputs/daily-reflect/METABOLISM_REPORT_2027-01-01.html",
+  "title": "지식 현황 리포트 — 「닫는 법은 배웠다, 부른 이름은 아직 남았다」",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2026-12-31.md",
+  "url": "/outputs/daily-reflect/REFLECT_2026-12-31.html",
+  "title": "저녁 성찰 — 2026-12-31 (아니오는 어디에도 적히지 않는다)",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2027-01-01.md",
+  "url": "/outputs/daily-reflect/REFLECT_2027-01-01.html",
+  "title": "저녁 성찰 — 2027-01-01 (적기는 했는데, 세어 둔 곳이 없다)",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/daily-reflect/REFLECT_2027-01-01_hermes.md",
+  "url": "/outputs/daily-reflect/REFLECT_2027-01-01_hermes.html",
+  "title": "저녁 성찰 — 2027-01-01 (보는 일에는 청구서가 붙는다)",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "outputs/telegram/LATEST.md",
+  "url": "/outputs/telegram/LATEST.html",
+  "title": "텔레그램 카드 인덱스 (최신이 위)",
+  "dir": "outputs",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "reports/stage-a-ops/2027-01-01-auto/report.md",
+  "url": "/reports/stage-a-ops/2027-01-01-auto/report.html",
+  "title": "편입 판정 초안 — 2027-01-01 (적용하지 않음)",
+  "dir": "reports",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/ai-adoption-psychological-contract.md",
+  "url": "/wiki/concepts/ai-adoption-psychological-contract.html",
+  "title": "AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/ai-evaluation-system.md",
+  "url": "/wiki/concepts/ai-evaluation-system.html",
+  "title": "AI Evaluation System (Eval)",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/ai-recruitment-behavioral-economics.md",
+  "url": "/wiki/concepts/ai-recruitment-behavioral-economics.html",
+  "title": "AI Recruitment Solutions: Collaboration & Behavioral Economics",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/bp-signal-intelligence.md",
+  "url": "/wiki/concepts/bp-signal-intelligence.html",
+  "title": "BP Signal Intelligence (신호 생애주기 상태 기계)",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/delegated-judgment-return-ledger.md",
+  "url": "/wiki/concepts/delegated-judgment-return-ledger.html",
+  "title": "넘긴 판단은 돌아오지 않는다 — 위임의 귀환 장부",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/employee-voice-listening.md",
+  "url": "/wiki/concepts/employee-voice-listening.html",
+  "title": "목소리·청취 — 말한 것이 수신되는가",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/concepts/placement-as-design-variable.md",
+  "url": "/wiki/concepts/placement-as-design-variable.html",
+  "title": "배치는 측정 이전의 측정이다 — 개입 지점·전환 속도·경험 배분",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-08-10-capital-flow-market-neutral.md",
+  "url": "/wiki/signals/2026-08-10-capital-flow-market-neutral.html",
+  "title": "[Signal] 2026-08-10: 자본의 심리학 — 분산의 복귀와 시장 중립의 시대",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-12-20-junior-pipeline-contraction.md",
+  "url": "/wiki/signals/2026-12-20-junior-pipeline-contraction.html",
+  "title": "입구의 폐쇄 — 신입 채용 축소는 해고가 아니라 '뽑지 않음'이다",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-12-22-regulation-three-clocks.md",
+  "url": "/wiki/signals/2026-12-22-regulation-three-clocks.html",
+  "title": "AI 인사 규제의 세 시계 — 이미 발효된 것, 연기된 것, 그리고 확정의 시각",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-12-23-ai-ledger-single-entry.md",
+  "url": "/wiki/signals/2026-12-23-ai-ledger-single-entry.html",
+  "title": "AI 도입 장부의 단식부기 — 절감은 적히고 수정·미충원·검증 비용은 다른 장부에 적힌다",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-12-23-condition-design-judgment.md",
+  "url": "/wiki/signals/2026-12-23-condition-design-judgment.html",
+  "title": "판단을 만드는 조건 — 지시·연습·대기·침묵·문화의 다섯 문턱",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-12-24-review-workload-paradox.md",
+  "url": "/wiki/signals/2026-12-24-review-workload-paradox.html",
+  "title": "검토 부하의 역설 — AI 초안이 정확해질수록 승인자의 일이 늘어난다",
+  "dir": "wiki",
+  "date": "2027-01-01"
+ },
+ {
+  "path": "wiki/signals/2026-12-25-evidence-gate.md",
+  "url": "/wiki/signals/2026-12-25-evidence-gate.html",
+  "title": "증거의 다섯 관문 — 증거는 부족해서 실패하지 않고 끊기는 자리에서 실패한다",
+  "dir": "wiki",
+  "date": "2027-01-01"
  },
  {
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-08-14_SUMMARY.md",
@@ -241,13 +423,6 @@
   "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-30.md",
   "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-30.html",
   "title": "사원증은 주고 서명권은 주지 않았다",
-  "dir": "outputs",
-  "date": "2026-12-31"
- },
- {
-  "path": "outputs/briefings/BRIEFING_HR-TECH_2026-12-31.md",
-  "url": "/outputs/briefings/BRIEFING_HR-TECH_2026-12-31.html",
-  "title": "아낀 시간은 아무도 세지 않는다",
   "dir": "outputs",
   "date": "2026-12-31"
  },
@@ -497,13 +672,6 @@
   "date": "2026-12-31"
  },
  {
-  "path": "outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.md",
-  "url": "/outputs/briefings/BRIEFING_IO-PSYCH_2026-12-31.html",
-  "title": "선언되지 않은 선 — 결과는 적용의 순간이 아니라 선언의 순간에 갈린다",
-  "dir": "outputs",
-  "date": "2026-12-31"
- },
- {
   "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-09-07.md",
   "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-09-07.html",
   "title": "자본은 방향을 잃지 않는다 — 60/40 의 죽음과 Market Neutral 의 탄생",
@@ -728,13 +896,6 @@
   "date": "2026-12-31"
  },
  {
-  "path": "outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-31.md",
-  "url": "/outputs/briefings/BRIEFING_MONEY-FLOW_2026-12-31.html",
-  "title": "6월에 9,385를 본 사람과 12월에 5,177을 본 사람은 같은 해를 살지 않았다",
-  "dir": "outputs",
-  "date": "2026-12-31"
- },
- {
   "path": "outputs/briefings/HR_AI_BRIEF_20260828_SUMMARY.md",
   "url": "/outputs/briefings/HR_AI_BRIEF_20260828_SUMMARY.html",
   "title": "HR AI 리서치 브리프 — 2026 년 8 월 28 일",
@@ -756,13 +917,6 @@
   "date": "2026-12-31"
  },
  {
-  "path": "outputs/daily-reflect/REFLECT_2026-12-31.md",
-  "url": "/outputs/daily-reflect/REFLECT_2026-12-31.html",
-  "title": "저녁 성찰 — 2026-12-31 (아니오는 어디에도 적히지 않는다)",
-  "dir": "outputs",
-  "date": "2026-12-31"
- },
- {
   "path": "outputs/daily-reflect/REFLECT_2026-12-31_hermes.md",
   "url": "/outputs/daily-reflect/REFLECT_2026-12-31_hermes.html",
   "title": "저녁 성찰 — 2026-12-31 (서명은 왔고, 장부는 아직 12월 24일에 있다)",
@@ -777,13 +931,6 @@
   "date": "2026-12-31"
  },
  {
-  "path": "outputs/telegram/LATEST.md",
-  "url": "/outputs/telegram/LATEST.html",
-  "title": "텔레그램 카드 인덱스 (최신이 위)",
-  "dir": "outputs",
-  "date": "2026-12-31"
- },
- {
   "path": "reports/stage-a-ops/2026-12-31-auto/report.md",
   "url": "/reports/stage-a-ops/2026-12-31-auto/report.html",
   "title": "2026-12-31 편입 판정 초안 — 다섯 편, 여섯 개의 문, 두 개의 새 노드",
@@ -794,20 +941,6 @@
   "path": "wiki/concepts/agentic-recruitment-proxy.md",
   "url": "/wiki/concepts/agentic-recruitment-proxy.html",
   "title": "Agentic Recruitment Proxy (에이전틱 채용 대리인)",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/concepts/ai-adoption-psychological-contract.md",
-  "url": "/wiki/concepts/ai-adoption-psychological-contract.html",
-  "title": "AI 도입의 심리적 계약 — 안전감·불안·직무 crafting·결정 피로",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/concepts/ai-evaluation-system.md",
-  "url": "/wiki/concepts/ai-evaluation-system.html",
-  "title": "AI Evaluation System (Eval)",
   "dir": "wiki",
   "date": "2026-12-31"
  },
@@ -829,20 +962,6 @@
   "path": "wiki/concepts/decision-fatigue.md",
   "url": "/wiki/concepts/decision-fatigue.html",
   "title": "결정 피로 — 개인의 의지가 아니라 결정 구조의 문제",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/concepts/delegated-judgment-return-ledger.md",
-  "url": "/wiki/concepts/delegated-judgment-return-ledger.html",
-  "title": "넘긴 판단은 돌아오지 않는다 — 위임의 귀환 장부",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/concepts/employee-voice-listening.md",
-  "url": "/wiki/concepts/employee-voice-listening.html",
-  "title": "목소리·청취 — 말한 것이 수신되는가",
   "dir": "wiki",
   "date": "2026-12-31"
  },
@@ -896,13 +1015,6 @@
   "date": "2026-12-31"
  },
  {
-  "path": "wiki/signals/2026-08-10-capital-flow-market-neutral.md",
-  "url": "/wiki/signals/2026-08-10-capital-flow-market-neutral.html",
-  "title": "[Signal] 2026-08-10: 자본의 심리학 — 분산의 복귀와 시장 중립의 시대",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
   "path": "wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.md",
   "url": "/wiki/signals/2026-08-31-ai-decision-readiness-self-preferencing.html",
   "title": "AI 의사결정의 준비도와 알고리즘 자기선호 편향",
@@ -924,51 +1036,9 @@
   "date": "2026-12-31"
  },
  {
-  "path": "wiki/signals/2026-12-20-junior-pipeline-contraction.md",
-  "url": "/wiki/signals/2026-12-20-junior-pipeline-contraction.html",
-  "title": "입구의 폐쇄 — 신입 채용 축소는 해고가 아니라 '뽑지 않음'이다",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
   "path": "wiki/signals/2026-12-21-algorithmic-signature-gate.md",
   "url": "/wiki/signals/2026-12-21-algorithmic-signature-gate.html",
   "title": "알고리즘이 결정해도 서명은 사람 — 실질적 인간 검토의 기준",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/signals/2026-12-22-regulation-three-clocks.md",
-  "url": "/wiki/signals/2026-12-22-regulation-three-clocks.html",
-  "title": "AI 인사 규제의 세 시계 — 이미 발효된 것, 연기된 것, 그리고 확정의 시각",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/signals/2026-12-23-ai-ledger-single-entry.md",
-  "url": "/wiki/signals/2026-12-23-ai-ledger-single-entry.html",
-  "title": "AI 도입 장부의 단식부기 — 절감은 적히고 수정·미충원·검증 비용은 다른 장부에 적힌다",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/signals/2026-12-23-condition-design-judgment.md",
-  "url": "/wiki/signals/2026-12-23-condition-design-judgment.html",
-  "title": "판단을 만드는 조건 — 지시·연습·대기·침묵·문화의 다섯 문턱",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/signals/2026-12-24-review-workload-paradox.md",
-  "url": "/wiki/signals/2026-12-24-review-workload-paradox.html",
-  "title": "검토 부하의 역설 — AI 초안이 정확해질수록 승인자의 일이 늘어난다",
-  "dir": "wiki",
-  "date": "2026-12-31"
- },
- {
-  "path": "wiki/signals/2026-12-25-evidence-gate.md",
-  "url": "/wiki/signals/2026-12-25-evidence-gate.html",
-  "title": "증거의 다섯 관문 — 증거는 부족해서 실패하지 않고 끊기는 자리에서 실패한다",
   "dir": "wiki",
   "date": "2026-12-31"
  },
@@ -1330,20 +1400,6 @@
   "date": "2026-12-28"
  },
  {
-  "path": "wiki/concepts/ai-recruitment-behavioral-economics.md",
-  "url": "/wiki/concepts/ai-recruitment-behavioral-economics.html",
-  "title": "AI Recruitment Solutions: Collaboration & Behavioral Economics",
-  "dir": "wiki",
-  "date": "2026-12-28"
- },
- {
-  "path": "wiki/concepts/bp-signal-intelligence.md",
-  "url": "/wiki/concepts/bp-signal-intelligence.html",
-  "title": "BP Signal Intelligence (신호 생애주기 상태 기계)",
-  "dir": "wiki",
-  "date": "2026-12-28"
- },
- {
   "path": "wiki/concepts/gma-predictive-validity.md",
   "url": "/wiki/concepts/gma-predictive-validity.html",
   "title": "일반 지능(GMA)의 직무성과 예측력 하락",
@@ -1354,13 +1410,6 @@
   "path": "wiki/concepts/leader-member-exchange.md",
   "url": "/wiki/concepts/leader-member-exchange.html",
   "title": "Leader-Member Exchange (리더 - 구성원 교환이론)",
-  "dir": "wiki",
-  "date": "2026-12-28"
- },
- {
-  "path": "wiki/concepts/placement-as-design-variable.md",
-  "url": "/wiki/concepts/placement-as-design-variable.html",
-  "title": "배치는 측정 이전의 측정이다 — 개입 지점·전환 속도·경험 배분",
   "dir": "wiki",
   "date": "2026-12-28"
  },
